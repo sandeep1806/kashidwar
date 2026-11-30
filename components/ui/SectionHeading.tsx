@@ -24,7 +24,7 @@ export default function SectionHeading({
   const secondaryIsLatin = script !== "latin";
   return (
     <Tag id={id} className={align === "center" ? "text-center" : "text-left"}>
-      <TextReveal text={title} script={script} className="text-glow" />
+      <TextReveal text={title} script={script} />
       <span
         className={secondaryIsLatin ? "bilingual-secondary" : "bilingual-secondary-indic"}
         lang={secondaryIsLatin ? "en" : "hi"}

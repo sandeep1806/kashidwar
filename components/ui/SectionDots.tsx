@@ -52,7 +52,7 @@ export default function SectionDots({ label, items }: { label: string; items: { 
                 <span className={`pointer-events-none rounded-full bg-kashi-night/80 px-2 py-0.5 text-xs text-kashi-ash opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 ${on ? "text-kashi-diya" : ""}`}>
                   {s.label}
                 </span>
-                <span className={`block rounded-full transition-all duration-500 ${on ? "h-2.5 w-2.5 bg-kashi-diya shadow-glow" : "h-1.5 w-1.5 bg-kashi-ash/40 group-hover:bg-kashi-marigold"}`} />
+                <span className={`block rounded-full transition-[width,height,background-color] duration-500 ${on ? "h-2.5 w-2.5 bg-kashi-diya" : "h-1.5 w-1.5 bg-kashi-ash/40 group-hover:bg-kashi-marigold"}`} />
               </a>
             </li>
           );

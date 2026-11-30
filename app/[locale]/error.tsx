@@ -17,7 +17,7 @@ export default function LocaleError({ error, reset }: { error: Error & { digest?
     <main id="content" className="grain relative flex min-h-dvh flex-col items-center justify-center bg-kashi-night text-center">
       <div className="container-kashi relative z-10">
         <DiyaGlyph className="mx-auto h-16 w-16 opacity-80" />
-        <h1 className="mt-6 text-h2 text-glow">
+        <h1 className="mt-6 text-h2">
           दीया बुझ गया
           <span className="bilingual-secondary">The lamp went out</span>
         </h1>

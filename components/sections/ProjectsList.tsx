@@ -47,7 +47,7 @@ export function StatusBadge({ status, label }: { status: ProjectStatus; label: s
         : "border border-kashi-ash/40 text-kashi-ash/80";
   return (
     <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[0.7rem] font-medium tracking-wide ${cls}`}>
-      {status === "under_construction" && <span aria-hidden="true" className="status-pulse h-1.5 w-1.5 rounded-full bg-kashi-saffron" />}
+      {status === "under_construction" && <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-kashi-saffron" />}
       {label}
     </span>
   );
@@ -105,16 +105,16 @@ export default function ProjectsList({ groups, labels, carousel, compact = false
                 <p className="mt-4 text-kashi-ash/90">{p.summary}</p>
                 <dl className="mt-5 space-y-3 text-sm">
                   <div>
-                    <dt className="text-[0.65rem] uppercase tracking-[0.2em] text-kashi-diya/80">{labels.agency}</dt>
+                    <dt className="text-xs font-medium text-kashi-diya/80">{labels.agency}</dt>
                     <dd className="mt-0.5 text-kashi-ash/85">{p.agency}</dd>
                   </div>
                   <div>
-                    <dt className="text-[0.65rem] uppercase tracking-[0.2em] text-kashi-diya/80">{labels.timeline}</dt>
+                    <dt className="text-xs font-medium text-kashi-diya/80">{labels.timeline}</dt>
                     <dd className="mt-0.5 text-kashi-ash/85">{p.timeline}</dd>
                   </div>
                 </dl>
                 <footer className="mt-auto pt-5 text-xs text-kashi-ash/60">
-                  {!p.verified && <p className="mb-2 text-kashi-marigold/90">⚠ {labels.unverified}</p>}
+                  {!p.verified && <p className="mb-2 flex items-center gap-1.5 text-kashi-marigold/90"><Icon name="info" className="h-4 w-4 shrink-0" />{labels.unverified}</p>}
                   <p>
                     {labels.sources}:{" "}
                     {p.sources.map((s, i) => (

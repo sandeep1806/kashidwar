@@ -296,7 +296,7 @@ function SceneCopy({
           </span>
         )}
       </p>
-      <h3 className="text-h2 leading-tight text-glow">
+      <h3 className="text-h2 leading-tight">
         {split ? (
           <>
             <span className="sr-only">{scene.title}</span>

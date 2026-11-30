@@ -1,6 +1,5 @@
 import StaggerCards from "@/components/motion/StaggerCards";
 import CardPhoto from "@/components/ui/CardPhoto";
-import Icon from "@/components/ui/Icon";
 import SeeAll from "@/components/ui/SeeAll";
 import { metaDescription } from "@/lib/pages";
 import type { Food, PhotoData } from "@/lib/contentTypes";
@@ -27,17 +26,18 @@ export default function FoodList({ items, labels, carousel }: { items: FoodItem[
       {items.map((f) => (
         <article key={f.id} id={carousel ? undefined : f.id} className="group flex flex-col rounded-kashi border border-kashi-rudraksha/60 bg-kashi-indigo/40 p-5 card-lift">
           <CardPhoto photo={f.photo} className="card-photo -mx-2 -mt-2 mb-4" carousel={!!carousel} />
-          <div className="flex flex-wrap items-center gap-2 text-[0.7rem]">
-            <span className="rounded-full border border-kashi-diya/40 px-2 py-0.5 text-kashi-diya">{f.typeLabel}</span>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-kashi-ash/75">
+            <span className="font-medium text-kashi-diya">{f.typeLabel}</span>
             {f.price && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-kashi-ash/85" title={`${labels.price}${f.priceVerified === false ? ` · ${labels.priceNote}` : ""}`}>
-                <Icon name="ticket" className="h-3.5 w-3.5 text-kashi-diya/80" />
+              <span className="tabular-nums" title={`${labels.price}${f.priceVerified === false ? ` · ${labels.priceNote}` : ""}`}>
+                <span aria-hidden="true" className="mr-2 text-kashi-ash/40">·</span>
                 <span className="sr-only">{labels.price}: </span>
                 {f.price}
               </span>
             )}
             {f.vegetarian && (
-              <span className="inline-flex items-center gap-1 text-kashi-ash/70">
+              <span className="inline-flex items-center gap-1">
+                <span aria-hidden="true" className="mr-1 text-kashi-ash/40">·</span>
                 <span aria-hidden="true" className="inline-block h-2.5 w-2.5 rounded-[2px] border border-green-500/80 p-px"><span className="block h-full w-full rounded-full bg-green-500/80" /></span>
                 {labels.veg}
               </span>
@@ -60,11 +60,11 @@ export default function FoodList({ items, labels, carousel }: { items: FoodItem[
           <p className="mt-3 text-sm text-kashi-ash/90">{f.summary}</p>
           <dl className="mt-4 space-y-2 text-xs">
             <div>
-              <dt className="uppercase tracking-[0.18em] text-kashi-diya/80">{labels.season}</dt>
+              <dt className="font-medium text-kashi-diya/80">{labels.season}</dt>
               <dd className="mt-0.5 text-kashi-ash/85">{f.season}</dd>
             </div>
             <div>
-              <dt className="uppercase tracking-[0.18em] text-kashi-diya/80">{labels.where}</dt>
+              <dt className="font-medium text-kashi-diya/80">{labels.where}</dt>
               <dd className="mt-0.5 text-kashi-ash/85">{(Array.isArray(f.where) ? f.where : [f.where]).join(" · ")}</dd>
             </div>
           </dl>

@@ -24,7 +24,7 @@ export default function FestivalDateLine({ view, compact = false, className = ""
           <path d="M3.5 10h17M8 3v4M16 3v4" />
         </svg>
         {f.prefix && (
-          <span className={`text-xs uppercase tracking-[0.16em] ${f.kind === "now" ? "text-kashi-saffron" : "text-kashi-diya/80"}`}>{f.prefix}</span>
+          <span className={`text-xs font-medium ${f.kind === "now" ? "text-kashi-saffron" : "text-kashi-diya/80"}`}>{f.prefix}</span>
         )}
         <time dateTime={f.iso ?? f.expected ?? undefined}>{f.text}</time>
       </p>

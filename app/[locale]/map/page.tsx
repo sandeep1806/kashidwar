@@ -63,7 +63,7 @@ export default async function MapPage({ params }: PageProps<"/[locale]/map">) {
         <div className="mt-6 overflow-x-auto rounded-kashi border border-kashi-rudraksha/60 bg-kashi-indigo/40">
           <table className="w-full text-sm">
             <thead>
-              <tr className="text-left text-xs uppercase tracking-[0.16em] text-kashi-diya/85">
+              <tr className="text-left text-xs font-medium text-kashi-diya/85">
                 <th scope="col" className="px-4 py-3">{nav("places")}</th>
                 <th scope="col" className="px-4 py-3">{t("type")}</th>
                 <th scope="col" className="whitespace-nowrap px-4 py-3 text-right"><Icon name="car" className="mr-1 inline h-4 w-4 align-[-3px]" />{tpage("hubGodowlia").split(",")[0]}</th>

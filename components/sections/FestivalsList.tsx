@@ -43,7 +43,7 @@ export default function FestivalsList({ items, months, labels, carousel, compact
             const here = items.filter((f) => f.months.includes(i + 1));
             const body = (
               <>
-                <span className="text-[0.65rem] uppercase tracking-[0.15em] text-kashi-ash/60">{m}</span>
+                <span className="text-xs font-medium text-kashi-ash/60">{m}</span>
                 <span className="flex h-5 items-end gap-0.5" aria-hidden="true">
                   {here.map((f) => (
                     <span key={f.id} className="h-2 w-2 rounded-full bg-kashi-diya shadow-glow" />
@@ -80,7 +80,7 @@ export default function FestivalsList({ items, months, labels, carousel, compact
           // Badge the soonest festival with a confirmed date (not an "expected month").
           const nextUp = f.id === items.find((x) => x.date.featured.kind !== "expected")?.id;
           return (
-          <article key={f.id} id={carousel ? undefined : f.id} data-festival-card="" data-months={f.months.join(" ")} data-next-up={nextUp ? "" : undefined} className={`group grain relative flex flex-col rounded-kashi border bg-kashi-indigo/40 p-6 card-lift ${nextUp ? "border-kashi-diya/60 shadow-glow" : "border-kashi-rudraksha/60"}`}>
+          <article key={f.id} id={carousel ? undefined : f.id} data-festival-card="" data-months={f.months.join(" ")} data-next-up={nextUp ? "" : undefined} className={`group grain relative flex flex-col rounded-kashi border bg-kashi-indigo/40 p-6 card-lift ${nextUp ? "border-kashi-diya/60" : "border-kashi-rudraksha/60"}`}>
             {nextUp && (
               <span className="absolute right-4 top-4 z-[2] rounded-full bg-kashi-saffron px-3 py-1 text-xs font-medium text-kashi-night">{labels.nextUp}</span>
             )}

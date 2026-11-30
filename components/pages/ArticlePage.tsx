@@ -277,7 +277,7 @@ export default async function ArticlePage({ g, locale, kind }: { g: Guide; local
           <>
             {isPost && (
               <section className="container-kashi mt-16" aria-labelledby="blog-series">
-                <h2 id="blog-series" className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{tb("series")}</h2>
+                <h2 id="blog-series" className="text-xs font-medium text-kashi-diya">{tb("series")}</h2>
                 <div className="mt-4"><BlogLetters locale={locale} label={tb("series")} current={g.letter?.toUpperCase()} /></div>
                 <p className="mt-4"><a href={`${home}/blog`} className="text-sm text-kashi-diya underline decoration-kashi-diya/40 underline-offset-4 hover:text-kashi-marigold">{tb("all")} →</a></p>
               </section>
@@ -374,7 +374,7 @@ export default async function ArticlePage({ g, locale, kind }: { g: Guide; local
         </div>
         <aside className="space-y-8 lg:sticky lg:top-24 lg:self-start">
           <nav aria-label={t("contents")} className="hidden rounded-kashi border border-kashi-rudraksha/60 bg-kashi-indigo/40 p-5 lg:block">
-            <p className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{t("contents")}</p>
+            <p className="text-xs font-medium text-kashi-diya">{t("contents")}</p>
             <ol className="mt-3 space-y-1 text-sm" lang={l.lang}>
               {l.sections.map((s) => (
                 <li key={s.id}>
@@ -393,7 +393,7 @@ export default async function ArticlePage({ g, locale, kind }: { g: Guide; local
             </ol>
           </nav>
           <section aria-labelledby="sources-title">
-            <h2 id="sources-title" className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{t("sources")}</h2>
+            <h2 id="sources-title" className="text-xs font-medium text-kashi-diya">{t("sources")}</h2>
             <ol className="mt-3 space-y-2 text-xs text-kashi-ash/70">
               {g.sources.map((s, i) => (
                 <li key={s.url} id={`source-${i + 1}`} className="scroll-mt-24">
