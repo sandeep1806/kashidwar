@@ -34,6 +34,13 @@
 # next post from content/blog/calendar.json in all 13 languages. It has its own once-a-day
 # marker, so it runs on a day the daily review also ran; it goes live the same way (branch
 # content-review/<date>-blog). Schedule it away from the daily run: both share one lock.
+#
+# Bash reads a script while it runs it, so editing this file (or switching branches in the
+# checkout) during a 20–45 minute run used to derail it: on 26 Nov 2026 the blog run resumed
+# mid-file, died on "GSC_LINE: unbound variable" and its cleanup threw the finished post away.
+# The whole body sits in one { … } group, which bash reads in full before running any of it,
+# and the closing `exit` stops it reading anything after. Keep new code inside the braces.
+{
 set -euo pipefail
 
 REPO=$(cd "$(dirname "$0")/.." && pwd)
@@ -271,3 +278,5 @@ gh pr merge "$URL" --merge >>"$LOG" 2>&1 || {
 git push -q origin --delete "$BRANCH" >>"$LOG" 2>&1 || true
 touch "$DONE"
 echo "Merged ${URL} into redesign; GitHub is deploying it (Actions → Deploy)." | tee -a "$LOG"
+exit
+}
