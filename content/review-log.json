@@ -218,5 +218,15 @@
     "costUsd": 3.09,
     "result": "success",
     "run": "local (scripts/content-review.sh)"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "Daily",
+    "focus": "festivals",
+    "model": "claude-sonnet-5",
+    "turns": 52,
+    "costUsd": 2.75,
+    "result": "success",
+    "run": "local (scripts/content-review.sh)"
   }
 ]
