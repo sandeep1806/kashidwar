@@ -13,7 +13,7 @@ export default async function NotFound() {
       <div className="container-kashi relative z-10">
         <DiyaGlyph className="mx-auto h-16 w-16 drop-shadow-[0_0_18px_rgba(255,210,122,0.5)]" />
         <p className="mt-6 font-display-latin text-sm tracking-[0.3em] text-kashi-diya">404</p>
-        <h1 className="mt-3 text-h2 text-glow">{t("notFoundTitle")}</h1>
+        <h1 className="mt-3 text-h2">{t("notFoundTitle")}</h1>
         <p className="mx-auto mt-6 max-w-xl text-lg text-kashi-ash/90">{t("notFoundText")}</p>
         <a href="./" className="mt-10 inline-flex items-center gap-3 rounded-kashi bg-kashi-saffron px-7 py-3.5 text-kashi-night transition-colors hover:bg-kashi-marigold">
           {t("back")}

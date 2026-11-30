@@ -82,7 +82,7 @@ export default function ItineraryTabs({
                   <span
                     aria-hidden="true"
                     className={`absolute -left-[2.35rem] top-1 grid h-7 w-7 place-items-center rounded-full border ${
-                      s.marker ? "border-kashi-diya bg-kashi-night text-kashi-diya shadow-glow" : "border-kashi-rudraksha bg-kashi-night"
+                      s.marker ? "border-kashi-diya bg-kashi-night text-kashi-diya" : "border-kashi-rudraksha bg-kashi-night"
                     }`}
                   >
                     {s.marker === "sunrise" && <SunGlyph />}
@@ -91,7 +91,7 @@ export default function ItineraryTabs({
                   </span>
                   <p className="flex flex-wrap items-baseline gap-x-3 text-sm text-kashi-diya">
                     <span className="font-display-latin tracking-[0.2em]">{s.time}</span>
-                    {s.marker && <span className="text-xs uppercase tracking-[0.15em] text-kashi-diya/70">{s.marker === "sunrise" ? labels.sunrise : labels.sunset}</span>}
+                    {s.marker && <span className="text-xs font-medium text-kashi-diya/70">{s.marker === "sunrise" ? labels.sunrise : labels.sunset}</span>}
                   </p>
                   <h4 className="mt-1 text-lg text-kashi-white">
                     {s.placeId ? (

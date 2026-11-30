@@ -122,7 +122,7 @@ export default function LanguageSwitcher({
           id={`${id}-menu`}
           role="menu"
           aria-label={label}
-          className="grain absolute right-0 mt-2 max-h-[70vh] w-[min(18rem,calc(100vw-2rem))] overflow-y-auto rounded-kashi border border-kashi-diya/25 bg-kashi-indigo/95 p-2 shadow-glow-lg backdrop-blur-md"
+          className="grain absolute right-0 mt-2 max-h-[70vh] w-[min(18rem,calc(100vw-2rem))] overflow-y-auto rounded-kashi border border-kashi-diya/25 bg-kashi-indigo/95 p-2 shadow-2xl shadow-black/60 backdrop-blur-md"
         >
           {locales.map((loc) => {
             const m = LOCALES[loc];

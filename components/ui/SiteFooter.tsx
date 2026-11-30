@@ -28,7 +28,7 @@ export default async function SiteFooter({ locale, path = "" }: { locale: Locale
           <p className="mt-3 max-w-xs">{t("tagline")}</p>
         </div>
         <nav aria-label={t("sections")}>
-          <h2 className="font-body text-xs uppercase tracking-[0.2em] text-kashi-diya">{t("sections")}</h2>
+          <h2 className="font-body text-xs font-medium text-kashi-diya">{t("sections")}</h2>
           <ul className="mt-1">
             {SECTIONS.map((s) => (
               <li key={s.id}>
@@ -57,7 +57,7 @@ export default async function SiteFooter({ locale, path = "" }: { locale: Locale
           </ul>
         </nav>
         <nav aria-label={t("languages")}>
-          <h2 className="font-body text-xs uppercase tracking-[0.2em] text-kashi-diya">{t("languages")}</h2>
+          <h2 className="font-body text-xs font-medium text-kashi-diya">{t("languages")}</h2>
           <ul className="mt-1 grid grid-cols-2 gap-x-4">
             {locales.map((l) => (
               <li key={l}>
@@ -69,7 +69,7 @@ export default async function SiteFooter({ locale, path = "" }: { locale: Locale
           </ul>
         </nav>
         <div>
-          <h2 className="font-body text-xs uppercase tracking-[0.2em] text-kashi-diya">{t("credits")}</h2>
+          <h2 className="font-body text-xs font-medium text-kashi-diya">{t("credits")}</h2>
           <ul className="mt-3 space-y-2">
             <li>{t("photos")}</li>
             <li>{t("mapData")}</li>

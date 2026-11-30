@@ -319,15 +319,15 @@ export default function PlacesExplorer({
               </div>
             )}
             {labels.englishNote && <EnglishNote text={labels.englishNote} className="mt-4" />}
-            {detail?.story && <p className="mt-4 border-l-2 border-kashi-diya/50 pl-4 italic text-kashi-ash/85">{detail.story}</p>}
+            {detail?.story && <p className="mt-4 border-l-2 border-kashi-diya/50 pl-4 text-kashi-ash/85">{detail.story}</p>}
             <dl className="mt-6 grid gap-4 sm:grid-cols-2">
               <div>
-                <dt className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{labels.bestTime}</dt>
+                <dt className="text-xs font-medium text-kashi-diya">{labels.bestTime}</dt>
                 <dd className="mt-1 text-kashi-ash/90">{sel.bestTime}</dd>
               </div>
               {detail?.tips?.length ? (
                 <div>
-                  <dt className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{labels.tips}</dt>
+                  <dt className="text-xs font-medium text-kashi-diya">{labels.tips}</dt>
                   <dd className="mt-1">
                     <ul className="list-disc space-y-1 pl-4 text-kashi-ash/90">
                       {detail.tips.map((t) => (

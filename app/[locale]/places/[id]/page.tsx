@@ -251,7 +251,7 @@ export default async function PlacePage({ params }: PageProps<"/[locale]/places/
               </summary>
               <div className="mt-4 space-y-5 text-kashi-ash/90">
                 {restOfSummary && <p className="leading-relaxed">{restOfSummary}</p>}
-                {p.story && <p className="border-l-2 border-kashi-diya/50 pl-4 text-lg italic leading-relaxed text-kashi-ash/85">{p.story}</p>}
+                {p.story && <p className="border-l-2 border-kashi-diya/50 pl-4 font-display text-xl leading-relaxed text-kashi-white/90">{p.story}</p>}
               </div>
             </details>
           )}

@@ -214,7 +214,7 @@ export default async function ItineraryPage({ params }: PageProps<"/[locale]/iti
                               s.title
                             )}
                           </p>
-                          {s.marker && <p className="mt-0.5 text-xs uppercase tracking-[0.16em] text-kashi-saffron">{ti(s.marker)}</p>}
+                          {s.marker && <p className="mt-0.5 text-xs font-medium text-kashi-saffron">{ti(s.marker)}</p>}
                           <p className="mt-1 text-kashi-ash/85">{s.note}</p>
                           {g && (g.duration || g.entry || g.timings) && (
                             <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-kashi-ash/75">

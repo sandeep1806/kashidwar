@@ -42,7 +42,7 @@ export default async function ProjectsPage({ params }: PageProps<"/[locale]/proj
         <>
           <p>{heading.intro}</p>
           <p className="mt-4 flex flex-wrap items-center justify-center gap-3 text-xs text-kashi-ash/60">
-            <span className="uppercase tracking-[0.2em]">{legend}:</span>
+            <span className="font-medium">{legend}:</span>
             {order.map((s) => (
               <StatusBadge key={s} status={s} label={labels.groups[s]} />
             ))}

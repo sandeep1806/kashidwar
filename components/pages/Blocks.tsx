@@ -45,7 +45,7 @@ export function Facts({ items }: { items: { label: string; value: ReactNode }[] 
     <dl className="grid gap-4 rounded-kashi border border-kashi-rudraksha/60 bg-kashi-indigo/40 p-6">
       {items.map((it) => (
         <div key={it.label}>
-          <dt className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{it.label}</dt>
+          <dt className="text-xs font-medium text-kashi-diya">{it.label}</dt>
           <dd className="mt-1 text-kashi-ash/90">{it.value}</dd>
         </div>
       ))}
@@ -130,12 +130,12 @@ export function PrevNext({ prev, next, back }: { prev: PrevNextItem; next: PrevN
     return (
       <nav aria-label={back.label} className="container-kashi mt-16 grid gap-4 border-t border-kashi-diya/15 pt-8 sm:grid-cols-3 sm:items-center">
         <a href={prev.href} rel="prev" className="group text-sm text-kashi-ash/80 hover:text-kashi-white">
-          <span className="block text-xs uppercase tracking-[0.18em] text-kashi-diya/80">← {prev.label}</span>
+          <span className="block text-xs font-medium text-kashi-diya/80">← {prev.label}</span>
           <span className="font-display text-lg">{prev.name}</span>
         </a>
         <a href={back.href} className="text-center text-sm text-kashi-diya underline decoration-kashi-diya/40 underline-offset-4 hover:text-kashi-marigold">{back.label}</a>
         <a href={next.href} rel="next" className="group text-sm text-kashi-ash/80 hover:text-kashi-white sm:text-right">
-          <span className="block text-xs uppercase tracking-[0.18em] text-kashi-diya/80">{next.label} →</span>
+          <span className="block text-xs font-medium text-kashi-diya/80">{next.label} →</span>
           <span className="font-display text-lg">{next.name}</span>
         </a>
       </nav>
@@ -148,7 +148,7 @@ export function PrevNext({ prev, next, back }: { prev: PrevNextItem; next: PrevN
         <div className="absolute inset-0 bg-gradient-to-t from-kashi-night/85 via-kashi-night/30 to-transparent" />
       </div>
       <div className="prevnext-text">
-        <span className="flex items-center gap-1 text-xs uppercase tracking-[0.18em] text-kashi-diya/85">
+        <span className="flex items-center gap-1 text-xs font-medium text-kashi-diya/85">
           {rel === "prev" && <Icon name="arrow-left" className="h-3.5 w-3.5" />}
           {it.label}
           {rel === "next" && <Icon name="arrow-right" className="h-3.5 w-3.5" />}

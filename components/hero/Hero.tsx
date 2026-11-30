@@ -51,7 +51,7 @@ export default async function Hero({ locale }: { locale: Locale }) {
 
         <a
           href="#journey"
-          className="hero-rise mt-12 inline-flex items-center gap-3 rounded-kashi bg-kashi-saffron px-8 py-4 text-base font-normal text-kashi-night shadow-glow transition-[background-color,box-shadow,translate] duration-500 ease-enter hover:-translate-y-0.5 hover:bg-kashi-marigold hover:shadow-glow-lg focus-visible:bg-kashi-marigold"
+          className="hero-rise mt-12 inline-flex items-center gap-3 rounded-kashi bg-kashi-saffron px-8 py-4 text-base font-normal text-kashi-night transition-colors duration-500 ease-enter hover:bg-kashi-marigold focus-visible:bg-kashi-marigold"
         >
           {t("cta")}
           <svg

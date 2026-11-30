@@ -22,6 +22,7 @@ Mood words: sacred · ancient · glowing · unhurried · all-embracing. Never: f
 | `--kashi-vermilion` | #B8322A | sparse emphasis only |
 
 Rule: ~80% dark, ~15% ash/white, ~5% saffron/gold. Gold is light, not paint — use it as glow, not fill.
+**Glow is for the light moments only** (polish pass 2026-11-30): the hero H1 and diyas, the Aarti finale, the festival month lamps and the sound toggle when on. Section headings, the logo, buttons, cards, photo frames and menus never glow; depth comes from surface steps and hairlines, menus use a plain dark shadow.
 Background gradient is bound to scroll progress (see Motion).
 
 ## Typography
@@ -32,6 +33,7 @@ Background gradient is bound to scroll progress (see Motion).
 - Every H1/H2 shows a bilingual pair: primary in active locale, secondary small caps in English (or Hindi when locale is English).
 - Scale: H1 clamp(2.8rem, 7vw, 6.5rem) · H2 clamp(2rem, 4vw, 3.5rem) · H3 1.5rem.
 - Letter-spacing on Latin display: 0.02em. Never all-caps for Indic scripts.
+- Small labels (fact strips, glance tiles, "Sources", "In this guide", footer headings, status legends) are sentence case, 12px, weight 500, normal tracking — no uppercase tracked labels in any locale. Italic only for transliterations; quotes and emphasis use colour or the display face.
 
 ## Layout & spacing
 - Max content width 1280px; sections have generous vertical space (min 20vh top/bottom).
@@ -51,7 +53,7 @@ Background gradient is bound to scroll progress (see Motion).
 | Hero | R3F scene: dozens of floating diyas on gently rippling water, soft bloom, parallax on mouse. Text paints instantly. |
 | Scroll | Body background gradient interpolates night→dawn→gold by `scrollProgress` (GSAP ScrollTrigger scrub) |
 | Section enter | Headings: SplitText char reveal from below with slight blur→sharp (0.8s, `power3.out`) |
-| Cards | Stagger fade-up 60px, 0.08s apart; hover: lift 6px + gold edge glow |
+| Cards | Stagger fade-up 60px, 0.08s apart; hover (desktop): gold border, slightly raised surface, 2px lift, 0.3s — no glow, no photo zoom |
 | Day-in-Kashi timeline | Pinned scene, horizontal scrub through dawn (Assi) → noon (galis) → dusk (Dashashwamedh aarti); lamps ignite as progress hits marks |
 | Section transitions | SVG ripple mask wipe (water) between major sections |
 | Cursor (desktop only) | Soft incense-smoke trail (canvas, low alpha), disabled on touch & reduced-motion |
@@ -66,8 +68,9 @@ river water, faint conch. Fade in over 2s; never above -18 dB. Persist choice in
 
 ## Components
 - **Language switcher**: top-right, shows script sample of each language (नमस्ते / வணக்கம் / নমস্কার …), 12+1 entries, keyboard navigable.
+- **Food card**: one quiet meta line (type in gold · price · the green veg mark), not a row of pills.
 - **Place card**: image (arch frame), name bilingual, faith badge(s), "best time" chip, → detail modal with map pin, story, tips.
-- **Project card**: status badge (Completed = gold, Under construction = saffron pulse, Announced = ash outline), agency, timeline, source links.
+- **Project card**: status badge (Completed = gold, Under construction = saffron with a steady dot, Announced = ash outline; nothing loops), agency, timeline, source links.
 - **Faith tiles**: 7 equal tiles, each with its glyph, one-line essence, key sites in Kashi. Equal size, equal weight, alphabetical or by antiquity — never by "importance".
 - **Itinerary strips**: 1 / 2 / 3-day tabs, timeline with sunrise/sunset markers.
 - **Map**: dark Leaflet tiles (CartoDB Dark Matter), gold custom pins, cluster at low zoom, filter by faith/type.

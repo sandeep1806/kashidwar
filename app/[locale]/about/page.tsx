@@ -98,7 +98,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
             <h2 className="text-h3 text-kashi-white">{t("contactTitle")}</h2>
             <p className="mt-4 text-kashi-ash/90">{text.contact[0]}</p>
             <p className="mt-3">
-              <span className="text-xs uppercase tracking-[0.18em] text-kashi-diya">{t("email")}: </span>
+              <span className="text-xs font-medium text-kashi-diya">{t("email")}: </span>
               <a href={`mailto:${CONTACT_EMAIL}`} className="text-lg text-kashi-diya underline decoration-kashi-diya/40 underline-offset-4 hover:text-kashi-marigold">{CONTACT_EMAIL}</a>
             </p>
             <p className="mt-3 text-sm text-kashi-ash/75">{text.contact[1]}</p>

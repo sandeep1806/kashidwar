@@ -46,7 +46,7 @@ export default function SiteHeader({ brand, homeHref, children }: { brand: strin
       ].join(" ")}
     >
       <div className="container-kashi flex h-14 items-center justify-between gap-3">
-        <a href={homeHref} className="font-display text-lg text-kashi-white text-glow">
+        <a href={homeHref} className="font-display text-lg text-kashi-white">
           {brand}
         </a>
         <div className="flex items-center gap-2">{children}</div>

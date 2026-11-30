@@ -32,7 +32,7 @@ export default async function CreditsPage({ params }: PageProps<"/[locale]/credi
     <main id="content" className="container-kashi min-h-dvh pb-24 pt-32">
       <NoPromo />
       <Static>
-      <h1 className="text-h2 text-glow">{t("title")}</h1>
+      <h1 className="text-h2">{t("title")}</h1>
       <p className="mt-6 max-w-2xl text-lg text-kashi-ash/90">{t("intro")}</p>
       <p className="mt-3 max-w-2xl text-kashi-ash/80">{t("changes")}</p>
       <h2 className="mt-12 text-h3 text-kashi-white">{t("photos")}</h2>

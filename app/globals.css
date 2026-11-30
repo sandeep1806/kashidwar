@@ -358,7 +358,6 @@ html.lenis, html.lenis body { height: auto; }
 .photo-fade.photo-zoom { transition: opacity 700ms var(--ease-enter), transform 700ms var(--ease-enter); }
 @media (scripting: none) { .photo-fade { opacity: 1; } }
 .photo-zoom { transition: transform 700ms var(--ease-enter); }
-.group:hover .photo-zoom { transform: scale(1.05); }
 .cv-auto { content-visibility: auto; contain-intrinsic-size: auto 80vh; }
 footer.cv-auto { contain-intrinsic-size: auto 130vh; }
 @media (min-width: 1024px) { footer.cv-auto { contain-intrinsic-size: auto 56vh; } }
@@ -459,10 +458,6 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
   color: var(--kashi-diya); font-size: 14px; box-shadow: 0 0 14px rgba(255, 210, 122, 0.35); cursor: pointer;
 }
 
-/* Phase 5: status pulse (under construction) */
-@keyframes status-pulse { 0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(224, 120, 42, 0.6); } 50% { opacity: 0.6; box-shadow: 0 0 0 5px rgba(224, 120, 42, 0); } }
-.status-pulse { animation: status-pulse 1.8s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .status-pulse { animation: none; } }
 
 /* Phase 8: aarti finale + sound toggle */
 .aarti-glow {
@@ -537,15 +532,14 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
   100% { opacity: 0; transform: translate3d(var(--drift, 20px), calc(var(--rise, 320px) * -1), 0) scale(0.4); }
 }
 
-/* Desktop card hover: gentle lift, gold edge glow, subtle photo zoom */
+/* Desktop card hover: a gold edge, a slightly raised surface and a 2px lift (no glow, no zoom) */
 @media (hover: hover) and (pointer: fine) {
-  .card-lift { transition: translate 0.5s var(--ease-enter), box-shadow 0.5s var(--ease-enter), border-color 0.5s var(--ease-enter); }
+  .card-lift { transition: translate 0.3s var(--ease-enter), border-color 0.3s var(--ease-enter), background-color 0.3s var(--ease-enter); }
   .card-lift:hover, .card-lift:focus-within {
-    translate: 0 -6px;
-    border-color: color-mix(in oklab, var(--kashi-diya) 60%, transparent);
-    box-shadow: 0 0 0 1px color-mix(in oklab, var(--kashi-diya) 30%, transparent), 0 18px 40px -20px rgba(0, 0, 0, 0.7), 0 0 32px -6px color-mix(in oklab, var(--kashi-diya) 45%, transparent);
+    translate: 0 -2px;
+    border-color: color-mix(in oklab, var(--kashi-diya) 50%, transparent);
+    background-color: color-mix(in oklab, var(--kashi-indigo) 60%, transparent);
   }
-  .card-lift:hover .photo-zoom { transform: scale(1.06); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -564,7 +558,7 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
 .visual-hero { position: relative; height: clamp(320px, 62vw, 72vh); overflow: hidden; background: var(--kashi-indigo); }
 @media (min-width: 1024px) {
   .visual-hero-wrap { width: 100%; max-width: var(--content-max); margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
-  .visual-hero { height: clamp(420px, 46vw, 72vh); border-radius: 50% 50% var(--radius-kashi) var(--radius-kashi) / 22% 22% var(--radius-kashi) var(--radius-kashi); border: 1px solid color-mix(in oklab, var(--kashi-rudraksha) 60%, transparent); box-shadow: var(--shadow-glow); }
+  .visual-hero { height: clamp(420px, 46vw, 72vh); border-radius: 50% 50% var(--radius-kashi) var(--radius-kashi) / 22% 22% var(--radius-kashi) var(--radius-kashi); border: 1px solid color-mix(in oklab, var(--kashi-rudraksha) 60%, transparent); }
 }
 .visual-hero .photo-blur { filter: blur(14px); }
 .visual-hero-shade { position: absolute; inset: 0; pointer-events: none;
@@ -591,7 +585,7 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
 @media (min-width: 768px) { .fact-strip { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); } }
 .fact { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.9rem 1rem; background: color-mix(in oklab, var(--kashi-indigo) 70%, var(--kashi-night)); }
 .fact-icon { width: 1.35rem; height: 1.35rem; flex: none; margin-top: 0.1rem; color: var(--kashi-diya); }
-.fact-label { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.16em; color: color-mix(in oklab, var(--kashi-diya) 85%, transparent); }
+.fact-label { display: block; font-size: 0.75rem; font-weight: 500; color: color-mix(in oklab, var(--kashi-diya) 85%, transparent); }
 .fact-value { display: block; margin-top: 0.2rem; font-size: 0.95rem; line-height: 1.4; color: var(--kashi-white); overflow-wrap: anywhere; }
 
 /* Glance tiles */
@@ -602,7 +596,7 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
   border: 1px solid color-mix(in oklab, var(--kashi-rudraksha) 60%, transparent); background: color-mix(in oklab, var(--kashi-indigo) 40%, transparent); }
 a.glance-tile:hover .glance-value { color: var(--kashi-marigold); }
 .glance-icon { width: 1.5rem; height: 1.5rem; color: var(--kashi-diya); }
-.glance-label { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.16em; color: color-mix(in oklab, var(--kashi-ash) 70%, transparent); }
+.glance-label { display: block; font-size: 0.75rem; font-weight: 500; color: color-mix(in oklab, var(--kashi-ash) 70%, transparent); }
 .glance-value { display: block; font-size: 1rem; line-height: 1.35; color: var(--kashi-white); }
 .glance-note { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: color-mix(in oklab, var(--kashi-ash) 70%, transparent); }
 
@@ -624,7 +618,6 @@ a.glance-tile:hover .glance-value { color: var(--kashi-marigold); }
 }
 .gallery-frame { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-kashi); cursor: zoom-in;
   border: 1px solid color-mix(in oklab, var(--kashi-rudraksha) 60%, transparent); background: var(--kashi-indigo); }
-.gallery-frame:hover .photo-zoom { transform: scale(1.05); }
 .gallery-expand { position: absolute; right: 0.6rem; bottom: 0.6rem; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 999px; color: var(--kashi-white);
   background: color-mix(in oklab, var(--kashi-night) 75%, transparent); opacity: 0.9; }
 .gallery-caption { margin-top: 0.5rem; font-size: 0.8rem; line-height: 1.4; color: color-mix(in oklab, var(--kashi-ash) 75%, transparent);

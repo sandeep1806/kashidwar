@@ -22,7 +22,7 @@ export default function FaithTiles({ tiles, labels }: { tiles: FaithTile[]; labe
           </div>
           <p className="mt-4 text-kashi-ash/90">{f.essence}</p>
           <figure className="mt-5 border-t border-kashi-diya/20 pt-4">
-            <figcaption className="text-[0.65rem] uppercase tracking-[0.2em] text-kashi-diya/70">{labels.verseLabel}</figcaption>
+            <figcaption className="text-xs font-medium text-kashi-diya/70">{labels.verseLabel}</figcaption>
             <blockquote className="mt-2">
               <p lang={f.verse.lang} dir={f.verse.dir} className="font-display text-xl leading-snug text-kashi-white">{f.verse.original}</p>
               <p className="mt-1 text-sm italic text-kashi-ash/75">{f.verse.transliteration}</p>
