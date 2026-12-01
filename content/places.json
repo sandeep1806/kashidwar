@@ -1481,10 +1481,12 @@
           "duration": "30 से 45 मिनट",
           "season": "अक्टूबर से मार्च; भैरव अष्टमी (नवंबर-दिसंबर)"
         },
-        "seoTitle": "काल भैरव मंदिर वाराणसी: दर्शन का समय, खुलने-बंद होने का समय, इतिहास"
+        "seoTitle": "काल भैरव मंदिर वाराणसी: दर्शन का समय, खुलने-बंद होने का समय, इतिहास",
+        "seoDescription": "काल भैरव मंदिर सुबह 5 से रात 9:30 बजे तक खुला रहता है (दोपहर में भोग के समय थोड़ी देर बंद); प्रवेश निःशुल्क है। दर्शन का समय, इतिहास और आने का तरीका।"
       }
     },
-    "seoTitle": "Kaal Bhairav Temple Varanasi: darshan timings, opening & closing time, history"
+    "seoTitle": "Kaal Bhairav Temple Varanasi: darshan timings, opening & closing time, history",
+    "seoDescription": "Kaal Bhairav Temple is open 05:00-21:30 (a brief midday closure for bhog); entry is free. Darshan timings, history and visiting tips for Kashi's kotwal."
   },
   {
     "id": "tulsi-manas",
@@ -2168,11 +2170,6 @@
       {
         "title": "The Sikh Encyclopedia (based on Harbans Singh, Encyclopaedia of Sikhism, Punjabi University) — Varanasi",
         "url": "https://thesikhencyclopedia.com/varanasi",
-        "accessed": "2026-11-06"
-      },
-      {
-        "title": "Kashi Official Web Portal — Sri Guru Nanak Dev Ji Gurudwara (Guru Ka Bagh)",
-        "url": "https://kashi.gov.in/listing-details/sri-guru-nanak-dev-ji-gurudwara",
         "accessed": "2026-11-06"
       }
     ],
@@ -2920,9 +2917,13 @@
           "entry": "निःशुल्क",
           "duration": "20–30 मिनट",
           "season": "अक्टूबर–मार्च; श्रावण सोमवार (जुलाई–अगस्त) स्नान की भीड़ के लिए"
-        }
+        },
+        "seoTitle": "केदार घाट वाराणसी: गौरी केदारेश्वर मंदिर, स्थान और समय",
+        "seoDescription": "केदार घाट दशाश्वमेध और अस्सी घाट के बीचोबीच है, गोदौलिया से सोनारपुरा होते हुए करीब पंद्रह मिनट पैदल। गौरी केदारेश्वर मंदिर का समय, प्रवेश और जानकारी।"
       }
-    }
+    },
+    "seoTitle": "Kedar Ghat, Varanasi: Distance from Assi Ghat & Timings",
+    "seoDescription": "Kedar Ghat is about a 15-minute walk south of Dashashwamedh via Sonarpura, midway to Assi Ghat. Gauri Kedareshwar temple timings, entry and visiting tips."
   },
   {
     "id": "man-mandir-ghat",
@@ -4563,9 +4564,13 @@
           "entry": "कोई टिकट नहीं बताया गया",
           "duration": "20 से 30 मिनट",
           "season": "अक्टूबर से मार्च; लोलार्क षष्ठी (अगस्त–सितंबर)"
-        }
+        },
+        "seoTitle": "लोलार्क कुंड वाराणसी: जाने का रास्ता, समय और इतिहास",
+        "seoDescription": "लोलार्क कुंड तुलसी घाट से थोड़ी चढ़ाई पर भदैनी में है; अस्सी से गली के रास्ते भी पहुँचा जा सकता है। समय, प्रवेश और लोलार्क षष्ठी स्नान मेले की जानकारी।"
       }
-    }
+    },
+    "seoTitle": "Lolark Kund, Varanasi: How to Reach, Timings & History",
+    "seoDescription": "Lolark Kund is a short climb from Tulsi Ghat in Bhadaini, also reachable by lane from Assi Ghat. Timings, entry and the Lolark Shashthi bathing fair."
   },
   {
     "id": "kardameshwar-mahadev",
@@ -5790,7 +5795,7 @@
       "crowd": "quiet",
       "photography": "allowed",
       "dress": "modest",
-      "verified": false,
+      "verified": true,
       "sources": [
         {
           "title": "UP Tourism, Pawan Path — Shri Ruru Bhairav, B.4/16 Hanuman Ghat (05:00–10:00, 17:00–21:30)",
@@ -5841,8 +5846,12 @@
           "entry": "कोई टिकट नहीं बताया गया",
           "duration": "30 से 60 मिनट",
           "season": "अक्टूबर से मार्च; काशी तमिल संगमम (प्रायः नवंबर–दिसंबर)"
-        }
+        },
+        "seoTitle": "हनुमान घाट वाराणसी: रामेश्वरम घाट का इतिहास और दर्शन",
+        "seoDescription": "हनुमान घाट शिवाला और हरिश्चंद्र घाट के बीच है, पहले रामेश्वरम घाट कहलाता था। कांची मठ, बड़े हनुमान मंदिर और रामेश्वर लिंग के दर्शन समय व जानकारी।"
       }
-    }
+    },
+    "seoTitle": "Hanuman Ghat, Varanasi: Rameshwaram Ghat's History & Temples",
+    "seoDescription": "Hanuman Ghat, between Shivala and Harishchandra, was once Rameshwaram Ghat. Kanchi Math, Bade Hanuman shrine and Rameshvara linga timings and entry."
   }
 ]
