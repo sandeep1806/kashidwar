@@ -2470,9 +2470,13 @@
           "entry": "निःशुल्क",
           "duration": "20–30 मिनट",
           "season": "अक्टूबर–मार्च; देव दीपावली (कार्तिक पूर्णिमा, नवंबर)"
-        }
+        },
+        "seoTitle": "चेत सिंह घाट वाराणसी: अस्सी घाट से दूरी, किला और इतिहास",
+        "seoDescription": "अस्सी घाट से पैदल दस मिनट उत्तर में। 1781 में राजा चेत सिंह यहीं वॉरेन हेस्टिंग्स से बचकर दीवार से नाव तक उतरे; किला देर दोपहर की धूप में सबसे अच्छा लगता है।"
       }
-    }
+    },
+    "seoTitle": "Chet Singh Ghat, Varanasi: Distance from Assi Ghat & Fort",
+    "seoDescription": "About ten minutes on foot north of Assi Ghat. See the sandstone fort where Raja Chet Singh escaped Warren Hastings in 1781, best in late-afternoon light."
   },
   {
     "id": "tulsi-ghat",
@@ -3204,9 +3208,13 @@
           "entry": "निःशुल्क",
           "duration": "20–40 मिनट",
           "season": "अक्टूबर–मार्च; स्वर्ण प्रतिमा के लिए अन्नकूट (दीपावली के अगले दिन)"
-        }
+        },
+        "seoTitle": "अन्नपूर्णा मंदिर वाराणसी: भोग और प्रसाद का समय, दर्शन",
+        "seoDescription": "दर्शन सुबह 4 से रात 10 बजे तक, आरती भोर, शाम 8:30 और रात 10 बजे; दोपहर में भोग का संक्षिप्त बंद। मुफ़्त रसोई रोज़ प्रसाद खिलाती है, विश्वनाथ के पास।"
       }
-    }
+    },
+    "seoTitle": "Annapurna Mandir Varanasi: Bhog & Prasad Timing",
+    "seoDescription": "Opens 04:00-22:00, with aartis at dawn, 20:30 and 22:00, and a brief Bhog closure near noon. The kitchen serves free prasad daily, near Kashi Vishwanath."
   },
   {
     "id": "vishalakshi-temple",
@@ -3474,9 +3482,13 @@
           "entry": "निःशुल्क",
           "duration": "10–20 मिनट",
           "season": "अक्टूबर–मार्च; देव दीपावली (नवंबर)"
-        }
+        },
+        "seoTitle": "गंगा महल घाट वाराणसी: अस्सी घाट से दूरी, पहचान और इतिहास",
+        "seoDescription": "अस्सी घाट से पैदल दो मिनट उत्तर, 1830 में बने राजपूत शैली के महल के नीचे। यह दक्षिणी गंगा महल घाट है, पंचगंगा वाला घाट अलग है।"
       }
-    }
+    },
+    "seoTitle": "Ganga Mahal Ghat, Varanasi: Distance from Assi Ghat, History",
+    "seoDescription": "A two-minute walk north of Assi Ghat, below an 1830 Rajput-style palace of Benares' Narayan rulers; this quieter ghat has a namesake near Panchganga."
   },
   {
     "id": "swarved-mahamandir",
