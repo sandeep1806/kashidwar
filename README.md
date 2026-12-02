@@ -265,7 +265,9 @@ stray scratch files, aborts if anything outside `content/*.json`, `content/guide
 `TRANSLATION_REVIEW.md` changed or a JSON file is invalid, appends the run (model, turns, cost)
 to `content/review-log.json`, commits to `content-review/<date>-<focus>`, pushes, and opens one
 pull request "Daily|Monthly content review <date>" whose body is the agent's summary table plus
-the run's cost. Logs and the raw Claude output are kept in `~/.local/state/kashidwar-review/`.
+the run's cost. The pull request also lists any regional text that has fallen behind English
+(`python3 scripts/stale-i18n.py`, from git history: entries, guide parts and visitor sections whose
+English changed after they were translated) — the cue to ask for a regional catch-up pass. Logs and the raw Claude output are kept in `~/.local/state/kashidwar-review/`.
 
 **On GitHub:** CI (`.github/workflows/ci.yml`: build with the heading-font gate, lint,
 `check-seo`) runs on the pull request; review and merge it by hand; merging deploys.
