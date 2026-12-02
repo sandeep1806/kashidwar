@@ -72,7 +72,7 @@ export default async function ItinerariesPage({ params }: PageProps<"/[locale]/i
                 <a href={href} className="group flex h-full flex-col overflow-hidden rounded-kashi border border-kashi-rudraksha/60 bg-kashi-indigo/40 card-lift">
                   <div className="arch relative mx-3 mt-3 aspect-[16/10] overflow-hidden bg-kashi-indigo">
                     {photo ? <Photo photo={photo} sizes={[["(min-width: 1024px)", "380px", 16 / 10], [null, "92vw", 16 / 10]]} className="photo-zoom" /> : <ArtFallback faith="secular" />}
-                    <span className="absolute left-3 top-3 z-[1] inline-flex items-center gap-1 rounded-full bg-kashi-saffron px-3 py-1 text-xs font-medium text-kashi-night">
+                    <span className="absolute bottom-3 left-3 z-[1] inline-flex items-center gap-1 rounded-full bg-kashi-night/80 px-3 py-1 text-xs font-medium text-kashi-diya">
                       <Icon name="calendar" className="h-3.5 w-3.5" />
                       {t("dayTab", { days: raw.days })}
                     </span>
@@ -86,10 +86,8 @@ export default async function ItinerariesPage({ params }: PageProps<"/[locale]/i
                       <li className="col-span-2 inline-flex items-center gap-1.5"><Icon name="sunrise" className="h-4 w-4 shrink-0 text-kashi-diya" /><span className="line-clamp-1">{first.time} · {first.title}</span></li>
                       <li className="col-span-2 inline-flex items-center gap-1.5"><Icon name="clock" className="h-4 w-4 shrink-0 text-kashi-diya" /><span className="line-clamp-1">{last.time} · {last.title}</span></li>
                     </ul>
-                    <p className="mt-auto flex flex-wrap gap-1.5 pt-4">
-                      {placeIds.slice(0, 5).map((id) => (
-                        <span key={id} className="rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-[0.7rem] text-kashi-ash/85">{getPlace(id) ? displayName(loc, getPlace(id)!).primary : id}</span>
-                      ))}
+                    <p className="mt-auto line-clamp-2 pt-4 text-xs text-kashi-ash/70">
+                      {placeIds.slice(0, 5).map((id) => (getPlace(id) ? displayName(loc, getPlace(id)!).primary : id)).join(" · ")}
                     </p>
                   </div>
                 </a>

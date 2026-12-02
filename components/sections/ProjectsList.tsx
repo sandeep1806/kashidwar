@@ -46,7 +46,7 @@ export function StatusBadge({ status, label }: { status: ProjectStatus; label: s
         ? "border border-kashi-saffron text-kashi-marigold"
         : "border border-kashi-ash/40 text-kashi-ash/80";
   return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[0.7rem] font-medium tracking-wide ${cls}`}>
+    <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium ${cls}`}>
       {status === "under_construction" && <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-kashi-saffron" />}
       {label}
     </span>
@@ -78,9 +78,9 @@ export default function ProjectsList({ groups, labels, carousel, compact = false
                 <CardPhoto photo={p.photo} faith={p.faith} className="card-photo -mx-3 -mt-3 mb-5" carousel={!!carousel} />
                 <div className="flex flex-wrap items-center gap-2">
                   <StatusBadge status={p.status} label={labels.groups[p.status]} />
-                  <span className="rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-[0.7rem] text-kashi-ash/80">{labels.types[p.type]}</span>
+                  <span className="rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-xs text-kashi-ash/80">{labels.types[p.type]}</span>
                   {p.cost && (
-                    <span className="inline-flex items-center gap-1 rounded-full border border-kashi-diya/30 px-2 py-0.5 text-[0.7rem] text-kashi-diya" title={labels.cost}>
+                    <span className="inline-flex items-center gap-1 rounded-full border border-kashi-diya/30 px-2 py-0.5 text-xs text-kashi-diya" title={labels.cost}>
                       <Icon name="ticket" className="h-3.5 w-3.5" />
                       <span className="sr-only">{labels.cost}: </span>
                       {p.cost}

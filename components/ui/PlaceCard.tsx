@@ -71,13 +71,13 @@ export default function PlaceCard({
             {faiths.map((f) => (
               <span
                 key={f}
-                className="inline-flex items-center gap-1 rounded-full border border-kashi-diya/40 px-2 py-0.5 text-[0.7rem] text-kashi-diya"
+                className="inline-flex items-center gap-1 rounded-full border border-kashi-diya/40 px-2 py-0.5 text-xs text-kashi-diya"
               >
                 <FaithGlyph faith={f} className="h-3.5 w-3.5" />
                 {labels.faiths[f]}
               </span>
             ))}
-            <span className="rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-[0.7rem] text-kashi-ash/80">
+            <span className="rounded-full bg-kashi-rudraksha/50 px-2 py-0.5 text-xs text-kashi-ash/80">
               {labels.types[place.type]}
             </span>
           </div>

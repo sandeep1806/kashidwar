@@ -69,6 +69,7 @@ river water, faint conch. Fade in over 2s; never above -18 dB. Persist choice in
 ## Components
 - **Language switcher**: top-right, shows script sample of each language (नमस्ते / வணக்கம் / নমস্কার …), 12+1 entries, keyboard navigable.
 - **Food card**: one quiet meta line (type in gold · price · the green veg mark), not a row of pills.
+- **Chips** are 12px minimum (never 11px), no letter-spacing. **Itinerary card**: the day count is a quiet dark label on the photo, the stops one muted line (Assi Ghat · Kashi Vishwanath · …). **Progress bars** are solid saffron, never a hue gradient.
 - **Place card**: image (arch frame), name bilingual, faith badge(s), "best time" chip, → detail modal with map pin, story, tips.
 - **Project card**: status badge (Completed = gold, Under construction = saffron with a steady dot, Announced = ash outline; nothing loops), agency, timeline, source links.
 - **Faith tiles**: 7 equal tiles, each with its glyph, one-line essence, key sites in Kashi. Equal size, equal weight, alphabetical or by antiquity — never by "importance".
