@@ -20,6 +20,9 @@ import { getDetails } from "@/lib/details";
 import { getPhoto } from "@/lib/photos";
 import { proseFallsBack } from "@/lib/proseLocale";
 
+/** The same day one year earlier (29 Feb → 28 Feb), as an ISO date. */
+const yearBefore = (iso: string) => `${Number(iso.slice(0, 4)) - 1}${iso.slice(4) === "-02-29" ? "-02-28" : iso.slice(4)}`;
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -112,7 +115,8 @@ export default async function FestivalPage({ params }: PageProps<"/[locale]/fest
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
       isAccessibleForFree: true,
       // Free to attend: one zero-price offer (Google's optional "offers" field; no tickets are sold).
-      offers: { "@type": "Offer", price: 0, priceCurrency: "INR", availability: "https://schema.org/InStock", url: absolute(`/${locale}${path}`) },
+      // validFrom: one year before the start (the "offer" to attend is open from then); stable across builds.
+      offers: { "@type": "Offer", price: 0, priceCurrency: "INR", availability: "https://schema.org/InStock", url: absolute(`/${locale}${path}`), validFrom: yearBefore(dated.startDate) },
       ...(raw.organizer ? { organizer: { "@type": "Organization", name: raw.organizer.name, url: raw.organizer.url } } : {}),
       image: [absolute(photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`)],
       location: {
