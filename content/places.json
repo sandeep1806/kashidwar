@@ -3923,6 +3923,16 @@
         "title": "Sri Mandir — Mrityunjay Mahadev Temple (map coordinates 25.3222, 83.0149)",
         "url": "https://www.srimandir.com/temples/mrityunjayamahadev-temple?lang=en",
         "accessed": "2026-10-30"
+      },
+      {
+        "title": "Wikipedia — Mrityunjay Mahadev Mandir (18th-century building, Dhanvantari well)",
+        "url": "https://en.wikipedia.org/wiki/Mrityunjay_Mahadev_Mandir",
+        "accessed": "2026-12-02"
+      },
+      {
+        "title": "Live VNS (Hindustan Samachar) — Kashi's Mahamrityunjay temple: svayambhu linga, Dhanvantari well, four shringars (5 Jul 2023)",
+        "url": "https://livevns.news/uttar-pradesh/kashi-s-mahamrityunjaya-temple-where-mere-chantinphp/cid11506452.htm",
+        "accessed": "2026-12-02"
       }
     ],
     "i18n": {
@@ -3940,9 +3950,13 @@
           "entry": "कोई टिकट नहीं बताया गया",
           "duration": "30 से 45 मिनट",
           "season": "अक्टूबर से मार्च; सावन (जुलाई-अगस्त), महाशिवरात्रि (फ़रवरी-मार्च)"
-        }
+        },
+        "seoTitle": "महामृत्युंजय मंदिर वाराणसी: दर्शन समय, आरती और धन्वंतरि कूप",
+        "seoDescription": "महामृत्युंजय महादेव मंदिर, दारानगर, वाराणसी: दर्शन लगभग सुबह 4–12 और शाम 5–रात 12 बजे, आरती लगभग 5:30, 6:30, 11:30 बजे; धन्वंतरि कूप, जाप और कैसे पहुँचें।"
       }
-    }
+    },
+    "seoTitle": "Mahamrityunjay Mandir Varanasi: Timings, Aarti & Dhanvantari Well",
+    "seoDescription": "Mahamrityunjay Mahadev temple, Daranagar, Varanasi: darshan about 04:00–12:00 and 17:00–24:00, aarti ~05:30, 18:30, 23:30; the Dhanvantari well, jaap and how to reach."
   },
   {
     "id": "markandey-mahadev",
