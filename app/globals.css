@@ -648,9 +648,9 @@ a.glance-tile:hover .glance-value { color: var(--kashi-marigold); }
 .story-details > summary .icon-chevron { transition: rotate 300ms var(--ease-enter); }
 .story-details[open] > summary .icon-chevron { rotate: 90deg; }
 
-/* Project progress (home + listing cards): thin saffron bar, gold when complete */
+/* Project progress (home + listing cards): thin solid saffron bar */
 .progress { position: relative; height: 4px; overflow: hidden; border-radius: 999px; background: color-mix(in oklab, var(--kashi-rudraksha) 55%, transparent); }
-.progress-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--kashi-saffron), var(--kashi-diya)); }
+.progress-fill { display: block; height: 100%; border-radius: 999px; background: var(--kashi-saffron); }
 
 /* Project milestones: a vertical line of gold dots, the pending step hollow */
 .milestones { position: relative; display: grid; gap: 0.9rem; padding-left: 1.6rem; }
