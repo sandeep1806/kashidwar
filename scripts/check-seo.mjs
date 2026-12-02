@@ -222,6 +222,12 @@ for (const [name, re] of [["sitemap.xml.body", /<loc>([^<]+)<\/loc>/g], ["sitema
   if (stray.length) problems.push(`${name}: lists noindexed locales ${stray.join(", ")}`);
   const hl = [...body.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].filter((m) => m[1] !== "x-default" && !INDEXED.includes(new URL(m[2]).pathname.split("/")[1]));
   if (hl.length) problems.push(`${name}: ${hl.length} hreflang alternates point at noindexed locales`);
+  if (name === "sitemap.xml.body") {
+    // Real change dates (scripts/gen-lastmod.mjs), not the build time on every URL.
+    const days = new Set([...body.matchAll(/<lastmod>([^<]{10})/g)].map((m) => m[1]));
+    if (days.size < 5) problems.push(`${name}: only ${days.size} distinct <lastmod> day(s); was the build a shallow git checkout? (lib/lastmod.generated.json)`);
+    console.log(`${name}: ${days.size} distinct lastmod days`);
+  }
   console.log(`${name}: ${locs.length} URLs`);
 }
 for (const [t, fs] of titles) if (fs.length > 1) problems.push(`duplicate title "${t}" on ${fs.length} pages: ${fs.slice(0, 3).map((f) => relative(dir, f)).join(", ")}`);
