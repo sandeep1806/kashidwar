@@ -1,7 +1,7 @@
 {
   "slug": "currency-exchange-in-varanasi",
   "published": "2026-11-04",
-  "updated": "2026-11-04",
+  "updated": "2026-12-02",
   "photo": "places/dashashwamedh-ghat#3",
   "title_en": "Currency exchange in Varanasi: where to change money, ATMs, rules",
   "title_hi": "वाराणसी में मनी एक्सचेंज: विदेशी मुद्रा कहाँ बदलें, एटीएम और नियम",
@@ -135,10 +135,10 @@
       "heading_en": "UPI for foreign visitors",
       "heading_hi": "विदेशी पर्यटकों के लिए यूपीआई",
       "body_en": [
-        "UPI is how most of Varanasi pays, and foreign visitors can now use it without an Indian bank account through UPI One World, a prepaid UPI wallet from NPCI. You open it with your passport and a valid visa through an authorised issuer, load it with your international card, and pay by scanning any UPI QR code. NPCI lists no transaction or onboarding fee, and unused balance can go back to your card under the exchange rules. Issuers include Pine Labs, Transcorp and Tri O Tech; it was offered at Delhi airport in February 2026, but we found no counter in Varanasi, so set it up through an issuer's app before you arrive."
+        "UPI is how most of Varanasi pays, and foreign visitors can now use it without an Indian bank account through UPI One World, a prepaid UPI wallet from NPCI. You open it with your passport and a valid visa through an authorised issuer, load it with your international card, and pay by scanning any UPI QR code; unused balance can be refunded to the card you paid with. Check the issuer's app for any fees before you load money. It was offered at Delhi airport in February 2026, but we found no counter in Varanasi, so set it up through an issuer's app before you arrive."
       ],
       "body_hi": [
-        "वाराणसी में ज़्यादातर भुगतान यूपीआई से होता है, और विदेशी पर्यटक अब बिना भारतीय बैंक खाते के एनपीसीआई के प्रीपेड यूपीआई वॉलेट, यूपीआई वन वर्ल्ड, से इसका उपयोग कर सकते हैं। इसे पासपोर्ट और वैध वीज़ा के साथ किसी अधिकृत जारीकर्ता से खोलते हैं, अपने अंतरराष्ट्रीय कार्ड से पैसे डालते हैं, और कोई भी यूपीआई क्यूआर कोड स्कैन करके भुगतान करते हैं। एनपीसीआई कोई लेनदेन या ऑनबोर्डिंग शुल्क नहीं बताता, और बचा पैसा विनिमय नियमों के तहत कार्ड पर वापस जा सकता है। जारीकर्ताओं में पाइन लैब्स, ट्रांसकॉर्प और ट्राई ओ टेक हैं; फ़रवरी 2026 में यह दिल्ली एयरपोर्ट पर मिला था, पर वाराणसी में हमें कोई काउंटर नहीं मिला, इसलिए आने से पहले किसी जारीकर्ता के ऐप से इसे सेट कर लें।"
+        "वाराणसी में ज़्यादातर भुगतान यूपीआई से होता है, और विदेशी पर्यटक अब बिना भारतीय बैंक खाते के एनपीसीआई के प्रीपेड यूपीआई वॉलेट, यूपीआई वन वर्ल्ड, से इसका उपयोग कर सकते हैं। इसे पासपोर्ट और वैध वीज़ा के साथ किसी अधिकृत जारीकर्ता से खोलते हैं, अपने अंतरराष्ट्रीय कार्ड से पैसे डालते हैं, और कोई भी यूपीआई क्यूआर कोड स्कैन करके भुगतान करते हैं; बचा पैसा उसी कार्ड पर वापस हो सकता है जिससे भुगतान किया था। पैसे डालने से पहले जारीकर्ता के ऐप में शुल्क देख लें। फ़रवरी 2026 में यह दिल्ली एयरपोर्ट पर मिला था, पर वाराणसी में हमें कोई काउंटर नहीं मिला, इसलिए आने से पहले किसी जारीकर्ता के ऐप से इसे सेट कर लें।"
       ],
       "sources": [
         5,
@@ -285,9 +285,9 @@
       "accessed": "2026-11-04"
     },
     {
-      "title": "NPCI — UPI One World: UPI wallet for foreign nationals and NRIs (issuers, how it works, fees)",
-      "url": "https://www.npci.org.in/product/upi-global-acceptance/upi-one-world",
-      "accessed": "2026-11-04"
+      "title": "NPCI — press release: 'UPI One World' wallet service extends to all inbound international travellers (22 Jul 2024) (archived)",
+      "url": "https://web.archive.org/web/20240727012257/https://www.npci.org.in/PDF/npci/press-releases/2024/NPCI-Press-Release-%E2%80%9CUPI-One-World%E2%80%9D-wallet-service-extends-to-all-inbound-international-travellers.pdf",
+      "accessed": "2026-12-02"
     },
     {
       "title": "NPCI — UPI One World brand guidelines (eligibility: passport and valid visa)",
