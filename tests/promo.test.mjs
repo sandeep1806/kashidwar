@@ -1,7 +1,7 @@
 // Unit tests for the house-ad helpers: `npm test` (Node's test runner with type stripping, no extra dependencies).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { PROMO_DISMISS_DAYS, isDismissed, pickHeadline, promoEnabled } from "../lib/promo.ts";
+import { OFFERS, PROMO_DISMISS_DAYS, isDismissed, pickHeadline, pickOffer, promoEnabled } from "../lib/promo.ts";
 
 const DAY = 24 * 60 * 60 * 1000;
 const NOW = Date.UTC(2026, 10, 4, 12);
@@ -45,4 +45,21 @@ test("the card uses the default headline unless the page marks a frustrated outc
   assert.equal(pickHeadline(copy, "card", null), copy.headline);
   assert.equal(pickHeadline(copy, "card", "   "), copy.headline);
   assert.equal(pickHeadline(copy, "card", "Ropeway not open yet?"), "Ropeway not open yet? Fly instead with ₹1,000 off");
+});
+
+test("train pages get the IRCTC card in every language", () => {
+  for (const p of ["/en/guides/how-to-reach-varanasi", "/hi/guides/varanasi-to-sarnath", "/ta/itineraries", "/en/itineraries/two-days", "/bn/guides/kashi-tamil-sangamam-2026"]) assert.equal(pickOffer(p), "rbl-irctc", p);
+});
+
+test("flights and forex get the air-miles card; airport and lounges get Scapia", () => {
+  for (const p of ["/hi/guides/flights-to-varanasi", "/en/guides/currency-exchange-in-varanasi"]) assert.equal(pickOffer(p), "hsbc-travelone", p);
+  for (const p of ["/en/guides/varanasi-airport", "/ta/guides/lounges-in-varanasi"]) assert.equal(pickOffer(p), "scapia", p);
+});
+
+test("other pages get a stable offer, the same in every locale, and all three appear", () => {
+  assert.equal(pickOffer("/en/places/assi-ghat"), pickOffer("/ta/places/assi-ghat"));
+  assert.equal(pickOffer("/en/places/assi-ghat"), pickOffer("/en/places/assi-ghat"));
+  const seen = new Set(["assi-ghat", "sarnath", "kaal-bhairav", "durga-kund", "namo-ghat", "tulsi-ghat", "kedar-ghat", "ramnagar-fort", "manikarnika-ghat"].map((id) => pickOffer(`/en/places/${id}`)));
+  assert.deepEqual([...seen].sort(), [...OFFERS].sort());
+  assert.ok(OFFERS.includes(pickOffer("")) && OFFERS.includes(pickOffer("/en")));
 });

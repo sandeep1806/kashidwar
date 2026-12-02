@@ -542,5 +542,33 @@
     "all": "All posts",
     "visit": "Plan your visit",
     "history": "History and story"
+  },
+  "promoRbl": {
+    "headline": "Coming by train? Earn points on every IRCTC ticket and wait in the railway lounge",
+    "support": "The IRCTC RBL Bank credit card gives 5 reward points per ₹200 on IRCTC train tickets (1 point = ₹1 on IRCTC), up to 8 IRCTC Executive Lounge visits a year and a 1% waiver on the IRCTC transaction charge.",
+    "short": "Coming by train? Points on IRCTC tickets + railway lounge visits",
+    "cta": "Apply for the IRCTC card",
+    "perks": [
+      "5 points per ₹200 on IRCTC tickets*",
+      "Up to 8 railway lounge visits a year*",
+      "1% IRCTC charge waiver*",
+      "Fee ₹500 + GST a year"
+    ],
+    "barPerks": "IRCTC points · Railway lounges*",
+    "footnote": "*Points capped at 1,000 a month; lounge visits at most 2 a quarter, primary card only; charge waiver on tickets up to ₹5,000, at most ₹200 a month. Full terms on RBL Bank's site."
+  },
+  "promoHsbc": {
+    "headline": "Fly to Varanasi on points: 4 reward points per ₹100 on travel, and 10 airport lounge visits a year",
+    "support": "HSBC TravelOne earns 4 reward points per ₹100 on flights, travel sites and foreign-currency spends (2 on everything else, no cap), turns them into airline and hotel points in the app, and includes 6 domestic and 4 international airport lounge visits a year.",
+    "short": "4 points per ₹100 on flights + 10 airport lounge visits a year",
+    "cta": "Apply for TravelOne",
+    "perks": [
+      "4 points per ₹100 on travel*",
+      "Air miles 1:1 with most airlines*",
+      "6 domestic + 4 international lounges a year*",
+      "Fee ₹4,999, waived on ₹8 lakh spend*"
+    ],
+    "barPerks": "Air miles · 10 lounge visits*",
+    "footnote": "*Joining and annual fee ₹4,999; the annual fee is reversed when yearly spend exceeds ₹8 lakh; transfer ratios vary by partner. Full terms on HSBC's site."
   }
 }
