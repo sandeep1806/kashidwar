@@ -251,6 +251,10 @@ BRANCH="content-review/${TODAY}-${TAG}"
 if git -C "$REPO" ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then BRANCH="${BRANCH}-$(TZ=Asia/Kolkata date +%H%M)"; fi
 git switch -q -c "$BRANCH"
 git commit -q -m "${KIND} content review ${TODAY} (${TAG})"
+# Regional text that has fallen behind English (this review edits English and Hindi only):
+# listed in the pull request so the owner can ask for a translation catch-up. Never fatal.
+STALE=$(python3 scripts/stale-i18n.py --markdown 2>>"$LOG" || true)
+if [ -n "$STALE" ]; then printf '\n%s\n' "$STALE" >> "$BODY"; echo "Regional text behind English: $(printf '%s\n' "$STALE" | grep -c '^- ') items (listed in the PR)" | tee -a "$LOG"; fi
 git push -q origin "$BRANCH"
 TITLE="${KIND} content review ${TODAY}"; [ "$FOCUS" = blog ] && TITLE="Blog post ${TODAY} (Kashi A to Z)"
 URL=$(cd "$REPO" && gh pr create --base redesign --head "$BRANCH" --title "$TITLE" --body-file "$BODY")
