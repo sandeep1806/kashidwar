@@ -1,10 +1,47 @@
 /**
- * House ad for the Scapia travel credit card, shown until AdSense is approved
- * (components/ui/Promo.tsx). Pure helpers with no imports, so tests/promo.test.mjs
- * can load this file directly with Node's type stripping.
+ * House ads for travel credit cards, shown until AdSense is approved
+ * (components/ui/Promo.tsx): Scapia (direct referral) and two cards through ReferMyCard by
+ * CashKaro. One offer per page, chosen from the page path. Pure helpers with no imports, so
+ * tests/promo.test.mjs can load this file directly with Node's type stripping.
  */
 
-export const PROMO_URL = "https://apply.scapia.cards/landing_page?referral_code=a2rjio";
+export const OFFERS = ["scapia", "rbl-irctc", "hsbc-travelone"] as const;
+export type OfferId = (typeof OFFERS)[number];
+
+/** Referral links (the owner's). The card copy lives in messages: promo, promoRbl, promoHsbc. */
+export const OFFER_URLS: Record<OfferId, string> = {
+  scapia: "https://apply.scapia.cards/landing_page?referral_code=a2rjio",
+  "rbl-irctc": "https://refermycard.in/s/MXaxDEF",
+  "hsbc-travelone": "https://refermycard.in/s/zWhydf5",
+};
+/** Kept for callers of the single-offer version. */
+export const PROMO_URL = OFFER_URLS.scapia;
+
+/** Pages about getting here by train get the IRCTC card; flights, airport, lounges and forex get a flying card. */
+const TRAIN = /\/(guides\/(how-to-reach-varanasi|varanasi-to-sarnath|varanasi-trip-cost|varanasi-in-2-days|kashi-tamil-sangamam-\d+|ravidas-jayanti-\d+)|itineraries)(\/|$)/;
+/** Flights and foreign spends: the air-miles card. Airport and lounges: Scapia (lounge, meal, spa). */
+const MILES = /\/guides\/(flights-to-varanasi|currency-exchange-in-varanasi)(\/|$)/;
+const AIRPORT = /\/guides\/(varanasi-airport|lounges-in-varanasi)(\/|$)/;
+
+/** A small stable hash, so a page always shows the same offer (no flicker between visits). */
+function hash(s: string): number {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+/**
+ * The offer for a page. Train pages → RBL IRCTC; flights and forex → HSBC TravelOne; airport and
+ * lounges → Scapia; every other page → one of the three. The locale prefix is ignored, so a page
+ * shows the same card in every language.
+ */
+export function pickOffer(pathname: string): OfferId {
+  const path = (pathname || "/").replace(/^\/[a-z]{2}(?=\/|$)/, "") || "/";
+  if (TRAIN.test(path)) return "rbl-irctc";
+  if (MILES.test(path)) return "hsbc-travelone";
+  if (AIRPORT.test(path)) return "scapia";
+  return OFFERS[hash(path) % OFFERS.length];
+}
 /** localStorage key holding the epoch-ms time the visitor closed the promo (no cookie) */
 export const PROMO_DISMISS_KEY = "promoDismissedAt";
 export const PROMO_DISMISS_DAYS = 30;
@@ -33,6 +70,8 @@ export interface PromoCopy {
   perks: string[];
   barPerks: string;
   footnote: string;
+  /** Line icon for the card and bar (plane, train) */
+  icon?: "plane" | "train";
 }
 
 /**

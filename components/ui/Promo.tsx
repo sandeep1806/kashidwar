@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
 import Icon from "@/components/ui/Icon";
-import { PROMO_DISMISS_KEY, PROMO_URL, isDismissed, pickHeadline, type PromoCopy } from "@/lib/promo";
+import { OFFER_URLS, PROMO_DISMISS_KEY, isDismissed, pickHeadline, pickOffer, type OfferId, type PromoCopy } from "@/lib/promo";
 
 type Target = { slot: HTMLElement | null; situation: string | null };
 
@@ -24,7 +24,7 @@ const readDismissed = () => {
  * never disagrees with a stored dismissal. Closing it stores the time in
  * localStorage and hides it on every page (and open tab) for 30 days.
  */
-export default function Promo({ copy }: { copy: PromoCopy }) {
+export default function Promo({ offers }: { offers: Record<OfferId, PromoCopy> }) {
   const pathname = usePathname();
   const [target, setTarget] = useState<Target | null>(null);
   const [dismissed, setDismissed] = useState(true);
@@ -56,13 +56,18 @@ export default function Promo({ copy }: { copy: PromoCopy }) {
 
   if (!target || dismissed) return null;
 
+  // One offer per page, from its path (lib/promo.ts → pickOffer); "Not now" hides them all.
+  const offer = pickOffer(pathname);
+  const copy = offers[offer] ?? offers.scapia;
+  const icon = copy.icon ?? "plane";
+
   const close = () => {
     try {
       window.localStorage.setItem(PROMO_DISMISS_KEY, String(Date.now()));
     } catch {}
     setDismissed(true);
   };
-  const link = { href: PROMO_URL, target: "_blank", rel: "sponsored noopener noreferrer" } as const;
+  const link = { href: OFFER_URLS[offer], target: "_blank", rel: "sponsored noopener noreferrer" } as const;
   const closeButton = (cls: string) => (
     <button type="button" onClick={close} aria-label={copy.close} className={`promo-close ${cls}`}>
       <Icon name="close" className="h-4 w-4" inline />
@@ -75,11 +80,12 @@ export default function Promo({ copy }: { copy: PromoCopy }) {
         {closeButton("absolute right-2 top-2")}
         <div className="flex items-start gap-4 pr-8">
           <span className="guide-card-icon" aria-hidden="true">
-            <Icon name="plane" className="h-5 w-5" inline />
+            <Icon name={icon} className="h-5 w-5" inline />
           </span>
           <p className="min-w-0 font-display text-xl leading-snug text-kashi-white sm:text-2xl">{pickHeadline(copy, "card", target.situation)}</p>
         </div>
         <p className="mt-3 text-base leading-relaxed text-kashi-ash/90 sm:pl-[3.25rem]">{copy.support}</p>
+        <p className="mt-2 text-xs text-kashi-ash/60 sm:pl-[3.25rem]">{copy.sponsored}</p>
         <ul className="mt-4 flex flex-wrap gap-2 text-xs">
           {copy.perks.map((p) => (
             <li key={p} className="rounded-full border border-kashi-diya/40 px-2.5 py-1 text-kashi-diya">{p}</li>
@@ -100,7 +106,7 @@ export default function Promo({ copy }: { copy: PromoCopy }) {
   return (
     <aside aria-label={copy.sponsored} className="promo-bar fixed inset-x-0 bottom-0 z-[85]">
       <div className="container-kashi flex items-center gap-3 py-2">
-        <Icon name="plane" className="h-5 w-5 flex-none text-kashi-diya" inline />
+        <Icon name={icon} className="h-5 w-5 flex-none text-kashi-diya" inline />
         <p className="min-w-0 flex-1 truncate text-sm text-kashi-white">
           {copy.short}
           <span className="text-kashi-diya"> · {copy.barPerks}</span>

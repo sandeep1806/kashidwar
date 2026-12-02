@@ -27,7 +27,7 @@ import { BUILD_DATE } from "@/lib/festivalDates";
 import { ADSENSE_CLIENT, SITE_URL } from "@/lib/site";
 import { placeCount } from "@/lib/content";
 import { adsForLocale } from "@/lib/ads";
-import { promoEnabled, type PromoCopy } from "@/lib/promo";
+import { promoEnabled, type OfferId, type PromoCopy } from "@/lib/promo";
 import "../globals.css";
 
 /**
@@ -115,20 +115,23 @@ export default async function LocaleLayout({
   // Display faces apply at once; body faces are attached after first paint (see DeferredFonts).
   const fonts = fontClassesFor(locale as Locale);
   // House ad until AdSense is approved (components/ui/Promo.tsx); copy in every locale's messages.
-  const promo = await getTranslations("promo");
-  const promoCopy: PromoCopy | null = promoEnabled(process.env.NEXT_PUBLIC_PROMO)
-    ? {
-        headline: promo("headline"),
-        support: promo("support"),
-        short: promo("short"),
-        frustrated: promo.raw("frustrated") as string,
-        cta: promo("cta"),
-        close: promo("close"),
-        sponsored: promo("sponsored"),
-        perks: promo.raw("perks") as string[],
-        barPerks: promo("barPerks"),
-        footnote: promo("footnote"),
-      }
+  const [promo, promoRbl, promoHsbc] = await Promise.all([getTranslations("promo"), getTranslations("promoRbl"), getTranslations("promoHsbc")]);
+  // One copy per offer; "close" and "sponsored" are shared. The frustrated line falls back to the headline.
+  const offerCopy = (m: typeof promo, icon: PromoCopy["icon"]): PromoCopy => ({
+    headline: m("headline"),
+    support: m("support"),
+    short: m("short"),
+    frustrated: m.has("frustrated") ? (m.raw("frustrated") as string) : m("headline"),
+    cta: m("cta"),
+    close: promo("close"),
+    sponsored: promo("sponsored"),
+    perks: m.raw("perks") as string[],
+    barPerks: m("barPerks"),
+    footnote: m("footnote"),
+    icon,
+  });
+  const promoOffers: Record<OfferId, PromoCopy> | null = promoEnabled(process.env.NEXT_PUBLIC_PROMO)
+    ? { scapia: offerCopy(promo, "plane"), "rbl-irctc": offerCopy(promoRbl, "train"), "hsbc-travelone": offerCopy(promoHsbc, "plane") }
     : null;
 
   return (
@@ -170,7 +173,7 @@ export default async function LocaleLayout({
           <SoundToggle labels={{ on: t("soundOn"), off: t("soundOff") }} />
           <IncenseCursor />
           {children}
-          {promoCopy && <Promo copy={promoCopy} />}
+          {promoOffers && <Promo offers={promoOffers} />}
         </SmoothScroll>
       </body>
     </html>
