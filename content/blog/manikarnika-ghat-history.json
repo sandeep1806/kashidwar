@@ -1,17 +1,17 @@
 {
   "slug": "manikarnika-ghat-history",
   "published": "2026-11-24",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "letter": "M",
   "topic": {
     "kind": "places",
     "id": "manikarnika-ghat"
   },
   "photo": "places/manikarnika-ghat#2",
-  "title_en": "Manikarnika Ghat History & Story: Legend, Fire, Temples",
-  "title_hi": "मणिकर्णिका घाट का इतिहास और कहानी: कथा, अग्नि, मंदिर",
-  "description_en": "Manikarnika Ghat history and story: the Kashi Khanda earring legend, who built the ghat (1303, the Peshwas, Ahilyabai), the eternal fire and its temples.",
-  "description_hi": "मणिकर्णिका घाट का इतिहास और कहानी: काशी खंड में कुंडल की कथा, घाट किसने बनवाया (1303, पेशवा, अहिल्याबाई), अखंड अग्नि, मंदिर और आज का घाट।",
+  "title_en": "Manikarnika Ghat Story & History: Shiva's Earring, Eternal Fire",
+  "title_hi": "मणिकर्णिका घाट की कहानी और इतिहास: शिव का कुंडल, अखंड अग्नि",
+  "description_en": "The story of Manikarnika Ghat: Shiva's jewelled earring in the Kashi Khanda, the fire that never goes out, and its history from 1303 to Ahilyabai (1791).",
+  "description_hi": "मणिकर्णिका घाट की कहानी: काशी खंड में शिव का मणि-कुंडल, कभी न बुझने वाली अग्नि, और 1303 से अहिल्याबाई (1791) तक का इतिहास।",
   "lead_en": "Manikarnika is Kashi's great cremation ghat, the Mahashmashan, where in the city's belief death brings release from rebirth. Its story runs from a Purana's legend of a fallen earring, through stone steps laid in 1303 and rebuilt by the Peshwas and Ahilyabai Holkar, to a fire that families say has never gone out. This post separates what tradition holds from what the records show, and ends with how to visit with respect.",
   "lead_hi": "मणिकर्णिका काशी का महाश्मशान है, जहाँ शहर की आस्था में मृत्यु पुनर्जन्म से मुक्ति देती है। इसकी कहानी पुराण में गिरे हुए कुंडल की कथा से शुरू होकर, 1303 में बनी पत्थर की सीढ़ियों, पेशवाओं और अहिल्याबाई होल्कर के पुनर्निर्माण से होती हुई उस अग्नि तक पहुँचती है, जिसके बारे में परिवार कहते हैं कि वह कभी नहीं बुझी। इस लेख में परंपरा की मान्यता और अभिलेखों के तथ्य अलग-अलग बताए गए हैं, और अंत में सम्मान से घाट देखने का तरीका दिया गया है।",
   "facts": [
@@ -362,5 +362,5 @@
       "masan-holi-2027"
     ]
   },
-  "notes": "Blog post 1 of 'Kashi A to Z' (written with the feature, 24 Nov 2026). Queries: manikarnika ghat history / story / history in hindi / name history; मणिकर्णिका घाट का इतिहास. Tradition vs records kept apart. Verse: Kashi Khanda Purvardha ch. 26 v. 65 from Sanskrit Wikisource (moderate; check against a printed edition). Not used (unverified): Raja Moti Chand 1912 platform; Man Singh building the steps; Dattatreya footprints; a June 2026 completion date. Daily cremation counts are reported estimates only. Redevelopment designer disputed (Planner India per Amar Ujala 2023 vs Edifice Consultants per a 2023 press release): not named."
+  "notes": "Blog post 1 of 'Kashi A to Z' (written with the feature, 24 Nov 2026). Queries: manikarnika ghat history / story / history in hindi / name history; मणिकर्णिका घाट का इतिहास. Tradition vs records kept apart. Verse: Kashi Khanda Purvardha ch. 26 v. 65 from Sanskrit Wikisource (moderate; check against a printed edition). Not used (unverified): Raja Moti Chand 1912 platform; Man Singh building the steps; Dattatreya footprints; a June 2026 completion date. Daily cremation counts are reported estimates only. Redevelopment designer disputed (Planner India per Amar Ujala 2023 vs Edifice Consultants per a 2023 press release): not named. UPDATE 2026-12-02 (GSC CTR pass): title/description rewritten for low-CTR queries at positions 5–9."
 }
