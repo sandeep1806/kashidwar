@@ -828,9 +828,9 @@
         "accessed": "2026-09-25"
       },
       {
-        "title": "UNESCO — Ancient Buddhist Site of Sarnath inscribed on the World Heritage List",
-        "url": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list",
-        "accessed": "2026-09-25"
+        "title": "UNESCO World Heritage Committee — Decision 48 COM 8B.17, Ancient Buddhist Site of Sarnath (India)",
+        "url": "https://whc.unesco.org/en/decisions/9171",
+        "accessed": "2026-12-04"
       }
     ],
     "i18n": {
@@ -3701,9 +3701,9 @@
         "accessed": "2026-10-30"
       },
       {
-        "title": "UNESCO — Ancient Buddhist Site of Sarnath inscribed on the World Heritage List (adjacent excavated site)",
-        "url": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list",
-        "accessed": "2026-11-11"
+        "title": "UNESCO World Heritage Committee — Decision 48 COM 8B.17, Ancient Buddhist Site of Sarnath (adjacent excavated site, India)",
+        "url": "https://whc.unesco.org/en/decisions/9171",
+        "accessed": "2026-12-04"
       }
     ],
     "i18n": {
@@ -5062,6 +5062,8 @@
     "id": "sita-samahit-sthal",
     "name_en": "Sita Samahit Sthal, Sitamarhi (day trip)",
     "name_hi": "सीता समाहित स्थल, सीतामढ़ी",
+    "seoTitle": "Sitamarhi, Varanasi: Sita Samahit Sthal & 110-ft Hanuman",
+    "seoDescription": "Sitamarhi is a Sita temple by the Ganga in Bhadohi, 85 km west of Varanasi, with a 110-ft Hanuman statue. How to reach it, what to see and when to go.",
     "names": {
       "ta": "சீதா சமாஹித் ஸ்தல், சீதாமடி (ஒரு நாள் பயணம்)",
       "te": "సీతా సమాహిత్ స్థల్, సీతామఢీ (ఒక రోజు యాత్ర)",
@@ -5135,6 +5137,8 @@
     ],
     "i18n": {
       "hi": {
+        "seoTitle": "सीतामढ़ी, वाराणसी: सीता समाहित स्थल व 110 फ़ुट हनुमान प्रतिमा",
+        "seoDescription": "सीतामढ़ी भदोही में गंगा तट पर सीता मंदिर है, वाराणसी से लगभग 85 किमी पश्चिम, जहाँ 110 फ़ुट ऊँची हनुमान प्रतिमा है। कैसे पहुँचें, क्या देखें और कब जाएँ।",
         "summary": "भदोही ज़िले के सीतामढ़ी में गंगा तट पर स्थित मंदिर, वाराणसी से प्रयागराज की ओर लगभग 85 किमी पश्चिम, उस स्थान पर बना जहाँ परंपरा के अनुसार सीता धरती में समा गईं। वर्तमान परिसर 1990 में पूरा हुआ। इसकी पहचान हनुमान जी की विशाल प्रतिमा है, जो ज़िला प्रशासन के अनुसार 110 फ़ुट ऊँची है।",
         "story": "कहा जाता है कि सीता यहाँ महर्षि वाल्मीकि के आश्रम में रहीं, जहाँ उनके पुत्र लव और कुश ने राम के अश्वमेध का घोड़ा पकड़ा और उनके योद्धाओं को रोके रखा। जब स्वयं राम आए, तो सीता ने अपनी माता धरती से उन्हें वापस ले लेने की प्रार्थना की, और धरती ने उन्हें अपनी गोद में ले लिया।",
         "bestTime": "सर्दियों की सुबहें; यात्रा सहित पूरा दिन रखें। मुख्य पर्व रामनवमी (मार्च–अप्रैल)",

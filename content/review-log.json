@@ -268,5 +268,15 @@
     "costUsd": 11.3,
     "result": "success",
     "run": "local (scripts/content-review.sh)"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "Daily",
+    "focus": "places-4",
+    "model": "claude-sonnet-5",
+    "turns": 82,
+    "costUsd": 3.0,
+    "result": "success",
+    "run": "local (scripts/content-review.sh)"
   }
 ]
