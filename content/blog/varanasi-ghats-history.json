@@ -1,0 +1,335 @@
+{
+  "slug": "varanasi-ghats-history",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "letter": "E",
+  "photo": "places/ganga-mahal-ghat",
+  "title_en": "Varanasi Ghats History: Who Built the 84 Ghats and When",
+  "title_hi": "वाराणसी के घाटों का इतिहास: 84 घाट किसने और कब बनवाए",
+  "description_en": "History of Varanasi's 84 ghats: the five tirthas of tradition, the first stone steps of 1302, the Maratha rebuilding and who built the famous ghats.",
+  "description_hi": "वाराणसी के 84 घाटों का इतिहास: परंपरा के पाँच तीर्थ, 1302 की पहली पत्थर की सीढ़ियाँ, मराठों का पुनर्निर्माण और प्रसिद्ध घाट किसने बनवाए।",
+  "lead_en": "For about 6.5 km the western bank of the Ganga in Varanasi is one long flight of steps, divided by tradition into 84 ghats. They look timeless, but most of the stone is younger than the city's fame: the oldest dated steps are from 1302, most of the riverfront was rebuilt in the 18th century, and the newest ghat opened in 2024. This post keeps what tradition holds apart from what the records show, ghat by ghat and century by century, and ends with how to walk them today.",
+  "lead_hi": "वाराणसी में गंगा का पश्चिमी तट करीब 6.5 किमी तक सीढ़ियों की एक लंबी कतार है, जिसे परंपरा 84 घाटों में बाँटती है। ये घाट सदियों पुराने लगते हैं, पर ज़्यादातर पत्थर शहर की ख्याति से कहीं नया है: सबसे पुरानी तिथि वाली सीढ़ियाँ 1302 की हैं, तट का अधिकांश हिस्सा 18वीं सदी में दोबारा बना, और सबसे नया घाट 2024 में खुला। यह लेख परंपरा की मान्यताओं और अभिलेखों के तथ्यों को अलग-अलग रखते हुए घाट-दर-घाट और सदी-दर-सदी यह कहानी बताता है, और अंत में बताता है कि आज इन घाटों को कैसे देखें।",
+  "facts": [
+    {
+      "icon": "info",
+      "label_en": "Ghats",
+      "label_hi": "घाट",
+      "value_en": "84 by tradition, Assi to Adi Keshava",
+      "value_hi": "परंपरा से 84, अस्सी से आदि केशव तक"
+    },
+    {
+      "icon": "walk",
+      "label_en": "Riverfront",
+      "label_hi": "तट की लंबाई",
+      "value_en": "About 6.5 km of the Ganga's western bank",
+      "value_hi": "गंगा के पश्चिमी तट पर करीब 6.5 किमी"
+    },
+    {
+      "icon": "calendar",
+      "label_en": "First stone steps",
+      "label_hi": "पहली पत्थर की सीढ़ियाँ",
+      "value_en": "Manikarnika, 1302–03",
+      "value_hi": "मणिकर्णिका, 1302–03"
+    },
+    {
+      "icon": "hourglass",
+      "label_en": "Main rebuilding",
+      "label_hi": "मुख्य पुनर्निर्माण",
+      "value_en": "18th century, Maratha patrons",
+      "value_hi": "18वीं सदी, मराठा संरक्षक"
+    },
+    {
+      "icon": "pin",
+      "label_en": "Newest",
+      "label_hi": "सबसे नया",
+      "value_en": "Namo Ghat, inaugurated November 2024",
+      "value_hi": "नमो घाट, नवंबर 2024 में लोकार्पित"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-many-ghats",
+      "heading_en": "What is a ghat, and how many ghats are there in Varanasi?",
+      "heading_hi": "घाट क्या है, और वाराणसी में कितने घाट हैं?",
+      "body_en": [
+        "A ghat is a flight of steps that leads down to a river. In Varanasi the Ganga bends in a crescent and flows north past the city, and the steps line its western bank for about 6.5 km, from Assi Ghat in the south to Adi Keshava Ghat near the mouth of the Varuna in the north. Most ghats are used for bathing and worship; two, Manikarnika and Harishchandra, are cremation grounds.",
+        "Tradition and the geographer Rana P. B. Singh both count 84 ghats. Singh notes that the city's 96 sacred bathing places in the river, its jala tirthas, had gathered around those 84 ghats by the turn of the 16th century. The number is a traditional count rather than a fixed survey: lists that name every landing run a few higher, and two ghats have been added since, Sant Ravidas Ghat south of Assi (2009) and Namo Ghat in the north (2024). The full list, south to north, is on our ghats page."
+      ],
+      "body_hi": [
+        "घाट नदी तक उतरती सीढ़ियों की कतार को कहते हैं। वाराणसी में गंगा अर्धचंद्र आकार में मुड़कर शहर के सामने उत्तर की ओर बहती है, और उसके पश्चिमी तट पर करीब 6.5 किमी तक सीढ़ियाँ बनी हैं, दक्षिण में अस्सी घाट से उत्तर में वरुणा के संगम के पास आदि केशव घाट तक। ज़्यादातर घाट स्नान और पूजा के लिए हैं; दो, मणिकर्णिका और हरिश्चंद्र, श्मशान घाट हैं।",
+        "परंपरा और भूगोलविद राणा पी. बी. सिंह, दोनों 84 घाट गिनते हैं। सिंह लिखते हैं कि गंगा में शहर के 96 पवित्र स्नान-स्थल, यानी जल तीर्थ, 16वीं सदी की शुरुआत तक इन्हीं 84 घाटों के आसपास सिमट गए थे। यह संख्या पारंपरिक गिनती है, कोई तय सर्वेक्षण नहीं: हर छोटे घाट का नाम गिनने वाली सूचियाँ कुछ ज़्यादा घाट बताती हैं, और बाद में दो घाट जुड़े भी हैं, अस्सी के दक्षिण में संत रविदास घाट (2009) और उत्तर में नमो घाट (2024)। दक्षिण से उत्तर तक पूरी सूची हमारे घाट पृष्ठ पर है।"
+      ],
+      "sources": [0, 1, 4, 13, 12]
+    },
+    {
+      "id": "five-tirthas",
+      "heading_en": "The ghats in tradition: the five tirthas of Kashi",
+      "heading_hi": "परंपरा में घाट: काशी के पाँच तीर्थ",
+      "body_en": [
+        "Tradition holds that Kashi's riverfront is a chain of tirthas, crossing places where bathing removes sin, and five of them stand above the rest. According to Rana P. B. Singh, the Matsya Purana, dated to about the 6th century, first names these five: Assi in the south, Dashashwamedh, Manikarnika, Panchganga and Adi Keshava in the north. Together they are the Panchatirthi, and a pilgrimage that bathes at all five covers the whole length of the sacred riverfront.",
+        "Each has its own story in the texts. The Kashi Khanda of the Skanda Purana tells how Brahma performed ten horse sacrifices at Dashashwamedh and how Shiva's jewelled earring fell into the pool Vishnu dug at Manikarnika; our posts on those two ghats give the verses. At Panchganga, tradition says five rivers meet, four of them unseen. These are accounts of faith, told here as tradition, not as history."
+      ],
+      "body_hi": [
+        "परंपरा मानती है कि काशी का गंगा तट तीर्थों की एक श्रृंखला है, यानी ऐसे घाट जहाँ स्नान से पाप धुलते हैं, और इनमें पाँच सबसे ऊपर हैं। राणा पी. बी. सिंह के अनुसार लगभग छठी सदी के माने जाने वाले मत्स्य पुराण में पहली बार ये पाँच नाम मिलते हैं: दक्षिण में अस्सी, दशाश्वमेध, मणिकर्णिका, पंचगंगा और उत्तर में आदि केशव। मिलकर ये पंचतीर्थी कहलाते हैं, और पाँचों में स्नान करने वाली यात्रा पूरे पवित्र तट को नाप लेती है।",
+        "ग्रंथों में हर एक की अपनी कथा है। स्कंद पुराण का काशी खंड बताता है कि ब्रह्मा ने दशाश्वमेध पर दस अश्वमेध यज्ञ किए और शिव का मणिजड़ित कुंडल मणिकर्णिका पर विष्णु के खोदे कुंड में गिरा; इन दोनों घाटों पर हमारे लेखों में श्लोक दिए गए हैं। पंचगंगा पर, परंपरा के अनुसार, पाँच नदियाँ मिलती हैं, जिनमें चार अदृश्य हैं। ये आस्था की कथाएँ हैं, जिन्हें यहाँ परंपरा के रूप में बताया गया है, इतिहास के रूप में नहीं।"
+      ],
+      "sources": [0, 4]
+    },
+    {
+      "id": "oldest-records",
+      "heading_en": "The oldest records: Gupta and Gahadavala inscriptions",
+      "heading_hi": "सबसे पुराने अभिलेख: गुप्त और गहड़वाल शिलालेख",
+      "body_en": [
+        "The written record begins long before the stone steps. Singh notes that Manikarnika is mentioned in Gupta inscriptions of the 4th century CE. In the 11th and 12th centuries inscriptions of the Gahadavala kings name five ghats: Adi Keshava, Vedeshvara, Kapalamochana, Trilochana and Svapneshvara. The Varanasi heritage dossier adds Prahlad Ghat to the ghats these inscriptions mention, and describes Panchganga as a prominent ghat patronised by the Gahadavala royal family.",
+        "These early ghats were not the stone terraces seen today: stone stairs, as the next section shows, began only in the 14th century. The names have outlived whatever steps stood there then."
+      ],
+      "body_hi": [
+        "लिखित प्रमाण पत्थर की सीढ़ियों से बहुत पहले शुरू होते हैं। सिंह लिखते हैं कि मणिकर्णिका का उल्लेख चौथी सदी ईस्वी के गुप्त शिलालेखों में है। 11वीं और 12वीं सदी में गहड़वाल राजाओं के शिलालेखों में पाँच घाटों के नाम मिलते हैं: आदि केशव, वेदेश्वर, कपालमोचन, त्रिलोचन और स्वप्नेश्वर। वाराणसी हेरिटेज डोज़ियर इन शिलालेखों में प्रह्लाद घाट का नाम भी गिनाता है, और पंचगंगा को गहड़वाल राजपरिवार के संरक्षण वाला प्रमुख घाट बताता है।",
+        "ये शुरुआती घाट आज जैसी पत्थर की सीढ़ियाँ नहीं थे: जैसा अगला भाग बताता है, पत्थर की सीढ़ियाँ 14वीं सदी में ही बननी शुरू हुईं। उस समय जो भी सीढ़ियाँ रही हों, नाम उनसे कहीं ज़्यादा टिके।"
+      ],
+      "sources": [0, 3, 2]
+    },
+    {
+      "id": "first-stone-steps",
+      "heading_en": "The first stone steps: from 1302 to Raja Man Singh",
+      "heading_hi": "पहली पत्थर की सीढ़ियाँ: 1302 से राजा मान सिंह तक",
+      "body_en": [
+        "According to Singh, stone-stair ghats began to be built in the 14th century, and the first ghat made pucca, of stone, was Manikarnika, by two royal brothers in 1302–03 whose names are not recorded. Panchganga followed in 1580: the heritage dossier credits Raghunath Tandan, finance secretary to the emperor Akbar, and itself asks whether he is the same man as Todar Mal.",
+        "Around 1600 Raja Man Singh of Amber, Akbar's general, built the palace above the ghat now called Man Mandir; its carved stone balcony is among the oldest work on the riverfront. In 1737 his descendant Sawai Jai Singh II of Jaipur added an astronomical observatory on its roof, the Jantar Mantar that can still be visited."
+      ],
+      "body_hi": [
+        "सिंह के अनुसार पत्थर की सीढ़ियों वाले घाट 14वीं सदी में बनने शुरू हुए, और सबसे पहले पक्का यानी पत्थर का बना घाट मणिकर्णिका था, जिसे 1302–03 में दो राजकुमार भाइयों ने बनवाया; उनके नाम दर्ज नहीं हैं। 1580 में पंचगंगा पक्का हुआ: हेरिटेज डोज़ियर इसका श्रेय सम्राट अकबर के वित्त सचिव रघुनाथ टंडन को देता है, और खुद यह सवाल उठाता है कि क्या वे टोडरमल ही थे।",
+        "करीब 1600 में अकबर के सेनापति, आमेर के राजा मान सिंह ने उस घाट के ऊपर महल बनवाया जो आज मान मंदिर घाट कहलाता है; इसका नक्काशीदार पत्थर का झरोखा तट के सबसे पुराने निर्माणों में है। 1737 में उनके वंशज, जयपुर के सवाई जय सिंह द्वितीय ने इसकी छत पर खगोलीय वेधशाला जोड़ी, जंतर मंतर, जिसे आज भी देखा जा सकता है।"
+      ],
+      "sources": [0, 2, 6]
+    },
+    {
+      "id": "who-built",
+      "heading_en": "Who built the ghats of Varanasi: the Maratha century",
+      "heading_hi": "वाराणसी के घाट किसने बनवाए: मराठों की सदी",
+      "body_en": [
+        "Most of the ghats seen today were rebuilt in the 18th century under Maratha patronage, and the palaces above them followed in the 18th and 19th centuries. The patrons named in the sources are the Peshwas, the Scindias of Gwalior, the Holkars of Indore, the Bhonsles of Nagpur and the Maharajas of Benares. Letters of Sadashiv Naik, the Peshwas' banker in Kashi, record that from 1730 he built ghats with money sent by Peshwa Bajirao I, finishing Dashashwamedh and Manikarnika by 1735; the dossier adds that Bajirao I and Naik rebuilt Panchganga in 1735.",
+        "Ahilyabai Holkar of Indore rebuilt Dashashwamedh in 1775 and Manikarnika in 1791. Raja Ghat was rebuilt by Amrut Rao Peshwa. Around 1830 Maharani Baizabai Scindia rebuilt the ghat that bears her family's name; it proved too heavy for the soft bank, part of it slid into the river, and the Ratneshwar Mahadev temple has leaned at the water's edge ever since. In the same years the Narayan rulers of Benares built the palaces at Assi and the Ganga Mahal just north of it.",
+        "Records from the British period show the riverfront taking its present shape. James Prinsep mapped the city in 1822 and drew the ghats for his Benares Illustrated in the early 1830s; some of his ghat names differ from today's, so his map is a useful check on how names moved."
+      ],
+      "body_hi": [
+        "आज दिखने वाले ज़्यादातर घाट 18वीं सदी में मराठा संरक्षण में दोबारा बने, और उनके ऊपर के महल 18वीं और 19वीं सदी में। स्रोतों में जिन संरक्षकों के नाम हैं, वे हैं पेशवा, ग्वालियर के सिंधिया, इंदौर के होलकर, नागपुर के भोंसले और बनारस के महाराजा। काशी में पेशवाओं के साहूकार सदाशिव नाइक के पत्र बताते हैं कि 1730 से उन्होंने पेशवा बाजीराव प्रथम के भेजे धन से घाट बनवाए और 1735 तक दशाश्वमेध और मणिकर्णिका पूरे किए; डोज़ियर जोड़ता है कि बाजीराव प्रथम और नाइक ने 1735 में पंचगंगा का भी पुनर्निर्माण कराया।",
+        "इंदौर की अहिल्याबाई होलकर ने 1775 में दशाश्वमेध और 1791 में मणिकर्णिका का पुनर्निर्माण कराया। राजा घाट अमृत राव पेशवा ने दोबारा बनवाया। करीब 1830 में महारानी बैजाबाई सिंधिया ने वह घाट बनवाया जो उनके परिवार के नाम से जाना जाता है; यह नरम तट के लिए बहुत भारी निकला, इसका एक हिस्सा नदी में धँस गया, और तब से रत्नेश्वर महादेव मंदिर पानी के किनारे झुका खड़ा है। उन्हीं वर्षों में बनारस के नारायण राजवंश ने अस्सी पर और उसके ठीक उत्तर में गंगा महल के महल बनवाए।",
+        "अंग्रेज़ी दौर के अभिलेख तट को आज का रूप लेते दिखाते हैं। जेम्स प्रिंसेप ने 1822 में शहर का नक्शा बनाया और 1830 के दशक की शुरुआत में अपनी पुस्तक बनारस इलस्ट्रेटेड के लिए घाटों के चित्र बनाए; उनके कुछ घाट-नाम आज से अलग हैं, इसलिए उनका नक्शा यह देखने में काम आता है कि नाम कैसे बदले।"
+      ],
+      "sources": [4, 0, 14, 2, 15, 7, 17, 20]
+    },
+    {
+      "id": "ghat-names",
+      "heading_en": "Kings, saints and faiths: how the ghats got their names",
+      "heading_hi": "राजा, संत और आस्थाएँ: घाटों के नाम कैसे पड़े",
+      "body_en": [
+        "Many ghats are named after a patron or a saint, and their names map the people who came to Kashi. Chet Singh Ghat, once part of Shivala, keeps the name of Raja Chet Singh of Banaras, whom the Governor-General Warren Hastings tried to arrest at his riverside palace in August 1781; the city rose and the Raja escaped by boat. Darbhanga Ghat's palace was built in 1812 by Shridhara Narayana Munshi, a minister of the Nagpur estate, and bought in 1915 by the Maharaja of Darbhanga. At Lalita Ghat, King Rana Bahadur Shah of Nepal, in exile here around 1800, began a copy of Kathmandu's Pashupatinath; the carved-wood Nepali Mandir was completed decades later.",
+        "The saints and faiths of Kashi are on the steps too. Tulsi Ghat is where Goswami Tulsidas lived his last years and died in 1623. Jain Ghat was part of Vachchharaj Ghat until 1931, when Babu Shekhar Chanda, with the support of Jain monks, built it separately; its Digambar temple of 1885 marks Jain tradition's belief that Suparshvanath, the 7th Tirthankara, was born in this neighbourhood, one of four Tirthankaras Jain tradition holds were born in Kashi. Sant Ravidas Ghat, opened in 2009, honours the 15th-century saint Ravidas."
+      ],
+      "body_hi": [
+        "कई घाट किसी संरक्षक या संत के नाम पर हैं, और उनके नाम उन लोगों का नक्शा हैं जो काशी आए। चेत सिंह घाट, जो कभी शिवाला घाट का हिस्सा था, बनारस के राजा चेत सिंह का नाम सँजोए है, जिन्हें अगस्त 1781 में गवर्नर-जनरल वॉरेन हेस्टिंग्स ने उनके नदी किनारे के महल में गिरफ़्तार करने की कोशिश की; शहर उठ खड़ा हुआ और राजा नाव से निकल गए। दरभंगा घाट का महल 1812 में नागपुर रियासत के मंत्री श्रीधर नारायण मुंशी ने बनवाया और 1915 में दरभंगा के महाराजा ने खरीदा। ललिता घाट पर करीब 1800 में यहाँ निर्वासन में रहे नेपाल के राजा रण बहादुर शाह ने काठमांडू के पशुपतिनाथ की प्रतिकृति शुरू की; लकड़ी की नक्काशी वाला नेपाली मंदिर दशकों बाद पूरा हुआ।",
+        "काशी के संत और आस्थाएँ भी सीढ़ियों पर दिखती हैं। तुलसी घाट वह जगह है जहाँ गोस्वामी तुलसीदास ने अंतिम वर्ष बिताए और 1623 में देह त्यागी। जैन घाट 1931 तक वच्छराज घाट का हिस्सा था, जब बाबू शेखर चंद ने जैन मुनियों के सहयोग से इसे अलग बनवाया; इसका 1885 का दिगंबर मंदिर जैन परंपरा की इस मान्यता का स्मारक है कि सातवें तीर्थंकर सुपार्श्वनाथ इसी मोहल्ले में जन्मे, उन चार तीर्थंकरों में से एक जिनका जन्म जैन परंपरा काशी में मानती है। 2009 में खुला संत रविदास घाट 15वीं सदी के संत रविदास को समर्पित है।"
+      ],
+      "sources": [10, 4, 9, 8, 11, 5, 16, 13]
+    },
+    {
+      "id": "modern-ghats",
+      "heading_en": "From 1950 to Namo Ghat: the modern riverfront",
+      "heading_hi": "1950 से नमो घाट तक: आधुनिक गंगा तट",
+      "body_en": [
+        "The work did not stop with the Marathas. Singh notes that since 1950 the Uttar Pradesh government has been closely involved in paving the ghats in stone: it repaired and rebuilt Manikarnika in 1965, its irrigation department made the northern part of Prahlad Ghat pucca in 1988 and renovated Jain Ghat the same year, and a few ghats were finished in stone only around 2003.",
+        "The newest ghats are larger and built for crowds. Sant Ravidas Ghat at Nagwa, south of Assi, opened in 2009. In the north, the old Khidkiya Ghat was rebuilt as Namo Ghat, a broad riverfront with ramps, a jetty and the folded-hands sculptures, and inaugurated in November 2024."
+      ],
+      "body_hi": [
+        "निर्माण मराठों के साथ नहीं रुका। सिंह लिखते हैं कि 1950 से उत्तर प्रदेश सरकार घाटों को पक्का करने में लगातार जुड़ी रही: उसने 1965 में मणिकर्णिका की मरम्मत और पुनर्निर्माण कराया, उसके सिंचाई विभाग ने 1988 में प्रह्लाद घाट का उत्तरी हिस्सा पक्का किया और उसी साल जैन घाट का जीर्णोद्धार किया, और कुछ घाट तो करीब 2003 में जाकर पत्थर के बने।",
+        "सबसे नए घाट बड़े हैं और भीड़ को ध्यान में रखकर बने हैं। अस्सी के दक्षिण में नगवा पर संत रविदास घाट 2009 में खुला। उत्तर में पुराने खिड़किया घाट को नमो घाट के रूप में दोबारा बनाया गया, जिसमें चौड़ा तट, रैंप, जेटी और जुड़े हाथों की मूर्तियाँ हैं, और इसका लोकार्पण नवंबर 2024 में हुआ।"
+      ],
+      "sources": [0, 3, 16, 13, 12]
+    },
+    {
+      "id": "today",
+      "heading_en": "Walking the ghats today",
+      "heading_hi": "आज घाटों पर कैसे घूमें",
+      "body_en": [
+        "The ghats are open at all hours with no entry fee, and outside the monsoon you can walk most of the 6.5 km riverfront on the steps, from Assi to Raj Ghat and Namo Ghat; a morning boat ride shows the whole line of palaces from the water. From July to October the river rises over the lower steps: in 2026 the evening Ganga Aarti at Dashashwamedh moved to a rooftop on 17 August and returned to its platform on 20 October, after 64 days.",
+        "At the two cremation ghats, Manikarnika and Harishchandra, walk past quietly and do not photograph the pyres or mourners. For the order of all 84 ghats, the map and each ghat's page, use our ghats list."
+      ],
+      "body_hi": [
+        "घाट हर समय खुले रहते हैं और कोई प्रवेश शुल्क नहीं है, और मानसून के अलावा आप 6.5 किमी तट का ज़्यादातर हिस्सा सीढ़ियों पर पैदल चल सकते हैं, अस्सी से राजघाट और नमो घाट तक; सुबह की नाव यात्रा पानी से महलों की पूरी कतार दिखाती है। जुलाई से अक्टूबर तक नदी नीचे की सीढ़ियों पर चढ़ आती है: 2026 में दशाश्वमेध की शाम की गंगा आरती 17 अगस्त को छत पर चली गई और 64 दिन बाद 20 अक्टूबर को अपने चबूतरे पर लौटी।",
+        "दोनों श्मशान घाटों, मणिकर्णिका और हरिश्चंद्र, से चुपचाप गुज़रें और चिताओं या शोक मनाते लोगों की तस्वीरें न लें। सभी 84 घाटों का क्रम, नक्शा और हर घाट का पृष्ठ देखने के लिए हमारी घाटों की सूची देखें।"
+      ],
+      "promo": true,
+      "sources": [0, 4, 18, 19]
+    }
+  ],
+  "faq": [
+    {
+      "q_en": "How many ghats are there in Varanasi?",
+      "a_en": "Tradition counts 84 ghats along about 6.5 km of the Ganga's western bank, from Assi in the south to Adi Keshava in the north. Lists that name every landing run a few higher, and Sant Ravidas Ghat (2009) and Namo Ghat (2024) have been added since.",
+      "q_hi": "वाराणसी में कितने घाट हैं?",
+      "a_hi": "परंपरा गंगा के पश्चिमी तट पर करीब 6.5 किमी में दक्षिण में अस्सी से उत्तर में आदि केशव तक 84 घाट गिनती है। हर छोटे घाट का नाम गिनने वाली सूचियाँ कुछ ज़्यादा बताती हैं, और बाद में संत रविदास घाट (2009) और नमो घाट (2024) जुड़े हैं।"
+    },
+    {
+      "q_en": "Who built the ghats of Varanasi?",
+      "a_en": "No single ruler. The first stone ghat, Manikarnika, was built in 1302–03; Raja Man Singh of Amber built at Man Mandir around 1600; most ghats were rebuilt in the 18th century by Maratha patrons (the Peshwas, Scindias, Holkars and Bhonsles, including Ahilyabai Holkar) and the Maharajas of Benares; the Uttar Pradesh government has paved many since 1950.",
+      "q_hi": "वाराणसी के घाट किसने बनवाए?",
+      "a_hi": "किसी एक शासक ने नहीं। पहला पत्थर का घाट, मणिकर्णिका, 1302–03 में बना; आमेर के राजा मान सिंह ने करीब 1600 में मान मंदिर पर निर्माण कराया; ज़्यादातर घाट 18वीं सदी में मराठा संरक्षकों (पेशवा, सिंधिया, होलकर और भोंसले, जिनमें अहिल्याबाई होलकर भी थीं) और बनारस के महाराजाओं ने दोबारा बनवाए; 1950 से उत्तर प्रदेश सरकार ने कई घाट पक्के किए।"
+    },
+    {
+      "q_en": "Why are there 84 ghats in Varanasi?",
+      "a_en": "84 is the traditional count. Rana P. B. Singh notes that the city's 96 sacred bathing places in the river had gathered around 84 ghats by the turn of the 16th century; the sources used here do not give a reason for the number itself.",
+      "q_hi": "वाराणसी में 84 घाट ही क्यों हैं?",
+      "a_hi": "84 पारंपरिक गिनती है। राणा पी. बी. सिंह लिखते हैं कि नदी में शहर के 96 पवित्र स्नान-स्थल 16वीं सदी की शुरुआत तक 84 घाटों के आसपास सिमट गए थे; यहाँ इस्तेमाल किए गए स्रोत इस संख्या का कारण नहीं बताते।"
+    },
+    {
+      "q_en": "Which is the oldest ghat in Varanasi?",
+      "a_en": "By the written record, Manikarnika: it is mentioned in 4th-century Gupta inscriptions, and its stone steps of 1302–03 are the oldest dated on the riverfront. Gahadavala inscriptions of the 11th–12th centuries already name Adi Keshava and other ghats.",
+      "q_hi": "वाराणसी का सबसे पुराना घाट कौन सा है?",
+      "a_hi": "लिखित प्रमाणों के अनुसार मणिकर्णिका: चौथी सदी के गुप्त शिलालेखों में इसका उल्लेख है, और इसकी 1302–03 की पत्थर की सीढ़ियाँ तट पर सबसे पुरानी तिथि वाली हैं। 11वीं–12वीं सदी के गहड़वाल शिलालेखों में आदि केशव और दूसरे घाटों के नाम पहले से मिलते हैं।"
+    },
+    {
+      "q_en": "What are the five most important ghats in Varanasi?",
+      "a_en": "Tradition names five tirthas, the Panchatirthi: Assi, Dashashwamedh, Manikarnika, Panchganga and Adi Keshava. According to Rana P. B. Singh, they are first listed in the Matsya Purana, of about the 6th century.",
+      "q_hi": "वाराणसी के पाँच सबसे महत्वपूर्ण घाट कौन से हैं?",
+      "a_hi": "परंपरा पाँच तीर्थ यानी पंचतीर्थी बताती है: अस्सी, दशाश्वमेध, मणिकर्णिका, पंचगंगा और आदि केशव। राणा पी. बी. सिंह के अनुसार इनकी सूची पहली बार लगभग छठी सदी के मत्स्य पुराण में मिलती है।"
+    },
+    {
+      "q_en": "What is a ghat in Varanasi?",
+      "a_en": "A flight of stone steps leading down to the Ganga, used for bathing, worship, boats and, at Manikarnika and Harishchandra, cremation. Many ghats also have a temple or a palace built above them by the patron who paid for the steps.",
+      "q_hi": "वाराणसी में घाट क्या होता है?",
+      "a_hi": "गंगा तक उतरती पत्थर की सीढ़ियों की कतार, जो स्नान, पूजा, नावों और मणिकर्णिका व हरिश्चंद्र पर दाह-संस्कार के काम आती है। कई घाटों के ऊपर उस संरक्षक का बनवाया मंदिर या महल भी है जिसने सीढ़ियों का खर्च उठाया।"
+    },
+    {
+      "q_en": "How many cremation ghats are there in Varanasi?",
+      "a_en": "Two: Manikarnika, the larger, and Harishchandra on the southern riverfront. Visitors should pass quietly and not photograph the pyres or mourners.",
+      "q_hi": "वाराणसी में कितने श्मशान घाट हैं?",
+      "a_hi": "दो: बड़ा मणिकर्णिका, और दक्षिणी तट पर हरिश्चंद्र। यहाँ से चुपचाप गुज़रें और चिताओं या शोक मनाते लोगों की तस्वीरें न लें।"
+    },
+    {
+      "q_en": "Can you walk all the ghats of Varanasi?",
+      "a_en": "Yes, outside the monsoon most of the 6.5 km riverfront can be walked on the steps from Assi northwards, at any hour and with no fee. From July to October the river covers the lower steps, so some stretches close.",
+      "q_hi": "क्या वाराणसी के सभी घाट पैदल घूम सकते हैं?",
+      "a_hi": "हाँ, मानसून के अलावा 6.5 किमी तट का ज़्यादातर हिस्सा अस्सी से उत्तर की ओर सीढ़ियों पर किसी भी समय, बिना शुल्क पैदल चला जा सकता है। जुलाई से अक्टूबर तक नदी नीचे की सीढ़ियाँ ढक लेती है, इसलिए कुछ हिस्से बंद रहते हैं।"
+    },
+    {
+      "q_en": "Where is the list of names of all 84 ghats?",
+      "a_en": "Our ghats page lists all 84 traditional ghats from south to north, plus Sant Ravidas Ghat and Namo Ghat, with a map and links to the ghats that have their own page.",
+      "q_hi": "सभी 84 घाटों के नामों की सूची कहाँ है?",
+      "a_hi": "हमारे घाट पृष्ठ पर सभी 84 पारंपरिक घाट दक्षिण से उत्तर के क्रम में हैं, साथ में संत रविदास घाट और नमो घाट, नक्शे और उन घाटों के लिंक के साथ जिनका अपना पृष्ठ है।"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rana P. B. Singh — The riverfront ghats: cultural landscapes, and Manikarnika Ghat (Cultural Heritage of Varanasi)",
+      "url": "https://culturalheritageofvaranasi.com/about_varanasi/the-riverfront-ghats-cultural-landscapes-special-highlights-of-the-manikarnika-ghat/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "The Varanasi Heritage Dossier — Justification (Wikiversity)",
+      "url": "https://en.wikiversity.org/wiki/The_Varanasi_Heritage_Dossier/Justification",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "The Varanasi Heritage Dossier — Pancaganga Ghat and Temple (Wikiversity)",
+      "url": "https://en.wikiversity.org/wiki/The_Varanasi_Heritage_Dossier/Pancaganga_Ghat_and_Temple",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "The Varanasi Heritage Dossier — Prahalad Ghat (Wikiversity)",
+      "url": "https://en.wikiversity.org/wiki/The_Varanasi_Heritage_Dossier/Prahalad_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Ghats in Varanasi",
+      "url": "https://en.wikipedia.org/wiki/Ghats_in_Varanasi",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Kashi (Varanasi tourism, official) — Jain Ghat",
+      "url": "https://kashi.gov.in/listing-details/jain-ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Jantar Mantar, Varanasi",
+      "url": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Varanasi",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Scindia Ghat",
+      "url": "https://en.wikipedia.org/wiki/Scindia_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Lalita Ghat",
+      "url": "https://en.wikipedia.org/wiki/Lalita_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Munshi Ghat (Darbhanga Ghat)",
+      "url": "https://en.wikipedia.org/wiki/Munshi_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Chait Singh",
+      "url": "https://en.wikipedia.org/wiki/Chait_Singh",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Tulsi Ghat",
+      "url": "https://en.wikipedia.org/wiki/Tulsi_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Kashi (Varanasi tourism, official) — Namo Ghat project",
+      "url": "https://kashi.gov.in/project-details/namo-ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Sant Ravidas Ghat",
+      "url": "https://en.wikipedia.org/wiki/Sant_Ravidas_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Uday S. Kulkarni — Kashi Yatra in the Peshwa period, eSamskriti (25 Jun 2020)",
+      "url": "https://esamskriti.com/e/History/Indian-History/Kashi-Yatra-In-The-Peshwa-Period--1.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "title": "The Varanasi Heritage Dossier — Dashashvamedha Ghat and nearby Temples (Wikiversity)",
+      "url": "https://en.wikiversity.org/wiki/The_Varanasi_Heritage_Dossier/Dashashvamedha_Ghat_and_nearby_Temples",
+      "accessed": "2026-11-26"
+    },
+    {
+      "title": "Wikipedia — Jain Ghat (cites the Government of Uttar Pradesh and Kashi listings)",
+      "url": "https://en.wikipedia.org/wiki/Jain_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Wikipedia — Ganga Mahal Ghat",
+      "url": "https://en.wikipedia.org/wiki/Ganga_Mahal_Ghat",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Aaj Tak — Ganga Aarti venue at Dashashwamedh shifted, held on rooftop (17 Aug 2026)",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/varanasi-ganga-aarti-moves-to-the-rooftop-due-to-rising-water-levels-lcln-strc-2624306-2026-08-17",
+      "accessed": "2026-11-26"
+    },
+    {
+      "title": "Aaj Tak — Ganga Aarti returns to Dashashwamedh Ghat after 64 days (21 Oct 2026)",
+      "url": "https://www.aajtak.in/uttar-pradesh/story/varanasi-after-64-days-world-famous-ganga-aarti-resumes-at-dashashwamedh-ghat-video-lcly-strc-2675826-2026-10-21",
+      "accessed": "2026-11-26"
+    },
+    {
+      "title": "British Library — James Prinsep, drawing of Manikarnika Ghat for Benares Illustrated (1830s)",
+      "url": "https://searcharchives.bl.uk/catalog/040-003287775",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "related": {
+    "places": ["assi-ghat", "panchganga-ghat", "scindia-ghat", "namo-ghat"],
+    "guides": ["varanasi-boat-ride", "ganga-aarti-varanasi"]
+  },
+  "notes": "Blog post 3 of 'Kashi A to Z' (weekly run 3 Dec 2026). Queries (Google autocomplete, en/hi, gl=in): varanasi ghats history / ghat history in hindi / all ghat history; 84 ghats of varanasi (map, distance, name list, pdf — list and map intent belong to /ghats, linked, not targeted here); ghats of varanasi history; varanasi ghat kisne banwaya tha; who built the ghats of varanasi; how many ghats in varanasi / with name / in kashi / cremation ghats; why 84 ghats in varanasi; oldest ghat in varanasi; what is a ghat in varanasi; most important ghats in varanasi; banaras ke ghat (ke naam); वाराणसी के घाट / के घाटों के नाम; वाराणसी के 84 घाट. Tradition vs records kept apart. No verse quoted (no verified text for a ghats verse). Prinsep's 1822 map rests on the Wikipedia ghats table (Naya/Gularia Ghat). Not used (unverified): a symbolic meaning for the number 84 (no reliable source read); a UNESCO tentative-list entry for the riverfront (the UNESCO site did not load; the 2014 dossier only says it was proposed); the Alamgir mosque date at Panchganga (1670 vs 1673, outside this post's scope); Tathagat/Buddha Ghat at Sarai Mohana (not on the riverfront of the 84; weak source); Kabir at Panchganga (official page did not load). Riverfront length 6.5 km (Singh; the dossier also says about 7 km). Prahlad Ghat: the dossier gives both 1988 and 'early 20th century' for paving; the 1988 date is used for the northern part only."
+}
