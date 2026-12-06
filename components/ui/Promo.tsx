@@ -75,28 +75,35 @@ export default function Promo({ offers }: { offers: Record<OfferId, PromoCopy> }
   );
 
   if (target.slot) {
+    // Phones get a compact card (about a third of the screen): the short headline, the one-line
+    // perks and a full-width button. The paragraph and the perk chips repeat each other, so they
+    // only show from `sm` up. "Sponsored" leads the card on every size.
+    const headline = pickHeadline(copy, "card", target.situation);
+    const mobileHeadline = target.situation ? headline : copy.short;
     return createPortal(
       <aside aria-label={copy.sponsored} className="promo-card guide-card relative mt-8">
-        {closeButton("absolute right-2 top-2")}
-        <div className="flex items-start gap-4 pr-8">
-          <span className="guide-card-icon" aria-hidden="true">
-            <Icon name={icon} className="h-5 w-5" inline />
-          </span>
-          <p className="min-w-0 font-display text-xl leading-snug text-kashi-white sm:text-2xl">{pickHeadline(copy, "card", target.situation)}</p>
+        <div className="flex items-center justify-between gap-3">
+          <p className="flex min-w-0 items-center gap-2 text-xs text-kashi-ash/70">
+            <Icon name={icon} className="h-4 w-4 flex-none text-kashi-diya" inline />
+            {copy.sponsored}
+          </p>
+          {closeButton("-my-2 -mr-2 flex-none")}
         </div>
-        <p className="mt-3 text-base leading-relaxed text-kashi-ash/90 sm:pl-[3.25rem]">{copy.support}</p>
-        <p className="mt-2 text-xs text-kashi-ash/60 sm:pl-[3.25rem]">{copy.sponsored}</p>
-        <ul className="mt-4 flex flex-wrap gap-2 text-xs">
+        <p className="mt-2 font-display text-lg leading-snug text-kashi-white sm:hidden">{mobileHeadline}</p>
+        <p className="mt-2 hidden font-display text-2xl leading-snug text-kashi-white sm:block">{headline}</p>
+        <p className="mt-2 text-sm text-kashi-diya sm:hidden">{copy.barPerks}</p>
+        <p className="mt-3 hidden text-base leading-relaxed text-kashi-ash/90 sm:block">{copy.support}</p>
+        <ul className="mt-4 hidden flex-wrap gap-2 text-xs sm:flex">
           {copy.perks.map((p) => (
             <li key={p} className="rounded-full border border-kashi-diya/40 px-2.5 py-1 text-kashi-diya">{p}</li>
           ))}
         </ul>
-        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-          <a {...link} className="inline-flex min-h-11 items-center gap-2 rounded-kashi bg-kashi-saffron px-5 py-2.5 text-sm font-medium text-kashi-night transition-colors hover:bg-kashi-marigold">
+        <div className="mt-4 sm:mt-5 sm:flex sm:items-center sm:gap-5">
+          <a {...link} className="flex min-h-11 w-full items-center justify-center gap-2 rounded-kashi bg-kashi-saffron px-5 py-2.5 text-center text-sm font-medium text-kashi-night transition-colors hover:bg-kashi-marigold sm:inline-flex sm:w-auto sm:flex-none">
             {copy.cta}
-            <Icon name="arrow-right" className="h-4 w-4" inline />
+            <Icon name="arrow-right" className="h-4 w-4 flex-none" inline />
           </a>
-          <p className="text-xs leading-relaxed text-kashi-ash/70">{copy.footnote}</p>
+          <p className="mt-3 text-[11px] leading-snug text-kashi-ash/60 sm:mt-0 sm:text-xs sm:leading-relaxed sm:text-kashi-ash/70">{copy.footnote}</p>
         </div>
       </aside>,
       target.slot,
