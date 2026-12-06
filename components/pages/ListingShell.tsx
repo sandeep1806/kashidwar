@@ -67,10 +67,12 @@ export default function ListingShell({
               <SectionHeading as="h1" id="page-title" locale={locale} title={title} secondary={secondary} />
               {band}
               <div className="mx-auto mt-8 max-w-2xl text-lg text-kashi-ash/90">{intro}</div>
-              {promo ? <PromoSlot className="mx-auto max-w-2xl text-left" /> : <NoPromo />}
             </div>
           </div>
           {children}
+          {/* After the list, not under the intro: the card arrives after mount, and under the
+              intro it pushed the list down on phones (CLS 0.21 on /festivals). */}
+          {promo ? <PromoSlot className="container-kashi mx-auto max-w-2xl" /> : <NoPromo />}
         </section>
       </Static>
       {island}
