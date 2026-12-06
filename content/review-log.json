@@ -278,5 +278,15 @@
     "costUsd": 3.0,
     "result": "success",
     "run": "local (scripts/content-review.sh)"
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "Daily",
+    "focus": "developments",
+    "model": "claude-sonnet-5",
+    "turns": 83,
+    "costUsd": 7.87,
+    "result": "error_max_turns",
+    "run": "local (scripts/content-review.sh)"
   }
 ]
