@@ -1,7 +1,7 @@
 {
   "slug": "currency-exchange-in-varanasi",
   "published": "2026-11-04",
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "photo": "places/dashashwamedh-ghat#3",
   "title_en": "Currency exchange in Varanasi: where to change money, ATMs, rules",
   "title_hi": "वाराणसी में मनी एक्सचेंज: विदेशी मुद्रा कहाँ बदलें, एटीएम और नियम",
@@ -82,7 +82,8 @@
         0,
         1,
         3,
-        4
+        4,
+        12
       ]
     },
     {
@@ -262,7 +263,7 @@
     {
       "title": "Reserve Bank of India — FAQ: Miscellaneous forex facilities (updated 28 Nov 2025): who may sell forex, USD 3,000 cash per visit, ₹25,000 rupee limit, CDF thresholds, ₹50,000 cash rule, 180-day surrender",
       "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FOREX19122025.pdf",
-      "accessed": "2026-11-04"
+      "accessed": "2026-12-07"
     },
     {
       "title": "Reserve Bank of India — Master Direction: Money Changing Activities (encashment certificate, reconversion of unspent rupees, ₹10,000 and ₹50,000 against ATM slips)",
@@ -282,7 +283,7 @@
     {
       "title": "Unimoni India — Foreign currency exchange in Varanasi (AD Category II; documents needed)",
       "url": "https://unimoni.in/varanasi/foreign-currency-exchange.php",
-      "accessed": "2026-11-04"
+      "accessed": "2026-12-07"
     },
     {
       "title": "NPCI — press release: 'UPI One World' wallet service extends to all inbound international travellers (22 Jul 2024) (archived)",
@@ -302,7 +303,7 @@
     {
       "title": "Airports Authority of India — Varanasi airport: Conveniences",
       "url": "https://www.aai.aero/en/airports/passenger-info/varanasi/Conveniences",
-      "accessed": "2026-11-04"
+      "accessed": "2026-12-07"
     },
     {
       "title": "Travel India Smart — Using ATMs and bank cards in India: withdrawal caps and fees",
@@ -318,6 +319,11 @@
       "title": "Wikipedia — Lal Bahadur Shastri International Airport (international routes)",
       "url": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri_Airport",
       "accessed": "2026-11-04"
+    },
+    {
+      "title": "Thomas Cook (India) — store locator, Varanasi (Nepali Kothi, Cantonment outlet listed)",
+      "url": "https://stores.thomascook.in/location/uttar-pradesh/varanasi",
+      "accessed": "2026-12-07"
     }
   ],
   "related": {

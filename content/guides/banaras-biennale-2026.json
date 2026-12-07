@@ -1,7 +1,7 @@
 {
   "slug": "banaras-biennale-2026",
   "published": "2026-11-09",
-  "updated": "2026-11-09",
+  "updated": "2026-12-07",
   "photo": "places/bharat-kala-bhavan",
   "event": {
     "name_en": "Banaras Biennale 2026 — Kashi/Light",
@@ -154,6 +154,24 @@
       "a_en": "Yes — 2026 is the inaugural edition.",
       "q_hi": "क्या यह पहला बनारस बिएनाले है?",
       "a_hi": "हाँ — 2026 इसका उद्घाटन संस्करण है।"
+    },
+    {
+      "q_en": "How do I register for the Banaras Biennale 2026?",
+      "a_en": "The Ministry of Tourism's Incredible India listing links a registration form run by the organiser, the Confederation of Indian Industry (CII), on its mycii.in event portal. The organisers have not published whether registration is needed for every venue or only for talks and masterclasses, or whether any venue charges a separate Biennale ticket.",
+      "q_hi": "बनारस बिएनाले 2026 के लिए रजिस्ट्रेशन कैसे करें?",
+      "a_hi": "पर्यटन मंत्रालय की इनक्रेडिबल इंडिया लिस्टिंग पर आयोजक भारतीय उद्योग परिसंघ (सीआईआई) के mycii.in इवेंट पोर्टल का रजिस्ट्रेशन फ़ॉर्म दिया गया है। हर वेन्यू के लिए रजिस्ट्रेशन ज़रूरी है या सिर्फ़ चर्चाओं और मास्टरक्लास के लिए, और किसी वेन्यू पर बिएनाले का अलग टिकट है या नहीं, यह आयोजकों ने प्रकाशित नहीं किया है।"
+    },
+    {
+      "q_en": "What is the Banaras Biennale official website?",
+      "a_en": "The organiser's site is ciibanarasculturebiennale.in, as listed by Incredible India (Ministry of Tourism). Treat other sites selling Biennale 'passes' or tickets as unofficial.",
+      "q_hi": "बनारस बिएनाले की आधिकारिक वेबसाइट कौन-सी है?",
+      "a_hi": "आयोजक की वेबसाइट ciibanarasculturebiennale.in है, जैसा इनक्रेडिबल इंडिया (पर्यटन मंत्रालय) पर दिया गया है। बिएनाले के 'पास' या टिकट बेचने वाली दूसरी साइटों को अनधिकृत मानें।"
+    },
+    {
+      "q_en": "Is there a Banaras Biennale 2026 artist list?",
+      "a_en": "No full artist list has been published in the official listings. Gayatri Sinha is the lead curator. About 500 Banaras Hindu University students show around 800 works: about 300 in a bamboo installation at Namo Ghat and about 100 at Swatantrata Bhavan, BHU. Bharat Kala Bhavan and Jnana Pravaha are named among the main venues.",
+      "q_hi": "क्या बनारस बिएनाले 2026 के कलाकारों की सूची है?",
+      "a_hi": "आधिकारिक लिस्टिंग में कलाकारों की पूरी सूची प्रकाशित नहीं हुई है। मुख्य क्यूरेटर गायत्री सिन्हा हैं। काशी हिंदू विश्वविद्यालय के करीब 500 छात्रों की लगभग 800 कृतियां प्रदर्शित हैं: करीब 300 नमो घाट पर बांस के इंस्टॉलेशन में और करीब 100 बीएचयू के स्वतंत्रता भवन में। मुख्य वेन्यू में भारत कला भवन और ज्ञान प्रवाह के नाम हैं।"
     }
   ],
   "sources": [
@@ -176,6 +194,11 @@
       "title": "Bharat Kala Bhawan — Home (Banaras Hindu University): timings and ticket charges",
       "url": "https://www.bhu.ac.in/Site/Page/1_3318_5950_Bharat-Kala-Bhawan-Home",
       "accessed": "2026-11-09"
+    },
+    {
+      "title": "The Hans India (IANS) — BHU art initiative showcases 800 student works at Banaras Biennale (29 Nov 2026)",
+      "url": "https://www.thehansindia.com/news/national/adani-group-backed-bhu-art-initiative-showcases-800-student-works-at-banaras-biennale-1146939",
+      "accessed": "2026-12-07"
     }
   ],
   "related": {
@@ -184,5 +207,5 @@
       "bhu-new-vishwanath"
     ]
   },
-  "notes": "New event found during the festivals-focus run of 9 Nov 2026 (4b, upcoming major events). Confirmed by Incredible India (Ministry of Tourism, official) and ThePrint (3 Nov 2026, major news), with BHU's own digital-library announcement found via search (direct fetch returned HTTP 401, so its content is corroborated from the search index and from theprint.in rather than read in full). Keyword research 9 Nov 2026: Google autocomplete returned almost no completions for 'banaras biennale' ('2026', 'benares biennale', 'banaras cultural biennale') and none at all for 'banaras biennale tickets' — a brand-new event with no measurable search volume yet, so the title and FAQs were built from the top intents of comparable new-event guides (dates, venue, tickets) rather than observed queries; re-run the keyword check nearer the opening date. Ticket/entry and a full venue-by-venue schedule are not yet announced — both are marked unconfirmed and should be filled in once the organiser publishes them. The organiser's own site, ciibanarasculturebiennale.in, could not be reached from this environment (connection refused), so it is not cited; Incredible India and ThePrint are used instead."
+  "notes": "New event found during the festivals-focus run of 9 Nov 2026 (4b, upcoming major events). Confirmed by Incredible India (Ministry of Tourism, official) and ThePrint (3 Nov 2026, major news), with BHU's own digital-library announcement found via search (direct fetch returned HTTP 401, so its content is corroborated from the search index and from theprint.in rather than read in full). Keyword research 9 Nov 2026: Google autocomplete returned almost no completions for 'banaras biennale' ('2026', 'benares biennale', 'banaras cultural biennale') and none at all for 'banaras biennale tickets' — a brand-new event with no measurable search volume yet, so the title and FAQs were built from the top intents of comparable new-event guides (dates, venue, tickets) rather than observed queries; re-run the keyword check nearer the opening date. Ticket/entry and a full venue-by-venue schedule are not yet announced — both are marked unconfirmed and should be filled in once the organiser publishes them. The organiser's own site, ciibanarasculturebiennale.in, could not be reached from this environment (connection refused), so it is not cited; Incredible India and ThePrint are used instead. UPDATE 2026-12-07 (4d keyword sweep): autocomplete now returns 'banaras biennale 2026 / registration / dates / website / logo / 2026 artist list / instagram', 'benares biennale', Hindi 'banaras biennale cii'. Appended FAQs for registration (Incredible India listing links cam.mycii.in registration), official website (ciibanarasculturebiennale.in per Incredible India; still refuses connections from here) and artist list (none published; ~500 BHU students, ~800 works at Namo Ghat and Swatantrata Bhavan per IANS 29 Nov). Entry/ticket rules still unpublished; tickets-entry left unconfirmed. Logo/Instagram queries skipped (not visitor information)."
 }

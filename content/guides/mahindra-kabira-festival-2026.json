@@ -1,7 +1,7 @@
 {
   "slug": "mahindra-kabira-festival-2026",
   "published": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-12-07",
   "photo": "places/assi-ghat",
   "event": {
     "name_en": "Mahindra Kabira Festival 2026 (10th edition)",
@@ -13,8 +13,8 @@
       "2026-12-05",
       "2026-12-06"
     ],
-    "location_en": "Varanasi (venue not yet named; past editions at Guleria Kothi & Shivala Ghat)",
-    "location_hi": "वाराणसी (वेन्यू अभी घोषित नहीं; पिछले संस्करण गुलेरिया कोठी व शिवाला घाट पर)",
+    "location_en": "Guleria Kothi & Shivala Ghat, Varanasi",
+    "location_hi": "गुलेरिया कोठी व शिवाला घाट, वाराणसी",
     "lat": 25.2952,
     "lng": 83.0071,
     "free": false,
@@ -24,37 +24,39 @@
     },
     "performers": [
       "Aruna Sairam",
-      "Shabnam Virmani",
-      "Kabir Café",
+      "Prahlad Singh Tipaniya",
       "Kalapini Komkali",
       "Fakira",
+      "Vasu Dixit Collective",
       "The Aahvaan Project",
       "Maharaj Trio",
-      "Umesh Kabir",
+      "Vedanth Bharadwaj",
       "Sveta Hattangdi Kilpady",
-      "Kamala Shankar"
+      "Kamala Shankar",
+      "Umesh Kabir",
+      "Puppetshala Performing Arts"
     ]
   },
   "title_en": "Mahindra Kabira Festival 2026: Dates, Venue, Tickets",
   "title_hi": "महिंद्रा कबीरा फेस्टिवल 2026: तारीख़, वेन्यू, टिकट",
-  "description_en": "Mahindra Kabira Festival 2026, Varanasi's Kabir music and poetry festival (10th edition), runs 4–6 December. Dates, venue, delegate ticket price and FAQs.",
-  "description_hi": "महिंद्रा कबीरा फेस्टिवल 2026 (10वां संस्करण) वाराणसी में 4–6 दिसंबर को होगा। तारीख़, वेन्यू, डेलिगेट टिकट कीमत और सवाल-जवाब।",
-  "lead_en": "Mahindra Kabira Festival 2026 — Varanasi's annual music and poetry festival built around the 15th-century mystic-poet Sant Kabir — runs 4 to 6 December 2026, its tenth edition. The Mahindra Group presents it and Teamwork Arts produces it. Below: dates and venue, tickets and delegate packages, the announced artists, and how to get there.",
-  "lead_hi": "महिंद्रा कबीरा फेस्टिवल 2026 — संत कबीर की कविता और संगीत पर केंद्रित वाराणसी का वार्षिक उत्सव — 4 से 6 दिसंबर 2026 तक होगा; यह इसका दसवां संस्करण है। महिंद्रा समूह इसे प्रस्तुत करता है और टीमवर्क आर्ट्स इसका आयोजन करता है। नीचे तारीख़ और वेन्यू, टिकट व डेलिगेट पैकेज, घोषित कलाकार, और वहां पहुंचने की जानकारी दी गई है।",
+  "description_en": "Mahindra Kabira Festival 2026 (10th edition) took place 4–6 Dec in Varanasi at Guleria Kothi and Shivala Ghat. What happened, artists, venue and tickets.",
+  "description_hi": "महिंद्रा कबीरा फेस्टिवल 2026 (10वां संस्करण) 4–6 दिसंबर को वाराणसी में गुलेरिया कोठी व शिवाला घाट पर हुआ। क्या हुआ, वेन्यू, टिकट और सवाल-जवाब।",
+  "lead_en": "Mahindra Kabira Festival 2026 — Varanasi's annual music and poetry festival built around the 15th-century mystic-poet Sant Kabir — took place from 4 to 6 December 2026, its tenth edition, with mornings at Guleria Kothi and evening concerts at Shivala Ghat. The Mahindra Group presented it and Teamwork Arts produced it. Below: what happened, then the dates and venue, tickets and delegate packages, artists and how to get there as they applied in 2026, as a guide to the next edition.",
+  "lead_hi": "महिंद्रा कबीरा फेस्टिवल 2026 — संत कबीर की कविता और संगीत पर केंद्रित वाराणसी का वार्षिक उत्सव — 4 से 6 दिसंबर 2026 तक हुआ; यह इसका दसवां संस्करण था, जिसमें सुबह के सत्र गुलेरिया कोठी में और शाम के संगीत कार्यक्रम शिवाला घाट पर हुए। महिंद्रा समूह ने इसे प्रस्तुत किया और टीमवर्क आर्ट्स ने इसका आयोजन किया। नीचे पढ़ें क्या हुआ, और फिर 2026 में लागू तारीख़ और वेन्यू, टिकट व डेलिगेट पैकेज, कलाकार और वहां पहुंचने की जानकारी, जो अगले संस्करण में काम आएगी।",
   "facts": [
     {
       "icon": "calendar",
       "label_en": "Dates",
       "label_hi": "तारीख़ें",
-      "value_en": "4–6 December 2026 (10th edition)",
-      "value_hi": "4–6 दिसंबर 2026 (10वां संस्करण)"
+      "value_en": "Took place 4–6 December 2026 (10th edition)",
+      "value_hi": "4–6 दिसंबर 2026 को हुआ (10वां संस्करण)"
     },
     {
       "icon": "pin",
       "label_en": "Venue",
       "label_hi": "वेन्यू",
-      "value_en": "Varanasi ghats — Guleria Kothi & Shivala Ghat in past editions; 2026 venue not yet named",
-      "value_hi": "वाराणसी के घाट — पिछले संस्करणों में गुलेरिया कोठी व शिवाला घाट; 2026 का वेन्यू अभी घोषित नहीं"
+      "value_en": "Guleria Kothi (mornings) & Shivala Ghat (evenings), Varanasi",
+      "value_hi": "गुलेरिया कोठी (सुबह) व शिवाला घाट (शाम), वाराणसी"
     },
     {
       "icon": "ticket",
@@ -67,8 +69,8 @@
       "icon": "people",
       "label_en": "2026 artists",
       "label_hi": "2026 के कलाकार",
-      "value_en": "Aruna Sairam, Kabir Café, Shabnam Virmani and others announced",
-      "value_hi": "अरुणा साईराम, कबीर कैफ़े, शबनम विरमानी व अन्य घोषित"
+      "value_en": "Aruna Sairam, Prahlad Tipaniya, Fakira, Vasu Dixit Collective and others",
+      "value_hi": "अरुणा साईराम, प्रह्लाद टिपान्या, फ़क़ीरा, वासु दीक्षित कलेक्टिव व अन्य"
     },
     {
       "icon": "info",
@@ -175,6 +177,27 @@
         5,
         6
       ]
+    },
+    {
+      "id": "what-happened",
+      "heading_en": "What happened at Mahindra Kabira Festival 2026",
+      "heading_hi": "महिंद्रा कबीरा फेस्टिवल 2026 में क्या हुआ",
+      "body_en": [
+        "The tenth Mahindra Kabira Festival took place in Varanasi from 4 to 6 December 2026. It opened on the evening of 4 December at Guleria Kothi with a Ganga Aarti, a conversation with Umesh Kabir of Kabir Chaura Math and Kalapini Komkali's tribute to Kumar Gandharva. Morning concerts ran at Guleria Kothi, afternoon talks beside it on the riverfront, and evening concerts at Shivala Ghat, where the Kabira Art Project exhibition was also shown on 5 and 6 December.",
+        "The published programme for 5 December listed Kamala Shankar on the Shankar guitar and Sveta Hattangdi Kilpady in the morning, a session on Kashi's nirgun poets with the scholar Linda Hess in the afternoon, and an evening at Shivala Ghat with Prahlad Singh Tipaniya's Kabir bhajans, a puppet show and a concert by Aruna Sairam. On the closing day, 6 December, the Maharaj Trio of the Banaras gharana and The Aahvaan Project sang in the morning, Purushottam Agrawal spoke on Kabir and Vedanth Bharadwaj sang Kabir padas in the afternoon, and Fakira, Puppetshala and the Vasu Dixit Collective, with an electronic take on Kabir bhajans, closed the festival at Shivala Ghat.",
+        "Amar Ujala reported listeners from India and abroad and no disruption; no attendance figure was published. Kabir Café and Shabnam Virmani, named in the June announcement, were not on the final programme. The organisers have not yet announced dates for the 2027 edition; the practical notes above are kept as they applied in 2026."
+      ],
+      "body_hi": [
+        "दसवां महिंद्रा कबीरा फेस्टिवल 4 से 6 दिसंबर 2026 तक वाराणसी में हुआ। 4 दिसंबर की शाम गुलेरिया कोठी में गंगा आरती, कबीरचौरा मठ के उमेश कबीर से बातचीत और कलापिनी कोमकली की कुमार गंधर्व को श्रद्धांजलि से इसकी शुरुआत हुई। सुबह के संगीत कार्यक्रम गुलेरिया कोठी में, दोपहर की चर्चाएं उसी के पास गंगा किनारे और शाम के कार्यक्रम शिवाला घाट पर हुए, जहां 5 और 6 दिसंबर को कबीरा आर्ट प्रोजेक्ट की प्रदर्शनी भी लगी।",
+        "5 दिसंबर के घोषित कार्यक्रम में सुबह कमला शंकर का शंकर गिटार वादन और श्वेता हट्टंगड़ी किलपाडी की प्रस्तुति, दोपहर में विद्वान लिंडा हेस के साथ काशी के निर्गुण कवियों पर सत्र, और शाम को शिवाला घाट पर प्रह्लाद सिंह टिपान्या के कबीर भजन, कठपुतली प्रदर्शन और अरुणा साईराम का कार्यक्रम था। समापन के दिन 6 दिसंबर को सुबह बनारस घराने के महाराज त्रिओ और द आह्वान प्रोजेक्ट ने गायन किया, दोपहर में पुरुषोत्तम अग्रवाल ने कबीर पर बात की और वेदांत भारद्वाज ने कबीर के पद गाए, और शाम को शिवाला घाट पर फ़क़ीरा, पपेटशाला और वासु दीक्षित कलेक्टिव ने — कबीर भजनों के इलेक्ट्रॉनिक अंदाज़ के साथ — फेस्टिवल का समापन किया।",
+        "अमर उजाला के अनुसार देश-विदेश से श्रोता पहुंचे और कोई व्यवधान नहीं हुआ; उपस्थिति का कोई आंकड़ा प्रकाशित नहीं हुआ। जून की घोषणा में शामिल कबीर कैफ़े और शबनम विरमानी अंतिम कार्यक्रम में नहीं थे। 2027 संस्करण की तारीख़ें आयोजकों ने अभी घोषित नहीं की हैं; ऊपर दी गई व्यावहारिक जानकारी 2026 में जैसी लागू थी वैसी ही रखी गई है।"
+      ],
+      "unconfirmed": false,
+      "sources": [
+        7,
+        8,
+        9
+      ]
     }
   ],
   "faq": [
@@ -256,6 +279,21 @@
       "title": "BroadwayWorld — Mahindra Kabira Festival's 8th Edition Begins With An Opening Reception At Guleria Kothi In Varanasi (14 Dec 2024)",
       "url": "https://broadwayworld.com/article/Mahindra-Kabira-Festivals-8th-Edition-Begins-With-An-Opening-Reception-At-Guleria-Kothi-In-Varanasi-20241214",
       "accessed": "2026-11-08"
+    },
+    {
+      "title": "Amar Ujala — Ud jayega hans akela: Kabir bhajans on the Ganga as Mahindra Kabira Festival closes at Shivala Ghat (7 Dec 2026)",
+      "url": "https://www.amarujala.com/uttar-pradesh/varanasi/the-swan-shall-take-flight-all-alone-a-stream-of-kabirs-devotional-songs-varanasi-news-c-20-vns1056-1641469-2026-12-07",
+      "accessed": "2026-12-07"
+    },
+    {
+      "title": "Patrika — Mahindra Kabira Festival 2026 in Varanasi: day-by-day programme at Guleria Kothi and Shivala Ghat (26 Nov 2026)",
+      "url": "https://www.patrika.com/varanasi-news/mahindra-kabira-festival-2026-varanasi-ghats-kabir-music-and-culture-21090972",
+      "accessed": "2026-12-07"
+    },
+    {
+      "title": "EVENTFAQS — Mahindra Kabira Festival to celebrate 10th edition in Varanasi from December 4–6 (programme, 27 Nov 2026)",
+      "url": "https://in.eventfaqs.com/2026/11/27/mahindra-kabira-festival-to-celebrate-10th-edition-in-varanasi-from-december-4-6/",
+      "accessed": "2026-12-07"
     }
   ],
   "related": {
@@ -268,5 +306,5 @@
       "kabir-jayanti"
     ]
   },
-  "notes": "New guide, added 8 Nov 2026 daily review (developments focus, check 4b). Keyword research (Google autocomplete, en + hi, 8 Nov 2026): top intents were 'ticket price', 'dates', 'venue' — title and FAQ order built around those. Dates confirmed by Mahindra's own culture-events page (mahindra.com) and a June 2026 press release reprint (Passionate in Marketing) naming the 10th edition, 4-6 Dec 2026, performers and the Rs 44,000 delegate package. The exact 2026 venue is NOT confirmed by an official source (only 'Varanasi' is named); venue text follows the 2024-25 pattern (Guleria Kothi mornings, Shivala Ghat evenings) but is flagged unconfirmed in the dates-venue section and FAQ. Flagged for maintainer: please check mahindrakabira.com closer to the date for the confirmed venue and whether free public registration (as in past years) is offered in 2026, and update this guide's dates-venue and tickets sections once known."
+  "notes": "New guide, added 8 Nov 2026 daily review (developments focus, check 4b). Keyword research (Google autocomplete, en + hi, 8 Nov 2026): top intents were 'ticket price', 'dates', 'venue' — title and FAQ order built around those. Dates confirmed by Mahindra's own culture-events page (mahindra.com) and a June 2026 press release reprint (Passionate in Marketing) naming the 10th edition, 4-6 Dec 2026, performers and the Rs 44,000 delegate package. The exact 2026 venue is NOT confirmed by an official source (only 'Varanasi' is named); venue text follows the 2024-25 pattern (Guleria Kothi mornings, Shivala Ghat evenings) but is flagged unconfirmed in the dates-venue section and FAQ. Flagged for maintainer: please check mahindrakabira.com closer to the date for the confirmed venue and whether free public registration (as in past years) is offered in 2026, and update this guide's dates-venue and tickets sections once known. 7 Dec 2026 review (4c): event over; 'what-happened' section appended from Amar Ujala (7 Dec, closing-day report: Guleria Kothi mornings, Guleria Ghat afternoons, Shivala Ghat evenings, no attendance figure, no incidents) and the final programme published by Patrika (26 Nov) and EVENTFAQS (27 Nov). No post-event report was found for the 4-5 Dec sessions (Aruna Sairam, Prahlad Tipaniya): they are described as the published programme. Kabir Cafe and Shabnam Virmani (June announcement) were not on the final programme. Lead, description, event.location/performers and the dates/venue/artists facts moved to past tense / confirmed venue; title kept for search; earlier sections kept as 2026 practical notes. 2027 dates not announced as of 7 Dec (mahindra.com lists 'DEC 4-6' without a year)."
 }

@@ -288,5 +288,15 @@
     "costUsd": 7.87,
     "result": "error_max_turns",
     "run": "local (scripts/content-review.sh)"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "Monthly",
+    "focus": "full",
+    "model": "claude-opus-5-5",
+    "turns": 2,
+    "costUsd": 28.24,
+    "result": "success",
+    "run": "local (scripts/content-review.sh)"
   }
 ]

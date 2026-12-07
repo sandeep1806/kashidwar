@@ -27,7 +27,7 @@
     "agency": "Shri Kashi Vishwanath Special Area Development Board, Government of Uttar Pradesh",
     "timeline": "Foundation 8 March 2019 · Phase 1 inaugurated 13 December 2021",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "PIB — PM inaugurates Shri Kashi Vishwanath Dham in Varanasi (13 December 2021)",
@@ -131,7 +131,7 @@
     "agency": "Varanasi Smart City Ltd with Indian Oil Foundation",
     "timeline": "Phase 1 opened 2022 · Full inauguration 15 November 2024 · Cost ₹91.06 crore",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "ThePrint — Vice President Dhankhar to inaugurate Namo Ghat in Varanasi",
@@ -238,7 +238,7 @@
     "agency": "National Highways Logistics Management Ltd (NHLML) · built by Vishwa Samudra Engineering",
     "timeline": "Foundation 24 March 2023 · Trial runs from 2025 · ~96% complete (3 November 2026) · commissioner's statement that completion is expected within a month or two (18 November 2026) · finishing and artwork work at stations still being chased (20 November 2026) · no official public-launch date notified",
     "verified": true,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "ETV Bharat (Hindi) — Nodal officer and DM inspect ropeway: 94.35% complete, inauguration expected in November (29 Sep 2026)",
@@ -373,7 +373,7 @@
     "agency": "Inland Waterways Authority of India · Varanasi Development Authority (Tent City, PPP) · private operators",
     "timeline": "Ganga Vilas flagged off 13 January 2023 · Tent City ran January–May 2023 only (NGT order, January 2026) · new cruise vessels added 2025–26",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "PM flags off MV Ganga Vilas in Varanasi",
@@ -478,7 +478,7 @@
     "agency": "Government of India with Japan International Cooperation Agency (JICA) grant aid · operated by Varanasi Smart City Ltd",
     "timeline": "Agreement 2015 · Construction 2018–2021 · Inaugurated 15 July 2021",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "PIB — PM inaugurates Rudraksh convention centre",
@@ -556,7 +556,7 @@
     "agency": "Indian Railways (North Eastern / Northern Railway) · Amrit Bharat Station Scheme",
     "timeline": "Listed for redevelopment 2018 · Amrit Bharat scheme scope · completion date unconfirmed",
     "verified": false,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Wikipedia — Varanasi Junction railway station",
@@ -646,7 +646,7 @@
     "agency": "Indian Railways (North Eastern Railway) · RITES Ltd",
     "timeline": "Modernisation completed 2018 · Renamed Banaras September 2020, effective 2021",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Wikipedia — Banaras railway station",
@@ -726,7 +726,7 @@
     "agency": "National Highways Authority of India (NHAI)",
     "timeline": "Phase 1 (Harhua–Sandaha) opened 2018 · Rajatalab–Harhua opened October 2021 · one Ganga-bridge carriageway open since 1 June 2025 · heavy vehicles barred from the bridge (April 2026) · commissioner's statement that remaining work is expected within a month or two (18 November 2026)",
     "verified": true,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Kashi Official Web Portal — Ring Road Phase 2",
@@ -813,15 +813,20 @@
     "type": "transport",
     "lat": 25.4525,
     "lng": 82.8594,
-    "summary": "A ₹2,869.65 crore expansion approved by the Union Cabinet in June 2024: a new 75,000 sq m terminal for 6 million passengers a year, runway extension with an under-runway road tunnel, parallel taxiway and apron. Construction is under way; no official opening date has been announced.",
+    "summary": "A ₹2,869.65 crore expansion approved by the Union Cabinet in June 2024: a new 75,000 sq m terminal for 6 million passengers a year, runway extension with an under-runway road tunnel, parallel taxiway and apron. Construction is under way. On 12 November 2026 Amar Ujala reported the terminal building about 75% built and the multi-level car park about 98%, with the terminal targeted for the end of 2026, runway work in 2027, and the highway tunnel under the runway delayed by a design change after high groundwater. No official opening date has been announced.",
     "bestTime": "—",
     "image": "/media/projects/airport.jpg",
     "status": "under_construction",
     "agency": "Airports Authority of India (AAI)",
-    "timeline": "Cabinet approval June 2024 · Under construction · commissioner's statement that completion is expected within a month or two (18 November 2026) · opening date not officially announced",
+    "timeline": "Cabinet approval June 2024 · Under construction · terminal building about 75% and multi-level parking about 98% built, terminal targeted for end-2026 (12 November 2026) · commissioner's statement that completion is expected within a month or two (18 November 2026) · opening date not officially announced",
     "verified": true,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
+      {
+        "title": "Amar Ujala — Varanasi airport: terminal building 75% and multi-level parking 98% complete; runway tunnel redesigned after high groundwater (12 Nov 2026)",
+        "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-airport-75-of-terminal-building-construction-and-98-of-multi-level-parking-construction-completed-2026-11-12",
+        "accessed": "2026-12-07"
+      },
       {
         "title": "PIB — Cabinet approves development of Lal Bahadur Shastri International Airport, Varanasi",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2026702&reg=48&lang=2",
@@ -881,9 +886,9 @@
     "cost": "₹2,869.65 crore",
     "i18n": {
       "hi": {
-        "summary": "जून 2024 में केंद्रीय मंत्रिमंडल द्वारा स्वीकृत ₹2,869.65 करोड़ का विस्तार: सालाना 60 लाख यात्रियों के लिए 75,000 वर्ग मीटर का नया टर्मिनल, रनवे के नीचे सड़क सुरंग सहित रनवे विस्तार, समानांतर टैक्सीवे और एप्रन। निर्माण जारी है; उद्घाटन की कोई आधिकारिक तिथि घोषित नहीं हुई।",
+        "summary": "जून 2024 में केंद्रीय मंत्रिमंडल द्वारा स्वीकृत ₹2,869.65 करोड़ का विस्तार: सालाना 60 लाख यात्रियों के लिए 75,000 वर्ग मीटर का नया टर्मिनल, रनवे के नीचे सड़क सुरंग सहित रनवे विस्तार, समानांतर टैक्सीवे और एप्रन। निर्माण जारी है। अमर उजाला ने 12 नवंबर 2026 को बताया कि टर्मिनल भवन लगभग 75% और बहुमंज़िला पार्किंग लगभग 98% बन चुकी है; टर्मिनल को 2026 के अंत तक पूरा करने का लक्ष्य है, रनवे का काम 2027 में होगा, और ऊँचे भूजल स्तर के कारण डिज़ाइन बदलने से रनवे के नीचे राजमार्ग सुरंग में अधिक समय लगेगा। उद्घाटन की कोई आधिकारिक तिथि घोषित नहीं हुई है।",
         "agency": "भारतीय विमानपत्तन प्राधिकरण (AAI)",
-        "timeline": "मंत्रिमंडल स्वीकृति जून 2024 · निर्माणाधीन · मंडलायुक्त का बयान, पूर्णता एक-दो महीने में अपेक्षित (18 नवंबर 2026) · उद्घाटन तिथि आधिकारिक रूप से घोषित नहीं",
+        "timeline": "मंत्रिमंडल स्वीकृति जून 2024 · निर्माणाधीन · टर्मिनल भवन लगभग 75% और बहुमंज़िला पार्किंग लगभग 98% तैयार, टर्मिनल का लक्ष्य 2026 का अंत (12 नवंबर 2026) · मंडलायुक्त का बयान, पूर्णता एक-दो महीने में अपेक्षित (18 नवंबर 2026) · उद्घाटन तिथि आधिकारिक रूप से घोषित नहीं",
         "cost": "₹2,869.65 करोड़",
         "tips": [
           "घरेलू उड़ान से दो से ढाई घंटे पहले शहर से निकलें; व्यस्त समय में सिर्फ़ सड़क में एक घंटे से ज़्यादा लग सकता है।",
@@ -928,7 +933,7 @@
     "agency": "Uttar Pradesh Tourism · Varanasi Smart City Ltd · Archaeological Survey of India · Varanasi Development Authority",
     "timeline": "Tourism works inaugurated 2024–25 · UNESCO inscription 25 July 2026 · heritage-zone building checks from September 2026",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "UNESCO — Ancient Buddhist Site of Sarnath inscribed",
@@ -1033,10 +1038,15 @@
     "image": "/media/projects/kashi-tamil-sangamam.jpg",
     "status": "completed",
     "agency": "Ministry of Education, Government of India · IIT Madras · Banaras Hindu University",
-    "timeline": "First edition November 2022 · Fourth edition 2–15 December 2025 · Fifth edition 28 November – 12 December 2026 (registration until 13 November)",
+    "timeline": "First edition November 2022 · Fourth edition 2–15 December 2025 · Fifth edition 28 November – 12 December 2026 (registration until 13 November), opened by the Vice-President on 28 November 2026",
     "verified": true,
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-07",
     "sources": [
+      {
+        "title": "PIB — Vice-President inaugurates fifth edition of Kashi Tamil Sangamam in Varanasi (28 Nov 2026)",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343027&reg=48&lang=2",
+        "accessed": "2026-12-07"
+      },
       {
         "title": "PIB — Kashi Tamil Sangamam 5.0 from 28 Nov to 12 Dec 2026 (22 Oct 2026)",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2326535",
@@ -1061,11 +1071,6 @@
         "title": "Banaras Hindu University — Kashi Tamil Sangamam 5.0 tentative schedule (venues to be announced)",
         "url": "https://kashitamil.bhu.edu.in/schedule.html",
         "accessed": "2026-11-06"
-      },
-      {
-        "title": "PIB — Vice-President inaugurates fifth edition of Kashi Tamil Sangamam in Varanasi (28 Nov 2026)",
-        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343027&reg=48&lang=2",
-        "accessed": "2026-12-02"
       }
     ],
     "progress": 100,
@@ -1073,7 +1078,7 @@
       "hi": {
         "summary": "तमिल–काशी संबंधों का वार्षिक उत्सव: तमिलनाडु से प्रतिनिधिमंडल, प्रदर्शनियाँ, संगीत, भोजन और आईआईटी मद्रास व बीएचयू के बीच शैक्षणिक आदान-प्रदान। पांचवां संस्करण 28 नवंबर – 12 दिसंबर 2026 को तिरुक्कुरल विषय पर है; चौथा दिसंबर 2025 में 'तमिल सीखें' विषय पर हुआ था।",
         "agency": "शिक्षा मंत्रालय, भारत सरकार · आईआईटी मद्रास · काशी हिन्दू विश्वविद्यालय",
-        "timeline": "पहला संस्करण नवंबर 2022 · चौथा संस्करण 2–15 दिसंबर 2025 · पांचवां संस्करण 28 नवंबर – 12 दिसंबर 2026 (रजिस्ट्रेशन 13 नवंबर तक)",
+        "timeline": "पहला संस्करण नवंबर 2022 · चौथा संस्करण 2–15 दिसंबर 2025 · पांचवां संस्करण 28 नवंबर – 12 दिसंबर 2026 (रजिस्ट्रेशन 13 नवंबर तक), 28 नवंबर 2026 को उपराष्ट्रपति ने उद्घाटन किया",
         "tips": [
           "पंजीकरण केवल kashitamil.iitm.ac.in पर करें, जिसका नाम शिक्षा मंत्रालय ने दिया है; शुल्क या दस्तावेज़ माँगने वाली दूसरी साइटें आधिकारिक नहीं हैं।",
           "प्रतिनिधि तमिलनाडु के होने चाहिए और सात श्रेणियों में से किसी एक में आवेदन करते हैं: छात्र, शिक्षक, लेखक व मीडिया, कृषि, पेशेवर व कारीगर, महिलाएँ, या आध्यात्मिक नेता।",
@@ -1115,7 +1120,7 @@
     "agency": "Board of Control for Cricket in India (BCCI) with Uttar Pradesh Cricket Association; land from Government of Uttar Pradesh",
     "timeline": "Foundation 23 September 2023 · pavilions complete, external works >80% (16 August 2026) · about 98% complete, BCCI inspection awaited (3 November 2026) · ICC Chairman and BCCI VP inspection carried out (18 November 2026) · opening date not officially announced · first competitive match (BCCI U-19 Cooch Behar Trophy, UP v Puducherry) 3–6 December 2026",
     "verified": true,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "UNI — Uttar Pradesh v Puducherry Cooch Behar Trophy fixture to be the first match at Ganjari stadium, 3–6 December (30 Nov 2026)",
@@ -1227,7 +1232,7 @@
     "agency": "Varanasi Development Authority (heritage corridors) · KIPRF and Varanasi Smart City (parks) · funded by BPCL CSR",
     "timeline": "MoUs signed September 2026 · 36-month implementation period · work yet to start",
     "verified": true,
-    "lastVerified": "2026-11-22",
+    "lastVerified": "2026-12-07",
     "sources": [
       {
         "title": "Amar Ujala — बदल रही काशी की तस्वीर: सारनाथ-मैदागिन में बनेंगे फूड स्ट्रीट हब, संवरेंगे 119 पार्क (8 Sep 2026)",
@@ -1307,15 +1312,25 @@
     "type": "transport",
     "lat": 25.4,
     "lng": 82.95,
-    "summary": "Approved by the Union Cabinet in July 2026 to decongest the city: a 43.2 km, 6/4-lane mostly elevated corridor along the Varuna linking NH-31 to the Ring Road (₹10,998 crore), and a 46 km six-lane elevated corridor along the Ganga linking NH-19 to the Ring Road with a cable-stayed bridge (about ₹14,447 crore). About ₹25,445 crore in all, to be built by NHAI under the hybrid annuity model.",
+    "summary": "Approved by the Union Cabinet in July 2026 to decongest the city: a 43.2 km, 6/4-lane mostly elevated corridor along the Varuna linking NH-31 to the Ring Road (₹10,998 crore), and a 46 km six-lane elevated corridor along the Ganga linking NH-19 to the Ring Road with a cable-stayed bridge (about ₹14,447 crore). About ₹25,445 crore in all, to be built by NHAI under the hybrid annuity model. Each corridor is split into two construction packages; NHAI said on 27 November 2026 that the four packages had drawn 32 bids, which now go to technical evaluation before contracts are awarded. No construction start date has been announced.",
     "bestTime": "—",
     "image": "/media/projects/highway-package.jpg",
     "status": "announced",
     "agency": "National Highways Authority of India (NHAI) · Ministry of Road Transport and Highways",
-    "timeline": "Cabinet approval July 2026 · Construction yet to start",
+    "timeline": "Cabinet approval July 2026 · 32 bids received for four packages, under evaluation (27 November 2026) · Construction yet to start",
     "verified": true,
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-07",
     "sources": [
+      {
+        "title": "IANS via NewKerala — Ganga and Varuna elevated corridors: NHAI receives 32 bids across four packages (27 Nov 2026)",
+        "url": "https://www.newkerala.com/news/a/ganga-varuna-elevated-corridor-projects-centre-receives-encouraging-515.htm",
+        "accessed": "2026-12-07"
+      },
+      {
+        "title": "Swarajya — Varanasi's ₹25,446 crore elevated road projects draw 32 bids (28 Nov 2026)",
+        "url": "https://swarajyamag.com/infrastructure/varanasis-rs-25446-crore-elevated-road-projects-attract-strong-developer-interest-with-32-bids",
+        "accessed": "2026-12-07"
+      },
       {
         "title": "Business Standard — Cabinet approves ₹25,445 crore road corridor projects for Varanasi",
         "url": "https://www.business-standard.com/economy/news/cabinet-approves-rs-25445-crore-road-corridor-projects-for-varanasi-126071501235_1.html",
@@ -1341,9 +1356,9 @@
     "cost": "about ₹25,445 crore",
     "i18n": {
       "hi": {
-        "summary": "नगर की भीड़ घटाने के लिए जुलाई 2026 में केंद्रीय मंत्रिमंडल द्वारा स्वीकृत: वरुणा के किनारे NH-31 को रिंग रोड से जोड़ने वाला 43.2 किमी का 6/4-लेन, अधिकांशतः एलिवेटेड कॉरिडोर (₹10,998 करोड़), और गंगा के किनारे NH-19 को रिंग रोड से जोड़ने वाला 46 किमी का छह-लेन एलिवेटेड कॉरिडोर, केबल-स्टे पुल सहित (लगभग ₹14,447 करोड़)। कुल लगभग ₹25,445 करोड़, NHAI हाइब्रिड एन्युटी मॉडल पर बनाएगा।",
+        "summary": "नगर की भीड़ घटाने के लिए जुलाई 2026 में केंद्रीय मंत्रिमंडल द्वारा स्वीकृत: वरुणा के किनारे NH-31 को रिंग रोड से जोड़ने वाला 43.2 किमी का 6/4-लेन, अधिकांशतः एलिवेटेड कॉरिडोर (₹10,998 करोड़), और गंगा के किनारे NH-19 को रिंग रोड से जोड़ने वाला 46 किमी का छह-लेन एलिवेटेड कॉरिडोर, केबल-स्टे पुल सहित (लगभग ₹14,447 करोड़)। कुल लगभग ₹25,445 करोड़, NHAI हाइब्रिड एन्युटी मॉडल पर बनाएगा। हर कॉरिडोर का काम दो पैकेजों में बँटा है; NHAI के अनुसार 27 नवंबर 2026 तक चारों पैकेजों के लिए 32 बोलियाँ आईं, जिनकी अब तकनीकी जाँच होगी और उसके बाद ठेके दिए जाएँगे। निर्माण शुरू होने की कोई तारीख़ अभी घोषित नहीं हुई है।",
         "agency": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) · सड़क परिवहन एवं राजमार्ग मंत्रालय",
-        "timeline": "मंत्रिमंडल स्वीकृति जुलाई 2026 · निर्माण अभी शुरू नहीं",
+        "timeline": "मंत्रिमंडल स्वीकृति जुलाई 2026 · चार पैकेजों के लिए 32 बोलियाँ मिलीं, मूल्यांकन जारी (27 नवंबर 2026) · निर्माण अभी शुरू नहीं",
         "cost": "लगभग ₹25,445 करोड़",
         "tips": [
           "इनमें से कोई सड़क अभी खुली नहीं है; NH-19 या NH-31 से शहर आने के लिए अभी मौजूदा सड़कें ही हैं।",
