@@ -281,7 +281,7 @@
       "name": "Uttar Pradesh Tourism",
       "url": "https://uptourism.gov.in/"
     },
-    "summary": "Uttar Pradesh Tourism's riverside festival of classical music, dance and folk art, held on the evenings just before Dev Deepawali, with a crafts bazaar, a country-boat race and food stalls. In 2025 it ran on 1–4 November at Rajghat and Namo Ghat. The state government confirmed 2026 dates of 20–23 November at Namo Ghat, with a cultural programme each evening and the stage given mainly to local artists.",
+    "summary": "Uttar Pradesh Tourism's riverside festival of classical music, dance and folk art, held on the evenings just before Dev Deepawali, with a crafts bazaar, a country-boat race and food stalls. In 2025 it ran on 1–4 November at Rajghat and Namo Ghat, and in 2026 on 20–23 November at Namo Ghat, with a cultural programme each evening and the stage given mainly to local artists.",
     "image": "/media/festivals/ganga-mahotsav.jpg",
     "sources": [
       {
@@ -343,27 +343,37 @@
         "title": "Kashi official web portal — Namo Ghat (step-free riverfront)",
         "url": "https://kashi.gov.in/project-details/namo-ghat",
         "accessed": "2026-11-06"
+      },
+      {
+        "title": "ETV Bharat — Ganga Mahotsav 2026: youth at 'bhajan clubbing' on Namo Ghat on the opening evening (21 Nov 2026)",
+        "url": "https://www.etvbharat.com/hi/state/ganga-mahotsav-2026-youth-engage-in-bhajan-clubbing-at-kashi-namo-ghat-ups26112101308",
+        "accessed": "2026-12-07"
+      },
+      {
+        "title": "Amar Ujala — Kashi Ganga Mahotsav: Kabir bhajans and Shiva stuti, 15 artists over 4.5 hours at Namo Ghat (21 Nov 2026)",
+        "url": "https://www.amarujala.com/uttar-pradesh/varanasi/kashi-ganga-festival-kabir-hymns-and-shiva-praises-captivated-audience-artists-performed-at-namo-ghat-2026-11-21",
+        "accessed": "2026-12-07"
       }
     ],
     "i18n": {
       "hi": {
-        "summary": "उत्तर प्रदेश पर्यटन का नदी किनारे शास्त्रीय संगीत, नृत्य और लोक कला का उत्सव, देव दीपावली से ठीक पहले की शामों में, शिल्प बाज़ार, देसी नाव दौड़ और खाने के स्टॉल के साथ। 2025 में यह 1–4 नवंबर को राजघाट और नमो घाट पर हुआ। राज्य सरकार ने 2026 के लिए 20–23 नवंबर की तारीख़ें नमो घाट पर पक्की कर दी हैं, हर शाम सांस्कृतिक कार्यक्रम के साथ, जिसमें मंच मुख्यतः स्थानीय कलाकारों को मिलेगा।",
+        "summary": "उत्तर प्रदेश पर्यटन का नदी किनारे शास्त्रीय संगीत, नृत्य और लोक कला का उत्सव, देव दीपावली से ठीक पहले की शामों में, शिल्प बाज़ार, देसी नाव दौड़ और खाने के स्टॉल के साथ। 2025 में यह 1–4 नवंबर को राजघाट और नमो घाट पर हुआ, और 2026 में 20–23 नवंबर को नमो घाट पर, हर शाम सांस्कृतिक कार्यक्रम के साथ, जिसमें मंच मुख्यतः स्थानीय कलाकारों को मिला।",
         "when": "देव दीपावली (कार्तिक पूर्णिमा) से पहले की तीन या चार शामें",
         "where": "नमो घाट (2026); 2025 में राजघाट और नमो घाट; 2024 में अस्सी घाट",
         "tips": [
-          "2026 में गंगा महोत्सव 20–23 नवंबर को नमो घाट पर है, और उसके बाद 24 नवंबर को देव दीपावली है।",
+          "2027 की तारीख़ें अभी घोषित नहीं हुई हैं; नवंबर में देव दीपावली (कार्तिक पूर्णिमा) से ठीक पहले की शामों की उम्मीद रखें।",
           "मंच के पास जगह के लिए कार्यक्रम शुरू होने से पहले पहुँचें; 2025 में शामें 4 बजे शुरू होती थीं।",
           "जब तक आयोजक पास की घोषणा न करें, 'गंगा महोत्सव पास' के नाम पर किसी को पैसे न दें।",
-          "कमरे जल्दी बुक करें, क्योंकि उत्सव की शामें सीधे 24 नवंबर की देव दीपावली तक जाती हैं।",
+          "कमरे जल्दी बुक करें, क्योंकि उत्सव की शामें सीधे देव दीपावली तक जाती हैं।",
           "राजघाट की ओर ई-रिक्शा या ऑटो लेकर थोड़ा पैदल चलना आमतौर पर गाड़ी चलाने से आसान है।"
         ]
       }
     },
     "tips": [
-      "Ganga Mahotsav 2026 is confirmed for 20–23 November at Namo Ghat, followed by Dev Deepawali on 24 November.",
+      "The 2027 dates are not announced yet; expect the evenings just before Dev Deepawali (Kartik Purnima) in November.",
       "Arrive before the programme starts for a place near the stage; in 2025 the evenings began at 4 pm.",
       "Do not pay anyone for 'Ganga Mahotsav passes' unless the organisers announce that passes exist.",
-      "Book rooms early, as the festival nights lead straight into Dev Deepawali on 24 November.",
+      "Book rooms early, as the festival nights lead straight into Dev Deepawali.",
       "An e-rickshaw or auto to the Rajghat end and a short walk is usually simpler than driving."
     ]
   },
