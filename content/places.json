@@ -30,7 +30,7 @@
       "Queues are shortest in the first hour after opening."
     ],
     "glance": {
-      "timings": "02:30–23:00; darshan 04:00–11:00, 12:20–19:00, 20:30–21:00",
+      "timings": "02:30–23:00; darshan 04:00–11:00, 12:00–19:00, 20:30–21:00",
       "entry": "Free; Sugam Darshan ₹300",
       "duration": "1–2 h (incl. queue)",
       "season": "Oct–Mar; Shravan (Jul–Aug) and Mahashivratri are peak",
@@ -46,7 +46,7 @@
         {
           "title": "Shri Kashi Vishwanath Temple Trust — Rituals (daily schedule)",
           "url": "https://shrikashivishwanath.org/general/rituals",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-09"
         },
         {
           "title": "Shri Kashi Vishwanath Temple Trust — FAQ (PDF): darshan timing, entry, gadgets, dress",
@@ -82,7 +82,7 @@
           "खुलने के पहले घंटे में कतारें सबसे छोटी होती हैं।"
         ],
         "glance": {
-          "timings": "रात 2:30 से रात 11 बजे; दर्शन सुबह 4–11, दोपहर 12:20–शाम 7, रात 8:30–9",
+          "timings": "रात 2:30 से रात 11 बजे; दर्शन सुबह 4–11, दोपहर 12–शाम 7, रात 8:30–9",
           "entry": "निःशुल्क; सुगम दर्शन ₹300",
           "duration": "1–2 घंटे (कतार सहित)",
           "season": "अक्टूबर–मार्च; सावन (जुलाई–अगस्त) और महाशिवरात्रि में सबसे अधिक भीड़"
@@ -1438,7 +1438,7 @@
         {
           "title": "Shri Kaal Bhairav Temple – kashi.gov.in",
           "url": "https://kashi.gov.in/listing-details/shri-kaal-bhairav-temple",
-          "accessed": "2026-11-04"
+          "accessed": "2026-12-09"
         },
         {
           "title": "Kaal Bhairav Temple – Incredible India (Ministry of Tourism)",
@@ -1757,7 +1757,7 @@
         {
           "title": "Kabir Chaura Math — Incredible India (Ministry of Tourism)",
           "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/kabir-chaura-math",
-          "accessed": "2026-11-04"
+          "accessed": "2026-12-09"
         },
         {
           "title": "Kabir Math (Kabir Chaura) — Airial travel guide",
@@ -2056,7 +2056,7 @@
         {
           "title": "Sri Guru Nanak Dev Ji Gurudwara (Guru Ka Bagh) — Kashi (kashi.gov.in)",
           "url": "https://kashi.gov.in/listing-details/sri-guru-nanak-dev-ji-gurudwara",
-          "accessed": "2026-11-04"
+          "accessed": "2026-12-09"
         },
         {
           "title": "Gurudwara Guru Ka Bagh — Airial travel guide",
@@ -4649,7 +4649,7 @@
         {
           "title": "Incredible India (Ministry of Tourism) — Kardameshwar Mahadev Temple (05:30–12:00, 16:00–21:00)",
           "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/kardameshwar-mahadev-temple",
-          "accessed": "2026-11-04"
+          "accessed": "2026-12-09"
         }
       ]
     },
@@ -5593,7 +5593,7 @@
         {
           "title": "ASI Sarnath Circle — Visitor information (₹25 cash / ₹20 online; ₹300 / ₹250 foreign)",
           "url": "https://www.asisarnathcircle.in/visitorinformation.php",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-09"
         },
         {
           "title": "Observatory of Man Singh (Man Mahal) — ASI tickets on District (open 06:00–21:00 daily)",
