@@ -82,3 +82,11 @@ Runtime: Node v22.20.0 · npm 11.20.0. Re-run `npm outdated` + `npm audit` at th
 - Peers checked: next 16.4.6 needs react ^18.2 || ^19 (installed 19.3.1); `@opennextjs/cloudflare` 1.20.15 accepts next >=16.4.1; `next-intl` 4.14.9 accepts next ^16.
 - Still reported by `npm audit --omit=dev`: 5 moderate findings in build-time tooling (`glob` / `minimatch` via `@opennextjs/aws` → `@node-minify/core`). npm's only "fix" is downgrading `@opennextjs/cloudflare` to 0.3.0, a breaking change, so they are left until OpenNext updates those dependencies.
 - `npm outdated` (not changed in this patch): @opennextjs/cloudflare 1.20.18, next-intl 4.15.3, tailwindcss / @tailwindcss/postcss 4.3.5, gsap 3.15.1, wrangler 4.166.0 (minor/patch); typescript 7, eslint 10, motion 14, three 0.187 and @types/node 26 stay held for the reasons above.
+
+## 2026-12-08 — Dependabot alerts
+- Cleared GitHub's 7 open alerts (1 critical, 1 high, 5 moderate). All were transitive; `package.json` versions are unchanged.
+- `npm audit fix` refreshed the lockfile within existing ranges: `wrangler` 4.156.2 → **4.171.1** (pulls miniflare 5.20261203.0 and `ws` **8.23.1**; GHSA-37g9-w4hg-h9qr, high) and `@opennextjs/cloudflare` 1.20.15 → **1.20.20** (pulls `glob` **14.0.8** and `minimatch` **11.0.11**; GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c, GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249). Peers checked: OpenNext 1.20.20 needs next ≥16.4.5 (16.4.6 installed) and wrangler ^4.148.
+- New overrides: `cross-spawn` **^7.1.2** (`7x` dist-tag; eslint and drei → cross-env pinned 7.0.6; GHSA-ghv9-86vm-4v8m, critical, Windows-only) and `@node-minify/terser` → `terser` **^5.51.4** (node-minify 10.5.0 pins 5.46.0; GHSA-6jpm-p5cq-9q44).
+- Removed `overrides["@node-minify/core"].glob = "^10.5.0"`: node-minify 10.5.0 no longer depends on glob, and keeping it could pin a vulnerable glob 10 again.
+- After the change, `npm audit` reports 0 vulnerabilities. Build, lint, `cf:build` (the OpenNext Worker build) and check-seo pass.
+- `npm outdated`, not changed here: next / eslint-config-next 16.5.1, next-intl 4.16.4, gsap 3.15.1, lenis 1.3.30, tailwind 4.3.5, sharp 0.35.6 (minor/patch). Majors still held: typescript 7, eslint 10, motion 15, three 0.187.
