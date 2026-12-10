@@ -221,9 +221,9 @@ export default async function ItineraryPage({ params }: PageProps<"/[locale]/iti
                           <p className="mt-1 text-kashi-ash/85">{s.note}</p>
                           {g && (g.duration || g.entry || g.timings) && (
                             <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-kashi-ash/75">
-                              {g.duration && <li className="inline-flex items-center gap-1"><Icon name="hourglass" className="h-3.5 w-3.5 text-kashi-diya/80" />{g.duration}</li>}
-                              {g.entry && <li className="inline-flex items-center gap-1"><Icon name="ticket" className="h-3.5 w-3.5 text-kashi-diya/80" />{g.entry}</li>}
-                              {g.timings && <li className="inline-flex items-center gap-1"><Icon name="clock" className="h-3.5 w-3.5 text-kashi-diya/80" /><span className="line-clamp-1">{g.timings}</span></li>}
+                              {g.duration && <li className="inline-flex min-w-0 max-w-full items-center gap-1"><Icon name="hourglass" className="h-3.5 w-3.5 text-kashi-diya/80" /><span className="min-w-0">{g.duration}</span></li>}
+                              {g.entry && <li className="inline-flex min-w-0 max-w-full items-center gap-1"><Icon name="ticket" className="h-3.5 w-3.5 text-kashi-diya/80" /><span className="min-w-0">{g.entry}</span></li>}
+                              {g.timings && <li className="inline-flex min-w-0 max-w-full items-center gap-1"><Icon name="clock" className="h-3.5 w-3.5 text-kashi-diya/80" /><span className="line-clamp-1 min-w-0">{g.timings}</span></li>}
                             </ul>
                           )}
                         </div>
