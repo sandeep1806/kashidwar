@@ -44,7 +44,9 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/festival
   const path = pagePath("festivals", id);
   // Titles name a year only for a verified upcoming (or current) occurrence.
   const next = festivalTiming(raw).next;
-  const title = next ? t("festivalTitle", { name: primary, year: String(next.year), date: formatDayMonth(LOCALES[loc].bcp47, next.startDate, next.endDate) }) : t("festivalTitleTbc", { name: primary });
+  const dated = next && { name: primary, year: String(next.year), date: formatDayMonth(LOCALES[loc].bcp47, next.startDate, next.endDate) };
+  // A festival searched by another name (searchName) leads its dated title with that name.
+  const title = dated ? (f.searchName ? t("festivalTitleAlias", { ...dated, alias: f.searchName }) : t("festivalTitle", dated)) : t("festivalTitleTbc", { name: primary });
   const description = metaDescription(t("festivalDescription", { name: primary, when: f.when, summary: f.summary }));
   const photo = getPhoto(`festivals/${id}`, loc);
   const image = photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`;
@@ -105,7 +107,7 @@ export default async function FestivalPage({ params }: PageProps<"/[locale]/fest
       "@type": "Event",
       "@id": absolute(`/${locale}${path}#event-${dated.year}`),
       name: `${primary} ${dated.year}`,
-      alternateName: secondary,
+      alternateName: f.searchName ? [secondary, f.searchName] : secondary,
       description: f.summary,
       url: absolute(`/${locale}${path}`),
       inLanguage: LOCALES[loc].bcp47,

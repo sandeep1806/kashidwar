@@ -183,6 +183,13 @@ export interface Festival {
   placeIds: string[];
   /** Who runs it, when an official organiser is verified (Event JSON-LD `organizer`) */
   organizer?: { name: string; url: string };
+  /**
+   * The name people actually search, when it differs from the festival's own name (e.g. "Posh
+   * Dashmi" for Parshvanath Janma Kalyanak). Leads the dated title (meta.festivalTitleAlias) and is
+   * the Event's alternateName. Localized like summary: every locale needs its own, or the
+   * English one shows on that locale's page.
+   */
+  searchName?: string;
   summary: string;
   /** Visitor tips; the longer visitor sections live in content/details/<locale>.json (lib/details.ts) */
   tips?: string[];
