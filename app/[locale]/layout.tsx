@@ -27,7 +27,7 @@ import { BUILD_DATE } from "@/lib/festivalDates";
 import { ADSENSE_CLIENT, SITE_URL } from "@/lib/site";
 import { placeCount } from "@/lib/content";
 import { adsForLocale } from "@/lib/ads";
-import { promoEnabled, type OfferId, type PromoCopy } from "@/lib/promo";
+import { ACTIVE_OFFERS, promoEnabled, type OfferId, type PromoCopy } from "@/lib/promo";
 import "../globals.css";
 
 /**
@@ -130,8 +130,10 @@ export default async function LocaleLayout({
     footnote: m("footnote"),
     icon,
   });
-  const promoOffers: Record<OfferId, PromoCopy> | null = promoEnabled(process.env.NEXT_PUBLIC_PROMO)
-    ? { scapia: offerCopy(promo, "plane"), "rbl-irctc": offerCopy(promoRbl, "train"), "hsbc-travelone": offerCopy(promoHsbc, "plane") }
+  // Only the active offers' copy goes to the client (lib/promo.ts → ACTIVE_OFFERS).
+  const allOffers = { scapia: () => offerCopy(promo, "plane"), "rbl-irctc": () => offerCopy(promoRbl, "train"), "hsbc-travelone": () => offerCopy(promoHsbc, "plane") } satisfies Record<OfferId, () => PromoCopy>;
+  const promoOffers: Partial<Record<OfferId, PromoCopy>> | null = promoEnabled(process.env.NEXT_PUBLIC_PROMO)
+    ? Object.fromEntries(ACTIVE_OFFERS.map((id) => [id, allOffers[id]()]))
     : null;
 
   return (
