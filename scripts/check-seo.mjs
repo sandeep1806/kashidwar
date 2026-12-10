@@ -36,6 +36,31 @@ const files = [];
 
 const problems = [];
 
+// A place whose history has a blog post leaves "history" to the post: its title (seoTitle or the
+// meta.placeTitleVisit template) must not say it in any locale. The plain placeTitle template
+// ("timings, history & guide") competed with the post: Dashashwamedh Ghat slid from position 19 to
+// 26 after its post (Dec 2026).
+{
+  const read = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), "utf8"));
+  const HISTORY = { en: /history/i, hi: /इतिहास/, mr: /इतिहास/, sa: /इतिहास/, ta: /வரலாறு/, te: /చరిత్ర/, kn: /ಇತಿಹಾಸ/, ml: /ചരിത്രം/, bn: /ইতিহাস/, as: /ইতিহাস/, or: /ଇତିହାସ/, gu: /ઇતિહાસ/, pa: /ਇਤਿਹਾਸ/ };
+  for (const f of readdirSync(new URL("../content/blog/", import.meta.url))) {
+    if (!f.endsWith(".json") || f === "calendar.json") continue;
+    const post = read(`content/blog/${f}`);
+    if (post.topic?.kind !== "places") continue;
+    for (const l of INDEXED) {
+      const file = join(dir, l, "places", `${post.topic.id}.html`);
+      let html;
+      try {
+        html = readFileSync(file, "utf8");
+      } catch {
+        continue; // rendered on demand, not prerendered
+      }
+      const title = html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
+      if (HISTORY[l]?.test(title)) problems.push(`${l}/places/${post.topic.id}: title says "history", which blog/${post.slug} owns: "${title}"`);
+    }
+  }
+}
+
 /** Arch frames (class token "arch") that contain neither an <img> nor data-art-fallback. */
 const VOID = new Set(["img", "source", "br", "hr", "input", "meta", "link", "wbr", "area", "base", "col", "embed", "track"]);
 function emptyArches(html) {

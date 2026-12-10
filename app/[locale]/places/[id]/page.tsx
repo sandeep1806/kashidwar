@@ -14,6 +14,7 @@ import FaithGlyph from "@/components/ui/FaithGlyph";
 import Gallery from "@/components/ui/Gallery";
 import Icon from "@/components/ui/Icon";
 import { localize, places, type Faith, loadEntryTranslations } from "@/lib/content";
+import { postsFor } from "@/lib/guides";
 import { displayName } from "@/lib/contentTypes";
 import { LOCALES, locales, type Locale } from "@/lib/i18n/locales";
 import { absolute, breadcrumbLd, festivalsAt, hubDistances, alternatesFor, leadOf, mapLinks, metaDescription, nearestPlace, neighbours, ogImage, pagePath, pageUrl, relatedPlaces, travelEstimate } from "@/lib/pages";
@@ -40,7 +41,9 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/places/[
   const tp = await getTranslations({ locale, namespace: "places" });
   const { primary } = names(loc, raw);
   const path = pagePath("places", id);
-  const title = p.seoTitle || t("placeTitle", { name: primary, type: tp(`types.${raw.type}`) });
+  // A place whose history has a blog post leaves "history" to the post (placeTitleVisit): the
+  // default title competed with it (Dashashwamedh Ghat slid from position 19 to 26, Dec 2026).
+  const title = p.seoTitle || t(postsFor("places", id).length ? "placeTitleVisit" : "placeTitle", { name: primary, type: tp(`types.${raw.type}`) });
   // Searches for a place are mostly "<name> timings" / "aarti time": lead the description with the glance facts when known.
   const g = p.glance ?? {};
   const facts = [g.timings, g.entry].filter(Boolean).join(" · ");

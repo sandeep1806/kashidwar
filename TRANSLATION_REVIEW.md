@@ -175,3 +175,9 @@ Every regional string whose English source had changed since it was translated (
 
 ## Added 2026-12-10 (daily content review — places, quarter 3)
 - `content/i18n/entries/<locale>.json` (all 11 regional locales) → `places.manikarnika-ghat.seoDescription`: the page had a `seoTitle` but no meta description in any language; English and Hindi gained one this run (the ghat's role and visiting rules, within the 150/155-character budget). The 11 regional entries already have `seoTitle` for this place but still have no `seoDescription`. Not edited by this review (regional entries are outside its scope).
+
+## CTR titles · 2026-12-10
+- `messages/<locale>.json` (all 13) → new `meta.placeTitleVisit` (the place title used when a history blog post exists: "timings, how to reach & guide", built from each locale's existing `placeTitle` and `practical.reach` wording) and `meta.festivalTitleAlias` ("{alias} {year} ({name}): {date}, Varanasi", built from each locale's `festivalTitle`).
+- `content/i18n/entries/<locale>.json` (all 11 regional locales) → `festivals.parshvanath-janma-kalyanak.searchName` ("Posh Dashmi"). It uses the spelling already in that page's `when` line in every locale, so pa is ਪੋਸ਼ ਦਸ਼ਮੀ and sa is पोष दशमी. The translator had suggested ਪੋਹ ਦਸਮੀ and पौष-दशमी. Hindi is पोष दशमी, also as on the page.
+- `content/guides/i18n/<locale>.json` (all 11) → `dev-deepawali-2027` title and description: the title now carries the date (13 November). Only bn/or/as/mr/gu/pa/sa got a "Dev Diwali" alias, because those languages also use a separate Diwali word. In ta/te/kn/ml the festival name already is that word. The facts in the descriptions are unchanged.
+- Machine-translated, unreviewed.
