@@ -12,7 +12,7 @@ import { festivals, itineraries, places, projects } from "@/lib/content";
 import { articleBySlug, articlePath, eventStatus, guidePhoto, localizeGuide, posts, type Guide } from "@/lib/guides";
 import { guideTranslations } from "@/lib/guideTranslations";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { absolute, alternatesFor, breadcrumbLd, itinerarySlug, ogImage, pageUrl } from "@/lib/pages";
+import { absolute, alternatesFor, breadcrumbLd, itinerarySlug, ogImage, pageUrl, social } from "@/lib/pages";
 import { getPhoto } from "@/lib/photos";
 import { AUTHOR_NAME, BRAND, SITE_URL } from "@/lib/site";
 import { displayName } from "@/lib/contentTypes";
@@ -26,14 +26,12 @@ export async function articleMetadata(g: Guide, locale: string, kind: ArticleKin
   const loc = locale as Locale;
   const l = localizeGuide(g, loc, await guideTranslations(loc));
   const photo = guidePhoto(g, loc);
-  const image = photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`;
   const path = `/${kind}/${g.slug}`;
   return {
     title: l.title,
     description: l.description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", title: l.title, description: l.description, url: `/${locale}${path}`, publishedTime: g.published, modifiedTime: g.updated, images: [ogImage(photo, locale, l.title)] },
-    twitter: { card: "summary_large_image", title: l.title, description: l.description, images: [image] },
+    ...social(locale, path, l.title, l.description, { type: "article", image: ogImage(photo, locale, l.title), publishedTime: g.published, modifiedTime: g.updated }),
   };
 }
 

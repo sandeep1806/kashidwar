@@ -6,7 +6,7 @@ import PhotoBand from "@/components/pages/PhotoBand";
 import FoodList from "@/components/sections/FoodList";
 import EnglishNote from "@/components/ui/EnglishNote";
 import type { Locale } from "@/lib/i18n/locales";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 import { getFoodProps } from "@/lib/sectionProps";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/food">): Promise<Metadata> {
@@ -15,8 +15,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/food">):
   const meta = await getTranslations({ locale, namespace: "meta" });
   // Indexed locales get the keyword-led title and description; the others keep the section title.
   return isIndexed(locale)
-    ? { title: meta("foodListTitle"), description: meta("foodListDesc"), alternates: alternatesFor(locale, "/food") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/food") };
+    ? pageMeta(locale, "/food", meta("foodListTitle"), meta("foodListDesc"))
+    : pageMeta(locale, "/food", t("title"), t("intro"));
 }
 
 /** Every dish in full; each card has an id, so home-page cards link to /food#<id>. */

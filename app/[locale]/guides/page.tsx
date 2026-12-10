@@ -6,7 +6,7 @@ import CardPhoto from "@/components/ui/CardPhoto";
 import { guidePhoto, guides, localizeGuide } from "@/lib/guides";
 import { guideTranslations } from "@/lib/guideTranslations";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/guides">): Promise<Metadata> {
   const { locale } = await params;
@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/guides">
   const meta = await getTranslations({ locale, namespace: "meta" });
   // Indexed locales get the keyword-led title and description; the others keep the section title.
   return isIndexed(locale)
-    ? { title: meta("guidesListTitle"), description: meta("guidesListDesc"), alternates: alternatesFor(locale, "/guides") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/guides") };
+    ? pageMeta(locale, "/guides", meta("guidesListTitle"), meta("guidesListDesc"))
+    : pageMeta(locale, "/guides", t("title"), t("intro"));
 }
 
 /** Every guide, newest first. */

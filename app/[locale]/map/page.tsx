@@ -5,7 +5,7 @@ import PageMap from "@/components/pages/PageMap";
 import Icon from "@/components/ui/Icon";
 import { placeCount } from "@/lib/content";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { HUBS, alternatesFor, km, pageUrl } from "@/lib/pages";
+import { HUBS, km, pageUrl, pageMeta } from "@/lib/pages";
 import { getPlacesProps } from "@/lib/sectionProps";
 
 /**
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/map">): 
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "map" });
   const meta = await getTranslations({ locale, namespace: "meta" });
-  return { title: meta("mapTitle"), description: t("intro", { count: placeCount(locale) }), alternates: alternatesFor(locale, "/map") };
+  return pageMeta(locale, "/map", meta("mapTitle"), t("intro", { count: placeCount(locale) }));
 }
 
 export default async function MapPage({ params }: PageProps<"/[locale]/map">) {

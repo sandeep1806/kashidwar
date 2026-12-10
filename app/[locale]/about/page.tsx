@@ -11,7 +11,7 @@ import { guides } from "@/lib/guides";
 import { locales } from "@/lib/i18n/locales";
 import about from "@/content/about.json";
 import type { Locale } from "@/lib/i18n/locales";
-import { absolute, alternatesFor } from "@/lib/pages";
+import { absolute, pageMeta } from "@/lib/pages";
 import { CONTACT_EMAIL, organizationLd } from "@/lib/site";
 
 type AboutText = (typeof about)["en"];
@@ -19,7 +19,7 @@ type AboutText = (typeof about)["en"];
 export async function generateMetadata({ params }: PageProps<"/[locale]/about">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
-  return { title: t("title"), description: t("description"), alternates: alternatesFor(locale, "/about") };
+  return pageMeta(locale, "/about", t("title"), t("description"));
 }
 
 /** Who runs the site, its mission, how content is verified, the update policy, and contact. Hindi and English. */

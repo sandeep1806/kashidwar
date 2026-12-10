@@ -7,7 +7,7 @@ import PhotoBand from "@/components/pages/PhotoBand";
 import LazyMonthFilter from "@/components/sections/LazyMonthFilter";
 import FestivalsList from "@/components/sections/FestivalsList";
 import type { Locale } from "@/lib/i18n/locales";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 import { getFestivalsProps } from "@/lib/sectionProps";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/festivals">): Promise<Metadata> {
@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/festival
   const meta = await getTranslations({ locale, namespace: "meta" });
   // Indexed locales get the keyword-led title and description; the others keep the section title.
   return isIndexed(locale)
-    ? { title: meta("festivalsListTitle"), description: meta("festivalsListDesc"), alternates: alternatesFor(locale, "/festivals") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/festivals") };
+    ? pageMeta(locale, "/festivals", meta("festivalsListTitle"), meta("festivalsListDesc"))
+    : pageMeta(locale, "/festivals", t("title"), t("intro"));
 }
 
 /** Every festival as a compact card linking to its page (the full text lives there). */

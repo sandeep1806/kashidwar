@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import credits from "@/content/credits.json";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 import { photoAlt } from "@/lib/photos";
 import Static from "@/components/ui/Static";
 import { NoPromo } from "@/components/ui/PromoSlot";
@@ -19,7 +19,7 @@ export interface Credit {
 export async function generateMetadata({ params }: PageProps<"/[locale]/credits">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "credits" });
-  return { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/credits") };
+  return pageMeta(locale, "/credits", t("title"), t("intro"));
 }
 
 /** Every photograph with author, licence and source (CC BY-SA requires author + licence link). */
