@@ -1,0 +1,350 @@
+{
+  "slug": "kashi-vishwanath-temple-history",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "letter": "K",
+  "topic": {
+    "kind": "places",
+    "id": "kashi-vishwanath"
+  },
+  "photo": "places/kashi-vishwanath#2",
+  "title_en": "Kashi Vishwanath Temple History & Story: Who Built It",
+  "title_hi": "काशी विश्वनाथ मंदिर का इतिहास और कहानी: किसने बनवाया",
+  "description_en": "Kashi Vishwanath temple history and story: the jyotirlinga in the Shiva Purana, the temple destroyed and rebuilt, Ahilyabai Holkar's 1780 shrine and its gold.",
+  "description_hi": "काशी विश्वनाथ मंदिर का इतिहास और कहानी: शिव पुराण में ज्योतिर्लिंग, बार-बार टूटा और फिर बना मंदिर, अहिल्याबाई होल्कर का 1780 का मंदिर और उसका सोना।",
+  "lead_en": "Kashi Vishwanath, the temple of Shiva as 'lord of the universe', is the jyotirlinga at the centre of Varanasi. Its story runs on two tracks: tradition says Shiva himself set the linga here and never leaves the city, while the records tell of a temple pulled down and rebuilt several times before Ahilyabai Holkar raised the present shrine in 1780. This post keeps the two apart and says where the sources disagree.",
+  "lead_hi": "काशी विश्वनाथ, यानी 'विश्व के नाथ' शिव का मंदिर, वाराणसी के केंद्र में स्थित ज्योतिर्लिंग है। इसकी कहानी दो धाराओं में चलती है: परंपरा कहती है कि शिव ने स्वयं यहाँ लिंग स्थापित किया और वे इस नगर को कभी नहीं छोड़ते, जबकि अभिलेख बताते हैं कि 1780 में अहिल्याबाई होल्कर के वर्तमान मंदिर बनवाने से पहले मंदिर कई बार गिराया गया और फिर बनाया गया। यह लेख दोनों को अलग-अलग रखता है और बताता है कि स्रोत कहाँ एक-दूसरे से अलग हैं।",
+  "facts": [
+    {
+      "icon": "info",
+      "label_en": "Deity",
+      "label_hi": "देवता",
+      "value_en": "Shiva as Vishwanath (Vishveshvara), one of the 12 jyotirlingas",
+      "value_hi": "विश्वनाथ (विश्वेश्वर) रूप में शिव, 12 ज्योतिर्लिंगों में से एक"
+    },
+    {
+      "icon": "calendar",
+      "label_en": "Present temple",
+      "label_hi": "वर्तमान मंदिर",
+      "value_en": "Built by Ahilyabai Holkar of Indore, 1780",
+      "value_hi": "इंदौर की अहिल्याबाई होल्कर ने 1780 में बनवाया"
+    },
+    {
+      "icon": "hourglass",
+      "label_en": "Earlier temples",
+      "label_hi": "पहले के मंदिर",
+      "value_en": "Destroyed 1194 and 1669; rebuilt under Akbar (1585)",
+      "value_hi": "1194 और 1669 में टूटा; अकबर के समय (1585) फिर बना"
+    },
+    {
+      "icon": "tip",
+      "label_en": "Gold",
+      "label_hi": "सोना",
+      "value_en": "Spire and dome gilded with Ranjit Singh's gift, 1839",
+      "value_hi": "1839 में रणजीत सिंह के दान से शिखर और गुंबद पर सोना"
+    },
+    {
+      "icon": "people",
+      "label_en": "Managed by",
+      "label_hi": "प्रबंधन",
+      "value_en": "Trust under the UP Sri Kashi Vishwanath Temple Act, 1983",
+      "value_hi": "उत्तर प्रदेश श्री काशी विश्वनाथ मंदिर अधिनियम, 1983 के तहत न्यास"
+    }
+  ],
+  "sections": [
+    {
+      "id": "jyotirlinga-story",
+      "heading_en": "Kashi Vishwanath story: the jyotirlinga of Kashi",
+      "heading_hi": "काशी विश्वनाथ की कहानी: काशी का ज्योतिर्लिंग",
+      "body_en": [
+        "Vishwanath and Vishveshvara both mean 'lord of the universe', and the temple is counted among the twelve jyotirlingas, the shrines where Shiva is worshipped as a linga of light. According to the Shiva Purana (Kotirudra Samhita, chapters 22 and 23), Shiva lifted Kashi on his trident and set it down in the world of mortals; when the universe dissolves at the end of Brahma's day, Kashi does not perish, because Shiva holds it up on the trident.",
+        "The same chapters explain the city's oldest name, Avimukta, 'never abandoned': Shiva installed the linga himself and never leaves the place. Tradition holds that anyone who dies in Kashi is freed from rebirth, which is why pilgrims have come here for centuries at the end of life. The Kashi Khanda of the Skanda Purana, the book of the city's sacred places (the heritage dossier dates it to about the 14th century), makes Vishveshvara the king of all the gods of Kashi."
+      ],
+      "body_hi": [
+        "विश्वनाथ और विश्वेश्वर, दोनों का अर्थ है 'विश्व के स्वामी', और यह मंदिर बारह ज्योतिर्लिंगों में गिना जाता है, यानी वे धाम जहाँ शिव की ज्योति-रूप लिंग के रूप में पूजा होती है। शिव पुराण (कोटिरुद्र संहिता, अध्याय 22 और 23) के अनुसार शिव ने काशी को अपने त्रिशूल पर उठाकर मनुष्यों के लोक में स्थापित किया; ब्रह्मा के दिन के अंत में जब प्रलय होता है, तब भी काशी नष्ट नहीं होती, क्योंकि शिव उसे त्रिशूल पर थामे रहते हैं।",
+        "यही अध्याय नगर के सबसे पुराने नाम अविमुक्त, यानी 'जिसे कभी छोड़ा न गया', का अर्थ बताते हैं: शिव ने स्वयं लिंग की स्थापना की और वे इस स्थान को कभी नहीं छोड़ते। परंपरा मानती है कि काशी में देह त्यागने वाला पुनर्जन्म से मुक्त हो जाता है, इसीलिए सदियों से लोग जीवन के अंतिम समय में यहाँ आते रहे हैं। स्कंद पुराण का काशी खंड, जो नगर के तीर्थों का ग्रंथ है (हेरिटेज डोज़ियर इसे लगभग 14वीं सदी का मानता है), विश्वेश्वर को काशी के सभी देवताओं का राजा बताता है।"
+      ],
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "destroyed-1194",
+      "heading_en": "Destroyed and rebuilt: the temple from 1194 to 1500",
+      "heading_hi": "टूटा और फिर बना: 1194 से 1500 तक का मंदिर",
+      "body_en": [
+        "No record names the first builder of the temple. One scholar quoted by India Today credits a large temple on the site to the Gahadavala king Jayachandra, after his coronation around 1170. Records show that in 1194 the Ghurid army of Muhammad of Ghor, having defeated and killed Jayachandra at Chandawar near Kannauj, marched on Banaras; the historian Satish Chandra writes that the city was ravaged and a large number of its temples destroyed, the old Vishveshvara among them; historians cite the Razia mosque, built on part of the old site between 1236 and 1240.",
+        "Accounts agree that the temple was rebuilt nearby in the 13th century and pulled down again in the late 15th century, but they give different details and dates for this phase (one names the Lodi sultan Sikandar and the year 1490). The 16th-century Banaras scholar Narayana Bhatta, in his Tristhalisetu, already describes the shrine as one that was destroyed and rebuilt again and again."
+      ],
+      "body_hi": [
+        "किसी भी अभिलेख में मंदिर के पहले निर्माता का नाम नहीं मिलता। इंडिया टुडे में उद्धृत एक शोधकर्ता इस स्थान पर बड़े मंदिर का श्रेय गहड़वाल राजा जयचंद्र को देते हैं, जिनका राज्याभिषेक लगभग 1170 में हुआ। अभिलेख बताते हैं कि 1194 में मुहम्मद गोरी की सेना ने कन्नौज के पास चंदावर में जयचंद्र को हराकर मार डाला और बनारस की ओर बढ़ी; इतिहासकार सतीश चंद्र लिखते हैं कि नगर को उजाड़ा गया और उसके बहुत से मंदिर तोड़े गए, जिनमें पुराना विश्वेश्वर मंदिर भी था; इतिहासकार रज़िया मस्जिद का उल्लेख करते हैं, जो 1236 से 1240 के बीच पुराने स्थल के एक हिस्से पर बनी।",
+        "सभी विवरण इस पर सहमत हैं कि 13वीं सदी में मंदिर पास ही फिर बना और 15वीं सदी के अंत में फिर गिराया गया, लेकिन इस दौर के ब्योरे और तिथियाँ अलग-अलग दी जाती हैं (एक विवरण लोदी सुल्तान सिकंदर और वर्ष 1490 का नाम लेता है)। 16वीं सदी के बनारस के विद्वान नारायण भट्ट अपने ग्रंथ त्रिस्थलीसेतु में ही इस धाम को ऐसा बताते हैं जो बार-बार टूटा और बार-बार बना।"
+      ],
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "man-singh-1585",
+      "heading_en": "Who built Kashi Vishwanath under Akbar? Raja Man Singh, 1585",
+      "heading_hi": "अकबर के समय काशी विश्वनाथ किसने बनवाया? राजा मान सिंह, 1585",
+      "body_en": [
+        "In Akbar's reign the temple rose again. Raja Man Singh of Amber, the emperor's general, ordered its reconstruction on the old site, and India Today, citing the same scholar, dates its completion to 1585; other accounts give Akbar's finance minister Raja Todar Mal a share in the work. The historian Audrey Truschke, quoted by the Indian Express, also names Man Singh as the builder of this temple.",
+        "This was the great temple that stood on the site for the next eight decades. In 1832 James Prinsep drew a 'Plan of the ancient temple of Vishveshwar', marking with a dotted line the part of it later occupied by the mosque."
+      ],
+      "body_hi": [
+        "अकबर के शासन में मंदिर फिर खड़ा हुआ। आमेर के राजा मान सिंह ने, जो बादशाह के सेनापति थे, पुराने स्थल पर इसके पुनर्निर्माण का आदेश दिया, और इंडिया टुडे उसी शोधकर्ता के हवाले से इसके पूरे होने का वर्ष 1585 बताता है; कुछ विवरण इस काम में अकबर के वित्त मंत्री राजा टोडरमल का भी हिस्सा मानते हैं। इंडियन एक्सप्रेस में उद्धृत इतिहासकार ऑड्री ट्रुश्के भी इस मंदिर का निर्माता मान सिंह को ही बताती हैं।",
+        "यही वह विशाल मंदिर था जो अगले लगभग अस्सी वर्ष तक इस स्थल पर खड़ा रहा। 1832 में जेम्स प्रिंसेप ने 'विश्वेश्वर के प्राचीन मंदिर' का नक्शा बनाया और उसमें बिंदुदार रेखा से वह हिस्सा दिखाया जिस पर बाद में मस्जिद बनी।"
+      ],
+      "sources": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "id": "aurangzeb-1669",
+      "heading_en": "Who destroyed Kashi Vishwanath temple in 1669?",
+      "heading_hi": "1669 में काशी विश्वनाथ मंदिर किसने तोड़ा?",
+      "body_en": [
+        "Records show that the temple was pulled down in 1669 on the orders of the Mughal emperor Aurangzeb. The main source is the Maasir-i-Alamgiri, a Persian court chronicle written soon after his death in 1707; the Indian Express dates the decree to 9 April 1669. Historians differ on the motive: some read it as part of a wider religious policy, while others, such as Richard Eaton and Audrey Truschke, link it to a local rebellion that year and to the suspicion that Man Singh's descendant Jai Singh had helped Shivaji escape from Agra in 1666.",
+        "The Gyanvapi mosque came up on part of the site in the 1670s or 1680s; its builder is not named in Mughal court records. Writing in 1868, the missionary M. A. Sherring described walls of the old temple forming the mosque's western side. The site is the subject of court cases that are still being heard."
+      ],
+      "body_hi": [
+        "अभिलेख बताते हैं कि 1669 में मुग़ल बादशाह औरंगज़ेब के आदेश पर मंदिर गिराया गया। इसका मुख्य स्रोत मआसिर-ए-आलमगीरी है, जो 1707 में उसकी मृत्यु के कुछ समय बाद लिखा गया फ़ारसी दरबारी इतिहास है; इंडियन एक्सप्रेस आदेश की तिथि 9 अप्रैल 1669 बताता है। कारण पर इतिहासकार एकमत नहीं हैं: कुछ इसे व्यापक धार्मिक नीति का हिस्सा मानते हैं, जबकि रिचर्ड ईटन और ऑड्री ट्रुश्के जैसे इतिहासकार इसे उसी वर्ष के एक स्थानीय विद्रोह से और इस संदेह से जोड़ते हैं कि मान सिंह के वंशज जय सिंह ने 1666 में शिवाजी को आगरा से निकलने में मदद की थी।",
+        "1670 या 1680 के दशक में स्थल के एक हिस्से पर ज्ञानवापी मस्जिद बनी; मुग़ल दरबारी अभिलेखों में इसके निर्माता का नाम नहीं मिलता। 1868 में मिशनरी एम. ए. शेरिंग ने लिखा कि पुराने मंदिर की दीवारें मस्जिद का पश्चिमी हिस्सा बनाती हैं। यह स्थल आज भी अदालतों में चल रहे मुक़दमों का विषय है।"
+      ],
+      "sources": [
+        6,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "gyan-vapi-well",
+      "heading_en": "The Gyan Vapi well: the story of the hidden linga",
+      "heading_hi": "ज्ञानवापी कूप: छिपाए गए लिंग की कथा",
+      "body_en": [
+        "Between the destruction and the new temple, worship did not stop. Tradition holds that when the temple fell, the linga was taken into the Gyan Vapi, the 'well of knowledge' beside it, so the lord of Kashi would not leave his city. Sherring recorded the older story that a sage dug the well with Shiva's trident during a twelve-year drought, and that Shiva resides in its water.",
+        "Records show that pilgrims kept coming to the precinct. In 1828 Baiza Bai, widow of Daulat Rao Scindia of Gwalior, built a colonnade of more than 40 pillars around the well, which Sherring saw and described forty years later. Nearby stands Adi Vishveshvara, the 'first Vishveshvara', a small shrine that people of the city in his day held to be older than the old temple itself."
+      ],
+      "body_hi": [
+        "मंदिर के टूटने और नया मंदिर बनने के बीच भी पूजा नहीं रुकी। परंपरा मानती है कि मंदिर गिरने पर लिंग को पास के ज्ञानवापी, यानी 'ज्ञान के कूप', में ले जाया गया, ताकि काशी के स्वामी अपना नगर न छोड़ें। शेरिंग ने उससे भी पुरानी कथा दर्ज की कि बारह वर्ष के सूखे में एक ऋषि ने शिव के त्रिशूल से यह कूप खोदा और शिव इसके जल में वास करते हैं।",
+        "अभिलेख बताते हैं कि तीर्थयात्री इस परिसर में आते रहे। 1828 में ग्वालियर के दौलतराव सिंधिया की विधवा बायजा बाई ने कूप के चारों ओर 40 से अधिक खंभों वाला एक बरामदा बनवाया, जिसे शेरिंग ने चालीस साल बाद देखा और उसका वर्णन किया। पास ही आदि विश्वेश्वर, यानी 'पहले विश्वेश्वर', का छोटा मंदिर है, जिसे उनके समय के नगरवासी पुराने मंदिर से भी प्राचीन मानते थे।"
+      ],
+      "sources": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ahilyabai-1780",
+      "heading_en": "Who built the present Kashi Vishwanath temple? Ahilyabai Holkar",
+      "heading_hi": "वर्तमान काशी विश्वनाथ मंदिर किसने बनवाया? अहिल्याबाई होल्कर",
+      "body_en": [
+        "In the 18th century the Marathas tried to restore the temple. In 1742 Malhar Rao Holkar planned to rebuild it on the old site, but the plan came to nothing. His daughter-in-law, Ahilyabai Holkar, queen of Indore, built the present temple beside the mosque instead; the Kashi official portal gives the year as 1780, while some accounts give 1776 or 1777.",
+        "The temple Ahilyabai built is modest in size: Sherring measured its spire at 51 feet. In 1785, at the instance of Governor General Warren Hastings, the collector Mohammad Ibrahim Khan built the naubatkhana, the drum house, in front of it. Ahilyabai is also remembered for restoring temples, ghats and rest houses across India, from Somnath to Kashi."
+      ],
+      "body_hi": [
+        "18वीं सदी में मराठों ने मंदिर को फिर से बनाने का प्रयास किया। 1742 में मल्हारराव होल्कर ने पुराने स्थल पर इसे दोबारा बनाने की योजना बनाई, पर वह पूरी नहीं हुई। उनकी पुत्रवधू, इंदौर की महारानी अहिल्याबाई होल्कर ने इसके बजाय मस्जिद के बगल में वर्तमान मंदिर बनवाया; काशी का आधिकारिक पोर्टल इसका वर्ष 1780 बताता है, जबकि कुछ विवरण 1776 या 1777 देते हैं।",
+        "अहिल्याबाई का बनवाया मंदिर आकार में छोटा है: शेरिंग ने इसके शिखर की ऊँचाई 51 फ़ुट मापी थी। 1785 में गवर्नर जनरल वॉरेन हेस्टिंग्स के कहने पर कलेक्टर मोहम्मद इब्राहिम ख़ान ने इसके सामने नौबतख़ाना बनवाया। अहिल्याबाई को सोमनाथ से काशी तक पूरे भारत में मंदिरों, घाटों और धर्मशालाओं के जीर्णोद्धार के लिए भी याद किया जाता है।"
+      ],
+      "sources": [
+        7,
+        4,
+        5,
+        2
+      ]
+    },
+    {
+      "id": "golden-temple",
+      "heading_en": "Who donated gold to Kashi Vishwanath? Ranjit Singh and after",
+      "heading_hi": "काशी विश्वनाथ को सोना किसने दान किया? रणजीत सिंह और उसके बाद",
+      "body_en": [
+        "The gold that gives the temple its popular name, the Golden Temple of Banaras, came from Maharaja Ranjit Singh of Lahore, ruler of the Sikh kingdom of Punjab. The Kashi official portal says his gift of 1839 covered two of the temple's three domes, and that the third is still not covered; some accounts give 1835. Popular accounts speak of about a tonne of gold, but no official source gives a weight, and Sherring described the covering in 1868 as gold leaf laid over copper plates. In 1841 Raghuji Bhonsle III of Nagpur gave silver to the temple.",
+        "That a Sikh maharaja gilded the jyotirlinga's spire, a Maratha queen built its walls and a Nagpur king gave its silver shows how many courts of India shared in the temple. The gilding continued in our own time. In early 2022 an anonymous donor from south India gave about 60 kg of gold, and the Hindustan Times reported on 2 March 2022 that about 37 kg of it now covers the inner walls of the sanctum."
+      ],
+      "body_hi": [
+        "जिस सोने के कारण मंदिर को लोग बनारस का स्वर्ण मंदिर कहते हैं, वह लाहौर के महाराजा रणजीत सिंह ने दिया, जो पंजाब के सिख राज्य के शासक थे। काशी का आधिकारिक पोर्टल बताता है कि 1839 में उनके दान से मंदिर के तीन में से दो गुंबदों पर सोना चढ़ा, और तीसरा अब भी बिना सोने का है; कुछ विवरण 1835 बताते हैं। लोक-विवरणों में लगभग एक टन सोने की बात कही जाती है, पर किसी आधिकारिक स्रोत में वज़न नहीं मिलता, और शेरिंग ने 1868 में इसे ताँबे की प्लेटों पर चढ़ी सोने की पत्तियाँ बताया। 1841 में नागपुर के रघुजी भोंसले तृतीय ने मंदिर को चाँदी दान की।",
+        "ज्योतिर्लिंग के शिखर पर सिख महाराजा का सोना, मराठा रानी की बनवाई दीवारें और नागपुर के राजा की चाँदी, यह दिखाता है कि भारत के कितने राजदरबार इस मंदिर से जुड़े रहे। सोने का काम हमारे समय में भी जारी रहा। 2022 की शुरुआत में दक्षिण भारत के एक गुमनाम दानदाता ने लगभग 60 किलो सोना दिया, और हिंदुस्तान टाइम्स ने 2 मार्च 2022 को बताया कि उसमें से लगभग 37 किलो सोना अब गर्भगृह की भीतरी दीवारों पर मढ़ा है।"
+      ],
+      "sources": [
+        7,
+        2,
+        4,
+        9
+      ]
+    },
+    {
+      "id": "today",
+      "heading_en": "Kashi Vishwanath today: the 1983 trust, the Dham and darshan",
+      "heading_hi": "आज का काशी विश्वनाथ: 1983 का न्यास, धाम और दर्शन",
+      "body_en": [
+        "For most of its modern history the temple was run by a hereditary family of priests. On 28 January 1983 the Uttar Pradesh government took over its management, and the Uttar Pradesh Sri Kashi Vishwanath Temple Act, 1983 placed it under a board of trustees. On 13 December 2021 the Prime Minister inaugurated the Shri Kashi Vishwanath Dham, a corridor that opens the temple directly to the Ganga at Lalita Ghat; its first phase cost about ₹339 crore. While old buildings around the temple were cleared for the Dham, more than 40 old temples hidden inside houses came to light and were restored as part of the corridor.",
+        "The temple opens at 02:30 for the Mangala Aarti and closes at 23:00. Darshan is free; Sugam Darshan, a faster queue, costs ₹300 on the temple trust's site. Phones, bags and leather items are not allowed inside, and lockers are available near the gates."
+      ],
+      "body_hi": [
+        "अपने आधुनिक इतिहास के अधिकांश समय मंदिर का संचालन पुजारियों का एक वंशानुगत परिवार करता था। 28 जनवरी 1983 को उत्तर प्रदेश सरकार ने इसका प्रबंधन अपने हाथ में लिया, और उत्तर प्रदेश श्री काशी विश्वनाथ मंदिर अधिनियम, 1983 ने इसे एक न्यासी परिषद के अधीन रखा। 13 दिसंबर 2021 को प्रधानमंत्री ने श्री काशी विश्वनाथ धाम का लोकार्पण किया, एक कॉरिडोर जो मंदिर को सीधे ललिता घाट पर गंगा से जोड़ता है; इसके पहले चरण पर लगभग ₹339 करोड़ खर्च हुए। धाम के लिए मंदिर के आसपास के पुराने भवन हटाते समय घरों के भीतर छिपे 40 से अधिक पुराने मंदिर सामने आए, जिन्हें कॉरिडोर के हिस्से के रूप में सँवारा गया।",
+        "मंदिर रात 2:30 बजे मंगला आरती के लिए खुलता है और रात 11 बजे बंद होता है। दर्शन निःशुल्क है; सुगम दर्शन, यानी तेज़ कतार, मंदिर न्यास की वेबसाइट पर ₹300 में मिलता है। अंदर फ़ोन, बैग और चमड़े का सामान ले जाना मना है, और द्वारों के पास लॉकर उपलब्ध हैं।"
+      ],
+      "list_en": [
+        "Go early: queues are shortest in the first hour after darshan opens",
+        "Book Sugam Darshan and aarti tickets only on the temple trust's own site",
+        "Dress modestly and leave phones in a locker before joining the queue",
+        "Enter from the Ganga side at Lalita Ghat to see the Dham corridor"
+      ],
+      "list_hi": [
+        "जल्दी जाएँ: दर्शन खुलने के पहले घंटे में कतार सबसे छोटी होती है",
+        "सुगम दर्शन और आरती के टिकट केवल मंदिर न्यास की अपनी वेबसाइट से लें",
+        "शालीन कपड़े पहनें और कतार में लगने से पहले फ़ोन लॉकर में रखें",
+        "धाम कॉरिडोर देखने के लिए ललिता घाट की ओर से गंगा की तरफ़ से प्रवेश करें"
+      ],
+      "sources": [
+        7,
+        8,
+        4,
+        10,
+        11,
+        12
+      ],
+      "promo": true
+    }
+  ],
+  "faq": [
+    {
+      "q_en": "Who built Kashi Vishwanath temple?",
+      "a_en": "The present temple was built by Ahilyabai Holkar, the Maratha queen of Indore; the Kashi official portal gives 1780, and some accounts give 1776 or 1777. The earlier great temple on the site was built under Akbar by Raja Man Singh of Amber, completed around 1585.",
+      "q_hi": "काशी विश्वनाथ मंदिर किसने बनवाया था?",
+      "a_hi": "वर्तमान मंदिर इंदौर की मराठा महारानी अहिल्याबाई होल्कर ने बनवाया; काशी का आधिकारिक पोर्टल वर्ष 1780 बताता है, और कुछ विवरण 1776 या 1777 देते हैं। इस स्थल पर पहले का विशाल मंदिर अकबर के समय आमेर के राजा मान सिंह ने बनवाया, जो लगभग 1585 में पूरा हुआ।"
+    },
+    {
+      "q_en": "Who built the first Kashi Vishwanath temple?",
+      "a_en": "No record names the first builder. According to the Shiva Purana, Shiva himself installed the linga at Kashi. Records first show the temple when it was destroyed in 1194; one scholar quoted by India Today credits a large temple on the site to the Gahadavala king Jayachandra (crowned around 1170).",
+      "q_hi": "पहला काशी विश्वनाथ मंदिर किसने बनवाया?",
+      "a_hi": "किसी अभिलेख में पहले निर्माता का नाम नहीं है। शिव पुराण के अनुसार शिव ने स्वयं काशी में लिंग की स्थापना की। अभिलेखों में मंदिर पहली बार 1194 में उसके टूटने के समय दिखता है; इंडिया टुडे में उद्धृत एक शोधकर्ता इस स्थल पर बड़े मंदिर का श्रेय गहड़वाल राजा जयचंद्र (राज्याभिषेक लगभग 1170) को देते हैं।"
+    },
+    {
+      "q_en": "How old is Kashi Vishwanath temple?",
+      "a_en": "The present building dates from 1780, so it is about 246 years old (in 2026). The shrine itself is much older: a temple stood on the site before 1194, and the Puranas describe the Vishveshvara linga as present in Kashi since the beginning.",
+      "q_hi": "काशी विश्वनाथ मंदिर कितना पुराना है?",
+      "a_hi": "वर्तमान भवन 1780 का है, यानी (2026 में) लगभग 246 वर्ष पुराना। धाम स्वयं इससे बहुत पुराना है: 1194 से पहले भी इस स्थल पर मंदिर था, और पुराण विश्वेश्वर लिंग को आरंभ से काशी में स्थित बताते हैं।"
+    },
+    {
+      "q_en": "Who destroyed Kashi Vishwanath temple?",
+      "a_en": "The temple was destroyed more than once. In 1194 the army of Muhammad of Ghor sacked Banaras; a rebuilt temple was pulled down again in the late 15th century; and in 1669 the temple built under Akbar was demolished on Aurangzeb's orders, after which the Gyanvapi mosque was built on part of the site.",
+      "q_hi": "काशी विश्वनाथ मंदिर किसने तोड़ा था?",
+      "a_hi": "मंदिर एक से अधिक बार तोड़ा गया। 1194 में मुहम्मद गोरी की सेना ने बनारस को लूटा; फिर बना मंदिर 15वीं सदी के अंत में दोबारा गिराया गया; और 1669 में अकबर के समय बना मंदिर औरंगज़ेब के आदेश पर गिराया गया, जिसके बाद स्थल के एक हिस्से पर ज्ञानवापी मस्जिद बनी।"
+    },
+    {
+      "q_en": "Who donated gold to Kashi Vishwanath temple?",
+      "a_en": "Maharaja Ranjit Singh of Lahore gave the gold that covers two of the temple's domes; the Kashi official portal dates it to 1839. In 2022 an anonymous donor from south India gave about 60 kg of gold, of which about 37 kg was used on the sanctum's inner walls.",
+      "q_hi": "काशी विश्वनाथ मंदिर को सोना किसने दान किया?",
+      "a_hi": "लाहौर के महाराजा रणजीत सिंह ने वह सोना दिया जो मंदिर के दो गुंबदों पर मढ़ा है; काशी का आधिकारिक पोर्टल इसे 1839 का बताता है। 2022 में दक्षिण भारत के एक गुमनाम दानदाता ने लगभग 60 किलो सोना दिया, जिसमें से लगभग 37 किलो गर्भगृह की भीतरी दीवारों पर लगा।"
+    },
+    {
+      "q_en": "What is the story of the Kashi Vishwanath jyotirlinga?",
+      "a_en": "According to the Shiva Purana, Shiva lifted Kashi on his trident and holds it up even when the universe dissolves. He installed the linga here himself and never leaves the city, which is why Kashi is called Avimukta, 'never abandoned', and why tradition holds that death in Kashi brings liberation.",
+      "q_hi": "काशी विश्वनाथ ज्योतिर्लिंग की कहानी क्या है?",
+      "a_hi": "शिव पुराण के अनुसार शिव ने काशी को अपने त्रिशूल पर उठाया और प्रलय में भी उसे थामे रहते हैं। उन्होंने स्वयं यहाँ लिंग की स्थापना की और नगर को कभी नहीं छोड़ते, इसीलिए काशी को अविमुक्त, यानी 'जिसे कभी छोड़ा न गया', कहते हैं और परंपरा मानती है कि काशी में मृत्यु मोक्ष देती है।"
+    },
+    {
+      "q_en": "Who manages Kashi Vishwanath temple?",
+      "a_en": "The Uttar Pradesh government took over the temple's management on 28 January 1983. Under the Uttar Pradesh Sri Kashi Vishwanath Temple Act, 1983 it is run by a board of trustees through the Shri Kashi Vishwanath Temple Trust.",
+      "q_hi": "काशी विश्वनाथ मंदिर का प्रबंधन कौन करता है?",
+      "a_hi": "उत्तर प्रदेश सरकार ने 28 जनवरी 1983 को मंदिर का प्रबंधन अपने हाथ में लिया। उत्तर प्रदेश श्री काशी विश्वनाथ मंदिर अधिनियम, 1983 के तहत इसका संचालन श्री काशी विश्वनाथ मंदिर न्यास के माध्यम से एक न्यासी परिषद करती है।"
+    },
+    {
+      "q_en": "What is the Gyan Vapi well at Kashi Vishwanath?",
+      "a_en": "The Gyan Vapi, 'well of knowledge', lies beside the old temple site. Tradition holds that Shiva resides in its water and that the linga was taken into it when the temple was destroyed in 1669. In 1828 Baiza Bai of Gwalior built a colonnade of more than 40 pillars around it.",
+      "q_hi": "काशी विश्वनाथ का ज्ञानवापी कूप क्या है?",
+      "a_hi": "ज्ञानवापी, यानी 'ज्ञान का कूप', पुराने मंदिर स्थल के पास है। परंपरा मानती है कि शिव इसके जल में वास करते हैं और 1669 में मंदिर टूटने पर लिंग को इसमें ले जाया गया। 1828 में ग्वालियर की बायजा बाई ने इसके चारों ओर 40 से अधिक खंभों वाला बरामदा बनवाया।"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shiva Purana, Kotirudra Samhita ch. 22, 'The greatness of Vishveshvara, the arrival of Rudra at Kashi', tr. J. L. Shastri (1950) — Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226523.html",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Shiva Purana, Kotirudra Samhita ch. 23, 'The greatness of the Jyotirlinga Kashi-Vishveshvara', tr. J. L. Shastri (1950) — Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226524.html",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "M. A. Sherring, The Sacred City of the Hindus (London, 1868), ch. III, pp. 37–55 (Bisheswar, Gyan Bapi) — Internet Archive",
+      "url": "https://archive.org/details/sacredcityofhind00sher",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The Varanasi Heritage Dossier — Adi Vishvanatha, Vishvanatha, Vishalakshi Kshetra (Wikiversity)",
+      "url": "https://en.wikiversity.org/wiki/The_Varanasi_Heritage_Dossier/Adi_Vishvanatha,_Vishvanatha,_Vishalakshi_Kshetra",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Wikipedia — Kashi Vishwanath Temple (cites Satish Chandra, History of Medieval India, 2007; H. Bakker, Numen, 1996; M. Desai, Banaras Reconstructed, 2017; C. B. Asher, Architecture of Mughal India, 1992)",
+      "url": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "India Today — Unraveling Gyanvapi's historical tapestry: 800 years of war and peace (29 Jan 2024)",
+      "url": "https://www.indiatoday.in/india/story/gyanvapi-mosque-kashi-vishwanath-temple-row-asi-survey-varanasi-2494955-2024-01-29",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Indian Express Explained — The temple that Aurangzeb razed: evidence from history (27 Jan 2024)",
+      "url": "https://indianexpress.com/article/explained/explained-history/the-temple-that-aurangzeb-razed-evidence-from-history-9129714/",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Kashi Official Web Portal (Varanasi district) — Shri Kashi Vishwanath: history (1780, 1785, 1839, 1983)",
+      "url": "http://kashi.gov.in/listing-details/shri-kashi-vishwanath",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The Uttar Pradesh Sri Kashi Vishwanath Temple Act, 1983 (U.P. Act No. 29 of 1983), in force from 28 January 1983 — PRS Legislative Research",
+      "url": "https://prsindia.org/files/bills_acts/acts_states/uttar-pradesh/1983/1983UP29.pdf",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Hindustan Times (East UP) — Golden work at KV temple becomes a centre of attraction (2 Mar 2022) — PressReader",
+      "url": "https://www.pressreader.com/india/hindustan-times-east-up/20220302/281539409413705",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "PIB — PM inaugurates Shri Kashi Vishwanath Dham in Varanasi (13 December 2021)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1780884",
+      "accessed": "2026-09-25"
+    },
+    {
+      "title": "Shri Kashi Vishwanath Temple Trust — Rituals (daily schedule)",
+      "url": "https://shrikashivishwanath.org/general/rituals",
+      "accessed": "2026-12-09"
+    },
+    {
+      "title": "Shri Kashi Vishwanath Temple Trust — ticket booking (Sugam Darshan ₹300, aarti)",
+      "url": "https://shrikashivishwanath.org/frontend/home/poojaList",
+      "accessed": "2026-11-11"
+    }
+  ],
+  "related": {
+    "places": [
+      "kashi-vishwanath",
+      "annapurna-mandir",
+      "vishalakshi-temple",
+      "lalita-ghat"
+    ],
+    "projects": [
+      "kashi-vishwanath-corridor"
+    ],
+    "guides": [
+      "kashi-vishwanath-darshan",
+      "kashi-vishwanath-aarti-timings"
+    ]
+  },
+  "notes": "Blog post 4 of 'Kashi A to Z' (weekly run 10 Dec 2026). Queries (Google autocomplete, en/hi, gl=in): kashi vishwanath history / history in hindi, kannada, marathi, gujarati, bengali, english, telugu, tamil, malayalam; kashi vishwanath story / story in hindi; kashi vishwanath kisne banaya tha / banwaya tha / mandir kisne toda tha / shivling kisne sthapit kiya; who built kashi vishwanath temple / first; kashi vishwanath temple how old / age; who donated gold / gold donated by; kashi vishwanath jyotirlinga story; काशी विश्वनाथ मंदिर का इतिहास (हिंदी में); काशी विश्वनाथ मंदिर किसने बनवाया था. Timings/booking intent belongs to the darshan and aarti guides (linked, not targeted). Tradition vs records kept apart. Disagreements stated in the text: Ahilyabai 1780 (Kashi portal) vs 1776 (India Today) / 1777; Ranjit Singh's gold 1839 (Kashi portal) vs 1835; Man Singh vs Todar Mal for 1585; late-15th-century destruction (1490 / Sikandar Lodi in one account only). Not used (unverified or out of scope): the Dvadasha Jyotirlinga verse (only a devotional site had the exact text); the 'one tonne' of gold as fact; Datar Kaur's role; the ASI 2024 survey findings and the court cases' details (sub judice; mentioned only as ongoing); Prinsep's plan is described from Wikipedia's reproduction of it (1832 drawing). PIB and temple-trust pages returned 403 this run; their figures are as verified in projects.json / places.json earlier."
+}
