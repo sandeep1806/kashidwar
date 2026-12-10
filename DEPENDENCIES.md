@@ -90,3 +90,11 @@ Runtime: Node v22.20.0 · npm 11.20.0. Re-run `npm outdated` + `npm audit` at th
 - Removed `overrides["@node-minify/core"].glob = "^10.5.0"`: node-minify 10.5.0 no longer depends on glob, and keeping it could pin a vulnerable glob 10 again.
 - After the change, `npm audit` reports 0 vulnerabilities. Build, lint, `cf:build` (the OpenNext Worker build) and check-seo pass.
 - `npm outdated`, not changed here: next / eslint-config-next 16.5.1, next-intl 4.16.4, gsap 3.15.1, lenis 1.3.30, tailwind 4.3.5, sharp 0.35.6 (minor/patch). Majors still held: typescript 7, eslint 10, motion 15, three 0.187.
+
+## 2026-12-08 — Outdated packages
+- `next` and `eslint-config-next` 16.4.6 → **16.5.1** (exact pins kept). Peers: react ^19 (19.3.x installed); `@opennextjs/cloudflare` 1.20.20 accepts next ≥16.4.5; `next-intl` accepts next ^16.
+- `next-intl` 4.14.9 → **4.16.4**, `gsap` 3.15.0 → **3.15.1**, `lenis` 1.3.27 → **1.3.30**, `tailwindcss` / `@tailwindcss/postcss` 4.3.4 → **4.3.5**, `sharp` 0.35.5 → **0.35.6** (direct dependency and `overrides.sharp` both moved to ^0.35.6, since npm refuses a mismatch), `@types/react` 19.3.3, `@types/leaflet` 1.9.23, `@types/node` 22.20.7 (stays on the Node 22 line).
+- `three` and `@types/three` 0.186 → **0.187.0**. drei 10.7.9 needs three ≥0.159 and fiber 9.8.2 needs ≥0.156. The hero still renders its R3F canvas (`?hero=full`). The `THREE.Clock` deprecation warning from fiber is unchanged.
+- `motion` 13.5.1 → **15.0.1**. 14.0 only removed internal APIs. 15.0 writes SVG values as styles, applies `inert` to exiting `AnimatePresence` children and renders opacity 0 as 0.001 on mount. The site uses only `motion`, `AnimatePresence` and `useReducedMotion`, from one file. Peers: react ^18 || ^19.
+- Still held: `typescript` 7 (eslint-config-next 16.5.1 and typescript-eslint 8.75 need typescript <6.1), `eslint` 10 (eslint-plugin-react 7.37.5, eslint-plugin-import and jsx-a11y, all pulled in by eslint-config-next, support eslint ≤9), and `@types/node` 26 (the runtime is Node 22, per `.node-version`).
+- tsc, build, lint, `cf:build`, check-seo and check-i18n pass. `npm audit` reports 0 vulnerabilities. A local `next start` smoke test showed the hero canvas, scroll sections and no new console errors.
