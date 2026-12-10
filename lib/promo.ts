@@ -7,6 +7,12 @@
 
 export const OFFERS = ["scapia", "rbl-irctc", "hsbc-travelone"] as const;
 export type OfferId = (typeof OFFERS)[number];
+/**
+ * The offers actually shown. Since 10 Dec 2026 only Scapia: the owner found the RBL IRCTC and
+ * HSBC TravelOne cards were seen but not clicked. Their copy (messages promoRbl, promoHsbc), links
+ * and page routing stay, so adding them back here turns them on again.
+ */
+export const ACTIVE_OFFERS: readonly OfferId[] = ["scapia"];
 
 /** Referral links (the owner's). The card copy lives in messages: promo, promoRbl, promoHsbc. */
 export const OFFER_URLS: Record<OfferId, string> = {
@@ -31,16 +37,24 @@ function hash(s: string): number {
 }
 
 /**
- * The offer for a page. Train pages → RBL IRCTC; flights and forex → HSBC TravelOne; airport and
- * lounges → Scapia; every other page → one of the three. The locale prefix is ignored, so a page
- * shows the same card in every language.
+ * The offer a page would get with every offer active: train pages → RBL IRCTC; flights and forex →
+ * HSBC TravelOne; airport and lounges → Scapia; every other page → one of the three. The locale
+ * prefix is ignored, so a page shows the same card in every language.
  */
-export function pickOffer(pathname: string): OfferId {
-  const path = (pathname || "/").replace(/^\/[a-z]{2}(?=\/|$)/, "") || "/";
+export function routeOffer(pathname: string): OfferId {
+  const path = localeless(pathname);
   if (TRAIN.test(path)) return "rbl-irctc";
   if (MILES.test(path)) return "hsbc-travelone";
   if (AIRPORT.test(path)) return "scapia";
   return OFFERS[hash(path) % OFFERS.length];
+}
+
+const localeless = (pathname: string) => (pathname || "/").replace(/^\/[a-z]{2}(?=\/|$)/, "") || "/";
+
+/** The offer shown on a page: its routed offer when that one is active, else a stable active one. */
+export function pickOffer(pathname: string): OfferId {
+  const routed = routeOffer(pathname);
+  return ACTIVE_OFFERS.includes(routed) ? routed : ACTIVE_OFFERS[hash(localeless(pathname)) % ACTIVE_OFFERS.length];
 }
 /** localStorage key holding the epoch-ms time the visitor closed the promo (no cookie) */
 export const PROMO_DISMISS_KEY = "promoDismissedAt";

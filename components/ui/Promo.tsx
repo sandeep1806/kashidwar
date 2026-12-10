@@ -24,7 +24,7 @@ const readDismissed = () => {
  * never disagrees with a stored dismissal. Closing it stores the time in
  * localStorage and hides it on every page (and open tab) for 30 days.
  */
-export default function Promo({ offers }: { offers: Record<OfferId, PromoCopy> }) {
+export default function Promo({ offers }: { offers: Partial<Record<OfferId, PromoCopy>> }) {
   const pathname = usePathname();
   const [target, setTarget] = useState<Target | null>(null);
   const [dismissed, setDismissed] = useState(true);
@@ -58,7 +58,8 @@ export default function Promo({ offers }: { offers: Record<OfferId, PromoCopy> }
 
   // One offer per page, from its path (lib/promo.ts → pickOffer); "Not now" hides them all.
   const offer = pickOffer(pathname);
-  const copy = offers[offer] ?? offers.scapia;
+  const copy = offers[offer] ?? Object.values(offers)[0];
+  if (!copy) return null;
   const icon = copy.icon ?? "plane";
 
   const close = () => {
