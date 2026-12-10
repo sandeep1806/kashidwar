@@ -168,6 +168,13 @@
     font-size: clamp(1.7rem, 3.6vw, 3.25rem);
     overflow-wrap: anywhere;
   }
+  /* Body text in every script: a word longer than its column (Tamil "அகழ்ந்தெடுக்கப்பட்ட",
+     English "Mulagandha" at 320 px) otherwise runs past it and widens the whole page on phones
+     (/ta/itineraries/2-day was 406 px wide at 375). break-word only breaks a word that cannot
+     fit on a line, so ordinary text is unchanged. */
+  body {
+    overflow-wrap: break-word;
+  }
 
   a { color: inherit; text-underline-offset: 0.2em; }
 
@@ -602,7 +609,7 @@ footer.cv-auto { contain-intrinsic-size: auto 130vh; }
 a.glance-tile:hover .glance-value { color: var(--kashi-marigold); }
 .glance-icon { width: 1.5rem; height: 1.5rem; color: var(--kashi-diya); }
 .glance-label { display: block; font-size: 0.75rem; font-weight: 500; color: color-mix(in oklab, var(--kashi-ash) 70%, transparent); }
-.glance-value { display: block; font-size: 1rem; line-height: 1.35; color: var(--kashi-white); }
+.glance-value { display: block; font-size: 1rem; line-height: 1.35; color: var(--kashi-white); overflow-wrap: anywhere; }
 .glance-note { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: color-mix(in oklab, var(--kashi-ash) 70%, transparent); }
 
 /* Distance cards */
@@ -696,6 +703,9 @@ a.glance-tile:hover .glance-value { color: var(--kashi-marigold); }
 .day-stop-body { display: flex; gap: 0.9rem; min-width: 0; }
 .day-thumb { position: relative; flex: none; width: 4.5rem; height: 4.5rem; overflow: hidden; border-radius: calc(var(--radius-kashi) - 2px); border: 1px solid color-mix(in oklab, var(--kashi-rudraksha) 60%, transparent); background: var(--kashi-indigo); }
 @media (min-width: 640px) { .day-thumb { width: 6rem; height: 6rem; } }
+/* Phones: the photo above the text, not beside it. Beside it, a 320 px screen left the stop
+   text about 65 px wide (Tamil words broke every few letters); stacked it gets the whole column. */
+@media (max-width: 479px) { .day-stop-body { flex-direction: column; gap: 0.6rem; } }
 
 /* House ad (components/ui/Promo.tsx): the full card reuses .guide-card with a saffron edge; the bar sits on the night tint */
 .promo-card { border-color: color-mix(in oklab, var(--kashi-saffron) 45%, transparent); }
