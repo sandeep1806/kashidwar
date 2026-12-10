@@ -159,20 +159,31 @@ export default function PageShell({
   );
 }
 
-function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
+/**
+ * One line on phones: the crumbs never wrap, a detail page hides its own name (the H1 below says
+ * it) and a long crumb is cut with an ellipsis. A wrapping breadcrumb changed height when the deferred regional font
+ * swapped in (DeferredFonts) and moved the whole page below it: CLS 0.24 on /ta/places/assi-ghat.
+ */
+export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
   return (
     <nav aria-label="Breadcrumb" className="text-sm text-kashi-ash/70">
-      <ol className="flex flex-wrap items-center gap-x-2">
-        {crumbs.map((c, i) => (
-          <li key={c.href} className="flex items-center gap-2">
-            {i > 0 && <span aria-hidden="true" className="text-kashi-diya/50">/</span>}
-            {i === crumbs.length - 1 ? (
-              <span aria-current="page" className="text-kashi-ash">{c.name}</span>
-            ) : (
-              <a href={c.href} className="inline-flex min-h-11 items-center underline decoration-kashi-diya/30 underline-offset-4 hover:text-kashi-white">{c.name}</a>
-            )}
-          </li>
-        ))}
+      <ol className="flex items-center gap-x-2 sm:flex-wrap">
+        {crumbs.map((c, i) => {
+          const last = i === crumbs.length - 1;
+          return (
+            // On phones a detail page drops its own name (it is the H1 just below), so the parent fits.
+            <li key={c.href} className={`min-w-0 items-center gap-2 ${i === 0 ? "flex flex-none" : last && crumbs.length > 2 ? "hidden sm:flex" : "flex"}`}>
+              {i > 0 && <span aria-hidden="true" className="flex-none text-kashi-diya/50">/</span>}
+              {last ? (
+                <span aria-current="page" className="truncate py-1 text-kashi-ash">{c.name}</span>
+              ) : (
+                <a href={c.href} title={c.name} className="inline-flex min-h-11 min-w-0 items-center underline decoration-kashi-diya/30 underline-offset-4 hover:text-kashi-white">
+                  <span className="truncate py-1">{c.name}</span>
+                </a>
+              )}
+            </li>
+          );
+        })}
       </ol>
     </nav>
   );
