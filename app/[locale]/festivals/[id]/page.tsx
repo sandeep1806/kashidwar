@@ -15,7 +15,7 @@ import { festivals, localize, type Faith, hasTranslation, loadEntryTranslations 
 import { displayName } from "@/lib/contentTypes";
 import { festivalDateView, festivalTiming, formatDayMonth, timingSources } from "@/lib/festivalDates";
 import { LOCALES, locales, type Locale } from "@/lib/i18n/locales";
-import { absolute, breadcrumbLd, festivalPlaces, alternatesFor, leadOf, metaDescription, neighbours, ogImage, pagePath, pageUrl } from "@/lib/pages";
+import { absolute, breadcrumbLd, festivalPlaces, alternatesFor, leadOf, metaDescription, neighbours, ogImage, pagePath, pageUrl, social, updatedStamp } from "@/lib/pages";
 import { getDetails } from "@/lib/details";
 import { getPhoto } from "@/lib/photos";
 import { proseFallsBack } from "@/lib/proseLocale";
@@ -49,13 +49,11 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/festival
   const title = dated ? (f.searchName ? t("festivalTitleAlias", { ...dated, alias: f.searchName }) : t("festivalTitle", dated)) : t("festivalTitleTbc", { name: primary });
   const description = metaDescription(t("festivalDescription", { name: primary, when: f.when, summary: f.summary }));
   const photo = getPhoto(`festivals/${id}`, loc);
-  const image = photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`;
   return {
     title,
     description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", title, description, url: `/${locale}${path}`, images: [ogImage(photo, locale, title)] },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
+    ...social(locale, path, title, description, { type: "article", image: ogImage(photo, locale, title) }),
   };
 }
 
@@ -79,6 +77,9 @@ export default async function FestivalPage({ params }: PageProps<"/[locale]/fest
   ]);
   const { primary, secondary } = names(loc, raw);
   const path = pagePath("festivals", id);
+  // "Updated <date>" under the sources: the same per-locale date as the sitemap lastmod.
+  const tg = await getTranslations({ locale, namespace: "guides" });
+  const updated = updatedStamp(path, loc, (date) => tg("updated", { date }));
   const faiths: Faith[] = raw.faith.length ? raw.faith : ["secular"];
   const photo = getPhoto(`festivals/${id}`, loc);
   const timing = festivalTiming(raw);
@@ -223,7 +224,7 @@ export default async function FestivalPage({ params }: PageProps<"/[locale]/fest
             )}
           </Block>
           <p className="text-xs text-kashi-ash/60">{tf("lunarNote")}</p>
-          <Sources label={tp("sources")} sources={[...raw.sources, ...timingSources(timing)]} />
+          <Sources label={tp("sources")} sources={[...raw.sources, ...timingSources(timing)]} updated={updated} />
         </div>
         <aside className="space-y-8">
           <Block title={t("reachVaranasi")}>

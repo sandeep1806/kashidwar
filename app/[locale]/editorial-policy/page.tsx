@@ -11,7 +11,7 @@ import { guides, localizeGuide } from "@/lib/guides";
 import { guideTranslations } from "@/lib/guideTranslations";
 import type { Locale } from "@/lib/i18n/locales";
 import { LOCALES } from "@/lib/i18n/locales";
-import { absolute, alternatesFor, pageUrl } from "@/lib/pages";
+import { absolute, pageUrl, pageMeta } from "@/lib/pages";
 import { CONTACT_EMAIL, organizationLd } from "@/lib/site";
 
 type EditorialText = (typeof editorial)["en"];
@@ -19,7 +19,7 @@ type EditorialText = (typeof editorial)["en"];
 export async function generateMetadata({ params }: PageProps<"/[locale]/editorial-policy">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "editorial" });
-  return { title: t("title"), description: t("description"), alternates: alternatesFor(locale, "/editorial-policy") };
+  return pageMeta(locale, "/editorial-policy", t("title"), t("description"));
 }
 
 /**

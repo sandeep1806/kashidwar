@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Block, LinkCards, PrevNext } from "@/components/pages/Blocks";
+import { Block, LinkCards, PrevNext, Sources } from "@/components/pages/Blocks";
 import FactStrip, { type Fact } from "@/components/pages/FactStrip";
 import PageMap from "@/components/pages/PageMap";
 import Icon from "@/components/ui/Icon";
@@ -13,7 +13,7 @@ import EnglishNote from "@/components/ui/EnglishNote";
 import { getPlace, itineraries, localize, localizeItinerary, loadEntryTranslations } from "@/lib/content";
 import { displayName } from "@/lib/contentTypes";
 import { LOCALES, locales, type Locale } from "@/lib/i18n/locales";
-import { absolute, breadcrumbLd, itineraryLeadPlace, itinerarySlug, alternatesFor, metaDescription, neighbours, pagePath, pageUrl } from "@/lib/pages";
+import { absolute, breadcrumbLd, itineraryLeadPlace, itinerarySlug, alternatesFor, metaDescription, neighbours, pagePath, pageUrl, social, updatedStamp } from "@/lib/pages";
 import { getPhoto } from "@/lib/photos";
 import { proseFallsBack } from "@/lib/proseLocale";
 
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/itinerar
     title,
     description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", title, description, url: `/${locale}${path}` },
+    ...social(locale, path, title, description, { type: "article" }),
   };
 }
 
@@ -63,6 +63,9 @@ export default async function ItineraryPage({ params }: PageProps<"/[locale]/iti
   ]);
   const { primary, secondary } = titleOf(loc, raw);
   const path = pagePath("itineraries", slug);
+  // "Updated <date>" under the sources: the same per-locale date as the sitemap lastmod.
+  const tg = await getTranslations({ locale, namespace: "guides" });
+  const updated = updatedStamp(path, loc, (date) => tg("updated", { date }));
   const stops = raw.plan.flatMap((d) => d.stops);
   const placeIds = [...new Set(stops.map((s) => s.placeId).filter((x): x is string => !!x))];
   const lead = itineraryLeadPlace(raw);
@@ -231,6 +234,7 @@ export default async function ItineraryPage({ params }: PageProps<"/[locale]/iti
               </ol>
             </section>
           ))}
+          <Sources label="" sources={[]} updated={updated} />
         </div>
         <aside className="space-y-8">
           <Block title={t("reachVaranasi")}>

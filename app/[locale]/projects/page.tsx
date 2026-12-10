@@ -6,7 +6,7 @@ import PhotoBand from "@/components/pages/PhotoBand";
 import ProjectsList, { StatusBadge } from "@/components/sections/ProjectsList";
 import EnglishNote from "@/components/ui/EnglishNote";
 import type { Locale } from "@/lib/i18n/locales";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 import { getProjectsProps } from "@/lib/sectionProps";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/projects">): Promise<Metadata> {
@@ -15,8 +15,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/projects
   const meta = await getTranslations({ locale, namespace: "meta" });
   // Indexed locales get the keyword-led title and description; the others keep the section title.
   return isIndexed(locale)
-    ? { title: meta("projectsListTitle"), description: meta("projectsListDesc"), alternates: alternatesFor(locale, "/projects") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/projects") };
+    ? pageMeta(locale, "/projects", meta("projectsListTitle"), meta("projectsListDesc"))
+    : pageMeta(locale, "/projects", t("title"), t("intro"));
 }
 
 /** Every project in full, grouped by status (the home page shows them as carousels on phones). */

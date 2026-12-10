@@ -6,13 +6,13 @@ import EnglishNote from "@/components/ui/EnglishNote";
 import Icon from "@/components/ui/Icon";
 import privacy from "@/content/privacy.json";
 import type { Locale } from "@/lib/i18n/locales";
-import { absolute, alternatesFor } from "@/lib/pages";
+import { absolute, pageMeta } from "@/lib/pages";
 import { ADSENSE_CLIENT, CONTACT_EMAIL, organizationLd } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/privacy">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "privacy" });
-  return { title: t("title"), description: t("description"), alternates: alternatesFor(locale, "/privacy") };
+  return pageMeta(locale, "/privacy", t("title"), t("description"));
 }
 
 /** What the site collects (analytics, browser storage, map tiles), and ads once AdSense is on. Hindi and English. */

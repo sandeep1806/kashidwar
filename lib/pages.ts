@@ -2,7 +2,8 @@
 import { festivals, itineraries, places, projects, type Festival, type Itinerary, type PhotoData, type Place, type Project } from "@/lib/content";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
 import { DEFAULT_INDEXED_LOCALE, INDEXED_LOCALES, isIndexed } from "@/lib/seo";
-import { SITE_URL, feedFor } from "@/lib/site";
+import { BRAND, SITE_URL, feedFor } from "@/lib/site";
+import lastmod from "@/lib/lastmod.generated.json";
 
 export type Kind = "places" | "festivals" | "projects" | "itineraries";
 
@@ -178,5 +179,66 @@ export function metaDescription(text: string, max = 158): string {
   if (clean.length <= max) return clean;
   const cut = clean.slice(0, max);
   const stop = Math.max(cut.lastIndexOf("। "), cut.lastIndexOf(". "), cut.lastIndexOf("; "));
-  return (stop > 80 ? cut.slice(0, stop + 1) : cut.slice(0, cut.lastIndexOf(" ")) + "…").trim();
+  // End on a sentence only when that still leaves a full description (results show ~120–160
+  // characters); stopping at the first sentence after 80 left 34 English pages at 82–119.
+  return (stop >= 115 ? cut.slice(0, stop + 1) : cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:—–-]+$/, "") + "…").trim();
+}
+
+/** og:locale for a locale ("en_IN"). */
+export const ogLocale = (locale: string) => (LOCALES[locale as Locale]?.bcp47 ?? "hi-IN").replace("-", "_");
+
+type OgImage = { url: string; width: number; height: number; alt: string };
+
+/**
+ * Open Graph and Twitter tags for one page: its own title, description and URL, plus the site name
+ * and locale. Next.js replaces the layout's `openGraph` object instead of merging it, so a page
+ * that sets none shows the home page's title and URL when shared, and one that sets its own loses
+ * og:site_name and og:locale. Every page spreads this into its metadata.
+ */
+export function social(
+  locale: string,
+  path: string,
+  title: string,
+  description: string,
+  opts: { image?: OgImage; type?: "website" | "article"; publishedTime?: string; modifiedTime?: string } = {},
+) {
+  const image = opts.image ?? { url: `/media/og/og-${locale}.png`, width: 1200, height: 630, alt: title };
+  const times = opts.type === "article" ? { publishedTime: opts.publishedTime, modifiedTime: opts.modifiedTime } : {};
+  return {
+    openGraph: { type: opts.type ?? "website", siteName: BRAND, locale: ogLocale(locale), title, description, url: `/${locale}${path}`, images: [image], ...times },
+    twitter: { card: "summary_large_image" as const, title, description, images: [image.url] },
+  };
+}
+
+/** Title, description, canonical + hreflang and the social tags of a page without its own image. */
+export const pageMeta = (locale: string, path: string, title: string, description: string) => ({
+  title,
+  description,
+  alternates: alternatesFor(locale, path),
+  ...social(locale, path, title, description),
+});
+
+/** Real per-locale change dates (scripts/gen-lastmod.mjs); empty in a shallow checkout. */
+const LASTMOD = lastmod as Record<string, Record<string, string>>;
+
+/** The date (YYYY-MM-DD) a page last really changed in this locale, if known. */
+export const lastModified = (path: string, locale: string): string | undefined => LASTMOD[path]?.[locale]?.slice(0, 10);
+
+/** "Updated <date>" for a page, from lastModified; null when the date is unknown. */
+export function updatedStamp(path: string, locale: string, label: (date: string) => string): { iso: string; text: string } | null {
+  const iso = lastModified(path, locale);
+  if (!iso) return null;
+  const fmt = new Intl.DateTimeFormat(LOCALES[locale as Locale]?.bcp47 ?? "hi-IN", { dateStyle: "long", timeZone: "UTC" });
+  return { iso, text: label(fmt.format(new Date(`${iso}T00:00:00Z`))) };
+}
+
+/**
+ * A "{name}, <city>: …" title template filled without the city when the name already contains it
+ * ("Varanasi Ring Road, Varanasi: status…" → "Varanasi Ring Road: status…"). Null when the
+ * template has no such city or the name does not repeat it; then use the normal translation.
+ */
+export function withoutRepeatedCity(template: string, values: Record<string, string>): string | null {
+  const city = template.match(/^\{name\}, ([^:]+):/)?.[1];
+  if (!city || !values.name?.includes(city)) return null;
+  return template.replace(`{name}, ${city}:`, "{name}:").replace(/\{(\w+)\}/g, (_, k: string) => values[k] ?? "");
 }

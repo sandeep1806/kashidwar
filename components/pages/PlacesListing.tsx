@@ -7,7 +7,7 @@ import EnglishNote from "@/components/ui/EnglishNote";
 import PlaceCard from "@/components/ui/PlaceCard";
 import { placeCount } from "@/lib/content";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { alternatesFor, pageUrl } from "@/lib/pages";
+import { pageUrl, pageMeta } from "@/lib/pages";
 import { getPlacesProps } from "@/lib/sectionProps";
 import { proseFallsBack } from "@/lib/proseLocale";
 import type { PlaceType } from "@/lib/contentTypes";
@@ -33,7 +33,7 @@ const GROUPS: PlaceType[][] = [["ghat"], ["temple"], ["stupa", "monastery"], ["f
 export async function listingMetadata(locale: string, kind: ListingKind): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "places" });
   const meta = await getTranslations({ locale, namespace: "meta" });
-  return { title: meta(KEY_OF[kind].meta, { count: placeCount(locale) }), description: t(KEY_OF[kind].intro, { count: placeCount(locale) }), alternates: alternatesFor(locale, `/${kind}`) };
+  return pageMeta(locale, `/${kind}`, meta(KEY_OF[kind].meta, { count: placeCount(locale) }), t(KEY_OF[kind].intro, { count: placeCount(locale) }));
 }
 
 export default async function PlacesListing({ locale, kind }: { locale: Locale; kind: ListingKind }) {

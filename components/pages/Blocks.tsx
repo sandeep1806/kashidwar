@@ -53,17 +53,31 @@ export function Facts({ items }: { items: { label: string; value: ReactNode }[] 
   );
 }
 
-export function Sources({ label, sources }: { label: string; sources: { title: string; url: string }[] }) {
-  if (!sources.length) return null;
+/**
+ * The page's sources, then "Updated <date>" when known (lib/pages.ts → updatedStamp): the date the
+ * page's content last changed in this locale, the same one the sitemap's <lastmod> gives.
+ */
+export function Sources({ label, sources, updated }: { label: string; sources: { title: string; url: string }[]; updated?: { iso: string; text: string } | null }) {
+  if (!sources.length && !updated) return null;
   return (
     <p className="text-xs text-kashi-ash/60">
-      {label}:{" "}
-      {sources.map((s, i) => (
-        <span key={s.url}>
-          {i > 0 && " · "}
-          <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline decoration-kashi-diya/40 underline-offset-2 hover:text-kashi-diya">{s.title}</a>
-        </span>
-      ))}
+      {sources.length > 0 && (
+        <>
+          {label}:{" "}
+          {sources.map((s, i) => (
+            <span key={s.url}>
+              {i > 0 && " · "}
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline decoration-kashi-diya/40 underline-offset-2 hover:text-kashi-diya">{s.title}</a>
+            </span>
+          ))}
+        </>
+      )}
+      {updated && (
+        <>
+          {sources.length > 0 && " · "}
+          <time dateTime={updated.iso}>{updated.text}</time>
+        </>
+      )}
     </p>
   );
 }

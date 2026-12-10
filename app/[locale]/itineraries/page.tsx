@@ -9,7 +9,7 @@ import ArtFallback from "@/components/ui/ArtFallback";
 import { getPlace, itineraries, localizeItinerary, loadEntryTranslations } from "@/lib/content";
 import { displayName } from "@/lib/contentTypes";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { alternatesFor, itineraryLeadPlace, itinerarySlug, pageUrl } from "@/lib/pages";
+import { itineraryLeadPlace, itinerarySlug, pageUrl, pageMeta } from "@/lib/pages";
 import { guideBySlug, localizeGuide } from "@/lib/guides";
 import { guideTranslations } from "@/lib/guideTranslations";
 import { getPhoto } from "@/lib/photos";
@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/itinerar
   const meta = await getTranslations({ locale, namespace: "meta" });
   const t = await getTranslations({ locale, namespace: "itineraries" });
   return isIndexed(locale)
-    ? { title: meta("itinerariesTitle"), description: meta("itinerariesDesc"), alternates: alternatesFor(locale, "/itineraries") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/itineraries") };
+    ? pageMeta(locale, "/itineraries", meta("itinerariesTitle"), meta("itinerariesDesc"))
+    : pageMeta(locale, "/itineraries", t("title"), t("intro"));
 }
 
 export default async function ItinerariesPage({ params }: PageProps<"/[locale]/itineraries">) {

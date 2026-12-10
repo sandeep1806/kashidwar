@@ -17,7 +17,7 @@ import { localize, places, type Faith, loadEntryTranslations } from "@/lib/conte
 import { postsFor } from "@/lib/guides";
 import { displayName } from "@/lib/contentTypes";
 import { LOCALES, locales, type Locale } from "@/lib/i18n/locales";
-import { absolute, breadcrumbLd, festivalsAt, hubDistances, alternatesFor, leadOf, mapLinks, metaDescription, nearestPlace, neighbours, ogImage, pagePath, pageUrl, relatedPlaces, travelEstimate } from "@/lib/pages";
+import { absolute, breadcrumbLd, festivalsAt, hubDistances, alternatesFor, leadOf, mapLinks, metaDescription, nearestPlace, neighbours, ogImage, pagePath, pageUrl, relatedPlaces, travelEstimate, social, withoutRepeatedCity, updatedStamp } from "@/lib/pages";
 import { getDetails } from "@/lib/details";
 import { getGallery, getGalleryCredits, getPhoto } from "@/lib/photos";
 import { proseFallsBack } from "@/lib/proseLocale";
@@ -43,19 +43,19 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/places/[
   const path = pagePath("places", id);
   // A place whose history has a blog post leaves "history" to the post (placeTitleVisit): the
   // default title competed with it (Dashashwamedh Ghat slid from position 19 to 26, Dec 2026).
-  const title = p.seoTitle || t(postsFor("places", id).length ? "placeTitleVisit" : "placeTitle", { name: primary, type: tp(`types.${raw.type}`) });
+  const titleKey = postsFor("places", id).length ? "placeTitleVisit" : "placeTitle";
+  const titleValues = { name: primary, type: tp(`types.${raw.type}`) };
+  const title = p.seoTitle || (withoutRepeatedCity(t.raw(titleKey) as string, titleValues) ?? t(titleKey, titleValues));
   // Searches for a place are mostly "<name> timings" / "aarti time": lead the description with the glance facts when known.
   const g = p.glance ?? {};
   const facts = [g.timings, g.entry].filter(Boolean).join(" · ");
   const description = metaDescription(p.seoDescription || (facts ? t("placeDescriptionFacts", { name: primary, facts, summary: p.summary }) : t("placeDescription", { name: primary, summary: p.summary })));
   const photo = getPhoto(`places/${id}`, loc);
-  const image = photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`;
   return {
     title,
     description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", title, description, url: `/${locale}${path}`, images: [ogImage(photo, locale, title)] },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
+    ...social(locale, path, title, description, { type: "article", image: ogImage(photo, locale, title) }),
   };
 }
 
@@ -79,6 +79,9 @@ export default async function PlacePage({ params }: PageProps<"/[locale]/places/
   ]);
   const { primary, secondary } = names(loc, raw);
   const path = pagePath("places", id);
+  // "Updated <date>" under the sources: the same per-locale date as the sitemap lastmod.
+  const tg = await getTranslations({ locale, namespace: "guides" });
+  const updated = updatedStamp(path, loc, (date) => tg("updated", { date }));
   const faiths: Faith[] = raw.faith.length ? raw.faith : ["secular"];
   const gallery = getGallery(`places/${id}`, loc);
   const credits = getGalleryCredits(`places/${id}`);
@@ -258,7 +261,7 @@ export default async function PlacePage({ params }: PageProps<"/[locale]/places/
               </div>
             </details>
           )}
-          <Sources label={tp("sources")} sources={[...raw.sources, ...(raw.glance?.sources ?? []).filter((s) => !raw.sources.some((x) => x.url === s.url))]} />
+          <Sources label={tp("sources")} sources={[...raw.sources, ...(raw.glance?.sources ?? []).filter((s) => !raw.sources.some((x) => x.url === s.url))]} updated={updated} />
         </div>
         <aside className="space-y-8">
           <DistanceCards

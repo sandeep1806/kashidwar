@@ -14,7 +14,7 @@ import Icon from "@/components/ui/Icon";
 import { localize, projects, type Faith, loadEntryTranslations } from "@/lib/content";
 import { displayName } from "@/lib/contentTypes";
 import { LOCALES, locales, type Locale } from "@/lib/i18n/locales";
-import { breadcrumbLd, hubDistances, alternatesFor, leadOf, mapLinks, metaDescription, neighbours, ogImage, pagePath, pageUrl, projectPlaces, travelEstimate } from "@/lib/pages";
+import { breadcrumbLd, hubDistances, alternatesFor, leadOf, mapLinks, metaDescription, neighbours, ogImage, pagePath, pageUrl, projectPlaces, travelEstimate, social, withoutRepeatedCity } from "@/lib/pages";
 import { getDetails } from "@/lib/details";
 import { getPhoto } from "@/lib/photos";
 import { proseFallsBack } from "@/lib/proseLocale";
@@ -37,16 +37,14 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/projects
   const t = await getTranslations({ locale, namespace: "meta" });
   const { primary } = names(loc, raw);
   const path = pagePath("projects", id);
-  const title = t("projectTitle", { name: primary });
+  const title = withoutRepeatedCity(t.raw("projectTitle") as string, { name: primary }) ?? t("projectTitle", { name: primary });
   const description = metaDescription(t("projectDescription", { name: primary, summary: p.summary }));
   const photo = getPhoto(`projects/${id}`, loc);
-  const image = photo ? `${photo.src}-${photo.widths.at(-1)}.webp` : `/media/og/og-${locale}.png`;
   return {
     title,
     description,
     alternates: alternatesFor(locale, path),
-    openGraph: { type: "article", title, description, url: `/${locale}${path}`, images: [ogImage(photo, locale, title)] },
-    twitter: { card: "summary_large_image", title, description, images: [image] },
+    ...social(locale, path, title, description, { type: "article", image: ogImage(photo, locale, title) }),
   };
 }
 

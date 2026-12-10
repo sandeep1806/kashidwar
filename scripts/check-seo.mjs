@@ -90,6 +90,7 @@ function emptyArches(html) {
 }
 const bad = (file, msg) => problems.push(`${relative(dir, file)}: ${msg}`);
 const titles = new Map(), descs = new Map();
+const longTitles = [], shortDescs = [];
 let archTotal = 0;
 const isoDate = /^\d{4}-\d{2}-\d{2}(T[\d:.+-Z]+)?$/;
 const absUrl = (u) => typeof u === "string" && /^https:\/\//.test(u);
@@ -159,6 +160,8 @@ function checkLd(file, o) {
       break;
     case "WebSite":
       if (!o.name || !absUrl(o.url)) bad(file, "WebSite: needs name and absolute url");
+      // Google reads the site name from WebSite markup for the domain root.
+      else if (new URL(o.url).pathname !== "/") bad(file, `WebSite: url must be the domain root, not ${o.url}`);
       break;
     case "TouristDestination":
       if (!o.name || !o.geo) bad(file, "TouristDestination: needs name and geo");
@@ -181,6 +184,18 @@ for (const file of files) {
   const robots = html.match(/<meta name="robots" content="(.*?)"/)?.[1];
   if (!canonical) bad(file, "no canonical");
   else if (!new URL(canonical).pathname.startsWith(`/${loc0}`)) bad(file, `canonical ${canonical} is not this page`);
+  // Open Graph: every page its own (lib/pages.ts → social). A page without its own openGraph
+  // inherits the layout's, i.e. the home page's title and URL.
+  const ogUrl = html.match(/<meta property="og:url" content="(.*?)"/)?.[1];
+  const ogSite = html.match(/<meta property="og:site_name" content="(.*?)"/)?.[1];
+  if (ogSite !== "Kashidwar") bad(file, `og:site_name is "${ogSite ?? ""}" (expected "Kashidwar")`);
+  if (!html.includes('<meta property="og:locale"')) bad(file, "no og:locale");
+  if (canonical && ogUrl !== canonical) bad(file, `og:url ${ogUrl ?? "(none)"} is not the canonical ${canonical}`);
+  // Length budget (search results show about 60 characters of a title and 120-160 of a
+  // description): reported, not failed, so the daily content review can still deploy.
+  const plain = (x) => x.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  if (loc0 === "en" && title && plain(title).length > 65) longTitles.push(`${plain(title).length} ${relative(dir, file)}`);
+  if (desc && plain(desc).length < 110) shortDescs.push(`${plain(desc).length} ${relative(dir, file)}`);
   if (INDEXED.includes(loc0)) {
     if (robots !== "index, follow, max-image-preview:large") bad(file, `robots is "${robots}" (expected "index, follow, max-image-preview:large")`);
     if (alts.length !== INDEXED.length + 1) bad(file, `${alts.length} hreflang links (expected ${INDEXED.length + 1})`);
@@ -258,6 +273,8 @@ for (const [name, re] of [["sitemap.xml.body", /<loc>([^<]+)<\/loc>/g], ["sitema
 for (const [t, fs] of titles) if (fs.length > 1) problems.push(`duplicate title "${t}" on ${fs.length} pages: ${fs.slice(0, 3).map((f) => relative(dir, f)).join(", ")}`);
 for (const [d, fs] of descs) if (fs.length > 1) problems.push(`duplicate description on ${fs.length} pages: ${fs.slice(0, 3).map((f) => relative(dir, f)).join(", ")} — "${d.slice(0, 60)}…"`);
 
+console.log(`length report: ${longTitles.length} English titles over 65 characters, ${shortDescs.length} descriptions under 110 (all locales)`);
+if (process.env.SEO_LENGTHS) for (const l of [...longTitles, ...shortDescs]) console.log("  " + l);
 console.log(`${archTotal} image frames checked`);
 console.log(`${files.length} pages · JSON-LD: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(", ")}`);
 if (problems.length) {

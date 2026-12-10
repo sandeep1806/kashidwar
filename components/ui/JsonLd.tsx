@@ -49,7 +49,8 @@ export default function JsonLd({
     "@id": `${SITE_URL}/#website`,
     name: BRAND,
     alternateName: [siteName, "Kashi (Varanasi) travel guide"],
-    url: `${SITE_URL}/${locale}`,
+    // Google reads the site name from WebSite markup whose url is the domain root (site-name docs).
+    url: `${SITE_URL}/`,
     inLanguage: LOCALES[locale].bcp47,
     publisher: { "@id": `${SITE_URL}/#organization` },
     about: { "@id": `${SITE_URL}/${locale}#destination` },

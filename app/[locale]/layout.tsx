@@ -24,7 +24,7 @@ import { routing } from "@/lib/i18n/routing";
 import { alternatesFor } from "@/lib/pages";
 import { isIndexed } from "@/lib/seo";
 import { BUILD_DATE } from "@/lib/festivalDates";
-import { ADSENSE_CLIENT, SITE_URL } from "@/lib/site";
+import { ADSENSE_CLIENT, BRAND, SITE_URL } from "@/lib/site";
 import { placeCount } from "@/lib/content";
 import { adsForLocale } from "@/lib/ads";
 import { ACTIVE_OFFERS, promoEnabled, type OfferId, type PromoCopy } from "@/lib/promo";
@@ -61,14 +61,16 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: {
       default: t("homeTitle"),
-      template: `%s · ${t("siteName")}`,
+      // No " · Kashi" suffix: Google shows the site name on its own line, and the suffix pushed
+      // most titles past the ~60 characters results show (Dec 2026).
+      template: "%s",
     },
     description: t("description", { count: placeCount(locale) }),
     applicationName: t("siteName"),
     alternates: alternatesFor(locale, ""),
     openGraph: {
       type: "website",
-      siteName: t("siteName"),
+      siteName: BRAND,
       title: t("homeTitle"),
       description: t("description", { count: placeCount(locale) }),
       url: `/${locale}`,

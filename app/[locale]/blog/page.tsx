@@ -7,15 +7,15 @@ import CardPhoto from "@/components/ui/CardPhoto";
 import { guidePhoto, localizeGuide, posts } from "@/lib/guides";
 import { guideTranslations } from "@/lib/guideTranslations";
 import { LOCALES, type Locale } from "@/lib/i18n/locales";
-import { alternatesFor } from "@/lib/pages";
+import { pageMeta } from "@/lib/pages";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/blog">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "blog" });
   const meta = await getTranslations({ locale, namespace: "meta" });
   return isIndexed(locale)
-    ? { title: meta("blogListTitle"), description: meta("blogListDesc"), alternates: alternatesFor(locale, "/blog") }
-    : { title: t("title"), description: t("intro"), alternates: alternatesFor(locale, "/blog") };
+    ? pageMeta(locale, "/blog", meta("blogListTitle"), meta("blogListDesc"))
+    : pageMeta(locale, "/blog", t("title"), t("intro"));
 }
 
 /** The blog, "Kashi A to Z": the history of Kashi's ghats, temples and festivals, newest first. */
