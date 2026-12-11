@@ -799,7 +799,7 @@
         {
           "title": "ASI Sarnath Circle — Visitor information (₹25 cash / ₹20 card or online; ₹300 / ₹250 foreign; museum ₹5)",
           "url": "http://www.asisarnathcircle.org/visiter-information.html",
-          "accessed": "2026-11-20"
+          "accessed": "2026-12-11"
         },
         {
           "title": "The Week (PTI) — ASI monuments online ticket booking on ONDC; ₹5 (Indian) / ₹50 (foreign) online discount continues (6 Jan 2026)",
@@ -850,10 +850,12 @@
           "duration": "2–3 घंटे (स्थल व संग्रहालय)",
           "season": "अक्टूबर–मार्च; बुद्ध पूर्णिमा (अप्रैल–मई)"
         },
-        "seoTitle": "सारनाथ वाराणसी: टिकट, समय, संग्रहालय और कैसे पहुँचें"
+        "seoTitle": "सारनाथ स्तूप, वाराणसी: समय, टिकट व संग्रहालय",
+        "seoDescription": "सारनाथ का प्रवेश काउंटर पर ₹25, ऑनलाइन ₹20; स्थल सूर्योदय–सूर्यास्त खुला, संग्रहालय सुबह 9–शाम 5 (शुक्रवार बंद)। टिकट बुकिंग व स्तूप तक पहुँचने का तरीका।"
       }
     },
-    "seoTitle": "Sarnath Varanasi: ticket price, timings, museum & how to reach"
+    "seoTitle": "Sarnath, Varanasi: Ticket Booking, Price & Timings",
+    "seoDescription": "Sarnath entry is ₹25 at the counter, ₹20 online; open sunrise to sunset, museum 09:00–17:00 (closed Fri). How to book tickets and reach the stupa."
   },
   {
     "id": "mulagandha-kuti-vihar",
@@ -1535,7 +1537,8 @@
       "The garden is a calm place to read the verses.",
       "Expect the biggest crowds on Rama Navami and during the Sawan fair in July–August.",
       "Leave time for the library of Ramayana literature and the museum of manuscripts.",
-      "The Durga temple is about 250 m north and Sankat Mochan about 700 m away; see all three in one outing."
+      "The Durga temple is about 250 m north and Sankat Mochan about 700 m away; see all three in one outing.",
+      "The daily aarti is at 06:00 and 16:00."
     ],
     "glance": {
       "timings": "05:30–12:00 and 15:30–21:00",
@@ -1548,18 +1551,13 @@
       "verified": false,
       "sources": [
         {
-          "title": "Tulsi Manas Mandir – Incredible India (Ministry of Tourism)",
+          "title": "Tulsi Manas Mandir – Incredible India (Ministry of Tourism): opening 05:30–12:00 & 15:30–21:00, aarti 06:00 & 16:00",
           "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/tulsi-manas-mandir",
-          "accessed": "2026-10-11"
+          "accessed": "2026-12-11"
         },
         {
           "title": "Tulsi Manas Mandir – Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Tulsi_Manas_Mandir",
-          "accessed": "2026-10-11"
-        },
-        {
-          "title": "Tulsi Manas Temple Varanasi guide – CaptureATrip",
-          "url": "https://www.captureatrip.com/blog/tulsi-manas-temple",
           "accessed": "2026-10-11"
         }
       ]
@@ -1594,7 +1592,8 @@
           "बगीचा दोहे पढ़ने की शांत जगह है।",
           "सबसे ज़्यादा भीड़ राम नवमी पर और जुलाई–अगस्त के सावन मेले में होती है।",
           "रामायण साहित्य के पुस्तकालय और पांडुलिपि संग्रहालय के लिए समय रखें।",
-          "दुर्गा मंदिर लगभग 250 मीटर उत्तर में और संकट मोचन लगभग 700 मीटर दूर है; तीनों एक साथ देखें।"
+          "दुर्गा मंदिर लगभग 250 मीटर उत्तर में और संकट मोचन लगभग 700 मीटर दूर है; तीनों एक साथ देखें।",
+          "रोज़ाना आरती सुबह 6 और शाम 4 बजे होती है।"
         ],
         "glance": {
           "timings": "सुबह 5:30 से दोपहर 12 और दोपहर 3:30 से रात 9 बजे",
@@ -2233,7 +2232,7 @@
     "lng": 82.983,
     "coordsVerified": false,
     "summary": "The oldest church in Varanasi and among the oldest Protestant churches in north India: foundation laid in April 1810 by the chaplain Daniel Corrie, completed in 1812. A low tower, a spire and louvred doors in the shade of the Cantonment's old trees; Queen Elizabeth II worshipped here on her 1961 visit.",
-    "bestTime": "Sunday morning service; Christmas Eve",
+    "bestTime": "Sunday service; Christmas Eve",
     "image": "/media/places/st-marys-church.jpg",
     "tips": [
       "It stands near the IG Police office, a few minutes from Cantt railway station.",
@@ -2252,9 +2251,9 @@
       "verified": false,
       "sources": [
         {
-          "title": "Varanasi Deanery — Diocese of Lucknow, Church of North India",
+          "title": "Varanasi Deanery — Diocese of Lucknow, Church of North India: weekly Sunday worship, time not stated",
           "url": "https://dioceseoflucknowcni.org/Varanasi_Deaneries.aspx",
-          "accessed": "2026-11-20"
+          "accessed": "2026-12-11"
         },
         {
           "title": "St Mary's Church, Varanasi — Kiomoi directory",
@@ -2288,7 +2287,7 @@
     "i18n": {
       "hi": {
         "summary": "वाराणसी का सबसे पुराना चर्च और उत्तर भारत के सबसे पुराने प्रोटेस्टेंट चर्चों में: नींव अप्रैल 1810 में पादरी डैनियल कोरी ने रखी, 1812 में पूर्ण। छावनी के पुराने पेड़ों की छाँव में नीची मीनार, शिखर और झिलमिली दरवाज़े; महारानी एलिज़ाबेथ द्वितीय ने 1961 की यात्रा में यहाँ प्रार्थना की।",
-        "bestTime": "रविवार सुबह की प्रार्थना; क्रिसमस की पूर्व संध्या",
+        "bestTime": "रविवार की प्रार्थना सभा; क्रिसमस की पूर्व संध्या",
         "tips": [
           "आईजी पुलिस कार्यालय के पास, कैंट रेलवे स्टेशन से कुछ मिनट।",
           "सभी धर्मों के आगंतुक प्रार्थना-समय के बाहर स्वागत हैं; केयरटेकर से पूछें।",
@@ -2533,9 +2532,9 @@
       "verified": false,
       "sources": [
         {
-          "title": "Sri Bala Hanuman Temple, Akhara Goswami Tulsidas, Tulsi Ghat — Vayusutha",
+          "title": "Sri Bala Hanuman Temple, Akhara Goswami Tulsidas, Tulsi Ghat — Vayusutha: open 5 am–12 noon & 3–10 pm, aarti 5:30 am & 8:30 pm",
           "url": "https://vayusutha.in/vs4/temple107.html",
-          "accessed": "2026-10-11"
+          "accessed": "2026-12-11"
         },
         {
           "title": "Wikipedia — Nag Nathaiya (Tulsi Ghat, fourth tithi of Kartik's bright fortnight)",
@@ -3274,9 +3273,9 @@
       "verified": false,
       "sources": [
         {
-          "title": "Vishalakshi Temple — Incredible India (Ministry of Tourism)",
+          "title": "Vishalakshi Temple — Incredible India (Ministry of Tourism): opening 05:30–12:00 & 16:00–21:00",
           "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/vishalakshi-temple",
-          "accessed": "2026-10-12"
+          "accessed": "2026-12-11"
         },
         {
           "title": "Vishalakshi Temple — Wikipedia",
@@ -3598,9 +3597,13 @@
           "entry": "निःशुल्क (दर्शन, ध्यान और आरती का कोई शुल्क नहीं)",
           "duration": "1 से 2 घंटे",
           "season": "अक्टूबर से मार्च; वार्षिकोत्सव (दिसंबर के मध्य)"
-        }
+        },
+        "seoTitle": "स्वर्वेद महामंदिर, वाराणसी: समय व दूरी",
+        "seoDescription": "उमरहा में स्वर्वेद महामंदिर, गर्मी में सुबह 8–रात 9, सर्दी में सुबह 8–रात 8 बजे खुला, शहर से लगभग 12 किमी दूर; प्रवेश निःशुल्क। दर्शन का समय व पहुँचने का तरीका।"
       }
-    }
+    },
+    "seoTitle": "Swarved Mahamandir, Varanasi: Timings & Distance",
+    "seoDescription": "Swarved Mahamandir, Umraha, is open 08:00–21:00 summer, 08:00–20:00 winter, about 12 km from the city centre; entry is free. Darshan hours and how to reach it."
   },
   {
     "id": "sarnath-museum",
@@ -3652,7 +3655,7 @@
         {
           "title": "ASI Sarnath Circle — Visitor information (museum 09:00–17:00, museum ticket ₹5)",
           "url": "http://www.asisarnathcircle.org/visiter-information.html",
-          "accessed": "2026-11-20"
+          "accessed": "2026-12-11"
         },
         {
           "title": "Incredible India (Ministry of Tourism) — Sarnath Museum (10:00–17:00, closed Friday; oldest ASI site museum)",
@@ -5481,13 +5484,12 @@
     "bestTime": "Morning, soon after opening, when the deer are most active and the day is cool; any day except Friday",
     "image": "/media/places/sarnath-deer-park.jpg",
     "tips": [
-      "Closed on Fridays, the same day as the Sarnath Museum; a 2024 guide says the zoo opens on Fridays in July and August.",
-      "Tickets are sold for cash at the counter, according to the same guide; carry small notes.",
+      "Closed on Fridays, the same day as the Sarnath Museum.",
       "The deer can be seen across the moat from the archaeological site, even when the zoo is shut."
     ],
     "glance": {
-      "timings": "09:00–17:00, closed Fri; a 2024 guide gives earlier last entry by season",
-      "entry": "About ₹20 adult · ₹10 child (Indian); ₹50 Asian · ₹100 other foreign visitors (2024 guide; an older, since-unreachable Central Zoo Authority listing showed ₹10 / ₹5)",
+      "timings": "09:00–17:00, closed Fri (Central Zoo Authority, 2018 listing — the most recent found)",
+      "entry": "About ₹20 adult · ₹10 child (Indian); ₹50 Asian · ₹100 other foreign visitors (Khabar Lahariya, Mar 2026); the Central Zoo Authority's 2018 listing showed only ₹10 / ₹5 (Indian adult/child), no foreign tier",
       "duration": "30–45 min",
       "season": "Oct–Mar",
       "crowd": "moderate",
@@ -5499,6 +5501,11 @@
           "title": "Khabar Lahariya — Sarnath mini zoo tickets: ₹20 adult, ₹10 child, ₹50 Asian, ₹100 other foreign (12 Mar 2026)",
           "url": "https://khabarlahariya.org/mini-zoo-growing-curiosity-among-people-to-visit-the-mini-zoo-of-sarnath/",
           "accessed": "2026-12-07"
+        },
+        {
+          "title": "Central Zoo Authority — Mini Zoo, Sarnath factsheet: 9:00 AM–5:00 PM, closed Friday, ₹10 adult / ₹5 child (Indian); data as on 31 Mar 2018",
+          "url": "https://cza.nic.in/uploads/documents/zoos/information/hindi/261.pdf",
+          "accessed": "2026-12-11"
         }
       ]
     },
@@ -5527,13 +5534,12 @@
         "story": "पालि ग्रंथ इस स्थान को इसिपतन और मिगदाय, यानी मृगदाव कहते हैं, जहाँ बुद्ध ने धम्मचक्र प्रवर्तन किया। यह नाम उस कथा की याद दिलाता है जिसमें एक हिरण ने एक हिरणी को राजा के शिकार से बचाने के लिए अपना जीवन अर्पित किया, और द्रवित राजा ने यह वन हिरणों का अभयारण्य बना दिया।",
         "bestTime": "सुबह खुलते ही, जब हिरण सबसे सक्रिय होते हैं और मौसम ठंडा रहता है; शुक्रवार छोड़कर कोई भी दिन",
         "tips": [
-          "शुक्रवार को बंद, उसी दिन जब सारनाथ संग्रहालय बंद रहता है; 2024 की एक गाइड के अनुसार जुलाई और अगस्त में शुक्रवार को भी खुला रहता है।",
-          "उसी गाइड के अनुसार टिकट काउंटर पर नकद मिलते हैं; छुट्टे पैसे रखें।",
+          "शुक्रवार को बंद, उसी दिन जब सारनाथ संग्रहालय बंद रहता है।",
           "चिड़ियाघर बंद हो तब भी पुरातात्विक स्थल से खाई के पार हिरण दिख जाते हैं।"
         ],
         "glance": {
-          "timings": "सुबह 9 से शाम 5 बजे, शुक्रवार बंद (केंद्रीय चिड़ियाघर प्राधिकरण की सूची); 2024 की एक गाइड में मौसम अनुसार अंतिम प्रवेश पहले",
-          "entry": "लगभग ₹20 वयस्क · ₹10 बच्चे (भारतीय); ₹50 एशियाई · ₹100 अन्य विदेशी (2024 गाइड; पुरानी CZA सूची में ₹10 / ₹5)",
+          "timings": "सुबह 9 से शाम 5 बजे, शुक्रवार बंद (केंद्रीय चिड़ियाघर प्राधिकरण की 2018 सूची — अब तक की सबसे हालिया)",
+          "entry": "लगभग ₹20 वयस्क · ₹10 बच्चे (भारतीय); ₹50 एशियाई · ₹100 अन्य विदेशी (खबर लहरिया, मार्च 2026); केंद्रीय चिड़ियाघर प्राधिकरण की 2018 सूची में केवल ₹10 / ₹5 (भारतीय वयस्क/बच्चा) था, कोई विदेशी श्रेणी नहीं",
           "duration": "30 से 45 मिनट",
           "season": "अक्टूबर से मार्च"
         }
