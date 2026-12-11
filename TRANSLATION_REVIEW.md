@@ -187,3 +187,10 @@ Every regional string whose English source had changed since it was translated (
 - `content/i18n/entries/<locale>.json` (all 11 regional locales) → `festivals.parshvanath-janma-kalyanak.searchName` ("Posh Dashmi"). It uses the spelling already in that page's `when` line in every locale, so pa is ਪੋਸ਼ ਦਸ਼ਮੀ and sa is पोष दशमी. The translator had suggested ਪੋਹ ਦਸਮੀ and पौष-दशमी. Hindi is पोष दशमी, also as on the page.
 - `content/guides/i18n/<locale>.json` (all 11) → `dev-deepawali-2027` title and description: the title now carries the date (13 November). Only bn/or/as/mr/gu/pa/sa got a "Dev Diwali" alias, because those languages also use a separate Diwali word. In ta/te/kn/ml the festival name already is that word. The facts in the descriptions are unchanged.
 - Machine-translated, unreviewed.
+
+## Blog post regional translations · 2026-12-11
+- `content/guides/i18n/<locale>.json` (all 11 regional locales) → new `kashi-vishwanath-temple-history` (title, description, lead, 5 facts, 8 sections, the 4 visiting tips, 8 FAQs). The weekly blog run of 10 Dec 2026 published this post in English and Hindi only, because it hit its usage limit before the translations were merged; until now the regional pages showed the English text.
+- Every number and date was checked against the English string by string. "60 kg" / "37 kg" use each language's own word for kilogram. Opening hours stay "02:30" and "23:00".
+- Attributions ("tradition holds", "records show", "one scholar quoted by India Today", "some accounts give") are kept as attributions in every locale. The 1669 and Gyanvapi passages stay neutral.
+- Choices worth a native look: mr uses customary Marathi name forms (होळकर, रणजितसिंग, शिंदे) and "शिवाजी महाराज"; pa writes "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ" with respectful plural forms, and "ਬਨਾਰਸ ਦਾ ਸੁਨਹਿਰੀ ਮੰਦਰ" for "Golden Temple of Banaras"; ta writes Sugam Darshan as "சுகம் தரிசனம்"; sa coins "गोलशिखरम्" for dome and uses "मस्जिदः" as a loanword; foreign names (Truschke, Sherring, Maasir-i-Alamgiri) are phonetic transliterations in every script.
+- Machine-translated, unreviewed. The Sanskrit in particular has not been read by a fluent reader.
