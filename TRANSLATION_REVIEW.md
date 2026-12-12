@@ -208,3 +208,11 @@ Every regional string whose English source had changed since it was translated (
 ## Thandai wording (AdSense audit) · 2026-12-12
 - `content/i18n/entries/<locale>.json` (all 11 regional locales) → `food.thandai.summary`, second sentence only. It used to say bhang is legal from licensed counters, "ask, and start small". It now says some shops also serve a bhang version on Shivratri and Holi, and to ask for plain thandai if you do not want it. English and Hindi changed the same way. The first sentence is unchanged in every locale.
 - Machine-translated, unreviewed. Each locale keeps its existing words for bhang, Shivratri, Holi and thandai.
+
+## Place sections, batch 1 · 2026-12-13
+- `content/details/<locale>.json` → `places` (all 11 regional locales): new visitor sections, 5 each, for `kashi-vishwanath`, `sarnath`, `sarnath-deer-park`, `kedar-ghat`, `ravidas-ghat`, `hanuman-ghat`, `swarved-mahamandir` and `chet-singh-ghat`. English and Hindi were written from sources on 12 Dec 2026. The regional text is machine-translated from the English, with the Hindi as a second reference, and is unreviewed.
+- Checked by script in every locale: the same number of sections as the English, and every number, time, date, price and distance identical to the English, in Western digits.
+- Brand and vessel names (Alaknanda Cruiseline and its boats, MV Ganga Vilas, Incredible India, Mahindra Kabira Festival), and ASI, UNESCO, BHU, are in Latin script in these sections. Older text in several locales transliterates them (for example অলকানন্দা, யுனெஸ்கோ), so a page can now show both forms.
+- "Nephew" (Mahip Narayan Singh) is rendered as sister's son, following the Hindi भांजे.
+- Terms the translators asked a native reader to check: bird names (painted stork, pelican), "votive stupa", "buttress", "buffer zone" and "gazetteer"; the spellings of Kumaraguruparar, Dhundi Raj Ganesh, Umaraha, Baijnath Misr and Gularia; Xuanzang (several locales keep the older Hiuen Tsang form the site already uses).
+- Sanskrit uses the site's own page names (केदारघट्टः, हनुमानघट्टः) and keeps some loanwords (गेट्, लॉकर्, क्रूज्, अखाडा).
