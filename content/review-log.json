@@ -348,5 +348,15 @@
     "costUsd": 5.39,
     "result": "success",
     "run": "local (scripts/content-review.sh)"
+  },
+  {
+    "date": "2026-12-12",
+    "kind": "Weekly",
+    "focus": "blog",
+    "model": "claude-opus-5-5",
+    "turns": 6,
+    "costUsd": 7.96,
+    "result": "success",
+    "run": "local (scripts/content-review.sh)"
   }
 ]

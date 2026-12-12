@@ -1,0 +1,295 @@
+{
+  "slug": "st-marys-church-varanasi-history",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "letter": "S",
+  "topic": {
+    "kind": "places",
+    "id": "st-marys-church"
+  },
+  "photo": "places/st-marys-church",
+  "title_en": "St Mary's Church Varanasi: History of the Oldest Church",
+  "title_hi": "सेंट मैरी चर्च वाराणसी: शहर के सबसे पुराने चर्च का इतिहास",
+  "description_en": "St Mary's Church in Varanasi Cantonment, the city's oldest church: foundation stone 1810, the Garrison Church story, the Queen's 1961 visit, Christmas.",
+  "description_hi": "वाराणसी छावनी का सेंट मैरी चर्च, शहर का सबसे पुराना चर्च: 1810 में नींव, गैरिसन चर्च की कहानी, 1961 में महारानी एलिज़ाबेथ की यात्रा और क्रिसमस।",
+  "lead_en": "St Mary's Church stands in the old Cantonment of Varanasi, where The Mall meets Stranger Road, in a walled compound of mango trees. Its foundation stone was laid in 1810, which makes it the oldest church in the city and, in the words of its own diocese, probably the oldest Protestant church in north India outside Calcutta. This post follows its story from a merchant's Sunday prayers to the Garrison Church of the British regiments, a royal visit in 1961 and the small congregation that keeps it open today.",
+  "lead_hi": "सेंट मैरी चर्च वाराणसी की पुरानी छावनी में, जहाँ द मॉल और स्ट्रेंजर रोड मिलती हैं, आम के पेड़ों से घिरे एक चारदीवारी वाले परिसर में खड़ा है। इसकी नींव 1810 में रखी गई, इसलिए यह शहर का सबसे पुराना चर्च है और इसके अपने डायोसीज़ के शब्दों में संभवतः कलकत्ता के बाहर उत्तर भारत का सबसे पुराना प्रोटेस्टेंट चर्च। यह लेख इसकी कहानी को एक व्यापारी की रविवार की प्रार्थनाओं से लेकर ब्रिटिश रेजिमेंटों के गैरिसन चर्च, 1961 की एक शाही यात्रा और आज इसे खुला रखने वाली छोटी-सी मंडली तक ले जाता है।",
+  "facts": [
+    {
+      "icon": "calendar",
+      "label_en": "Foundation stone",
+      "label_hi": "नींव का पत्थर",
+      "value_en": "29 April 1810, laid by the chaplain Daniel Corrie",
+      "value_hi": "29 अप्रैल 1810, पादरी डैनियल कोरी ने रखा"
+    },
+    {
+      "icon": "hourglass",
+      "label_en": "Built",
+      "label_hi": "निर्माण",
+      "value_en": "Completed 1812; consecrated by Bishop Heber, 1824",
+      "value_hi": "1812 में पूरा; 1824 में बिशप हीबर ने अभिषिक्त किया"
+    },
+    {
+      "icon": "info",
+      "label_en": "Also called",
+      "label_hi": "दूसरे नाम",
+      "value_en": "Garrison Church, English Church",
+      "value_hi": "गैरिसन चर्च, इंग्लिश चर्च"
+    },
+    {
+      "icon": "people",
+      "label_en": "Church today",
+      "label_hi": "आज का चर्च",
+      "value_en": "Church of North India, Diocese of Lucknow (handed over in 1947)",
+      "value_hi": "चर्च ऑफ़ नॉर्थ इंडिया, लखनऊ डायोसीज़ (1947 में सौंपा गया)"
+    },
+    {
+      "icon": "tip",
+      "label_en": "Royal visit",
+      "label_hi": "शाही यात्रा",
+      "value_en": "Queen Elizabeth II and Prince Philip worshipped here, 26 Feb 1961",
+      "value_hi": "महारानी एलिज़ाबेथ द्वितीय और प्रिंस फ़िलिप ने 26 फ़रवरी 1961 को यहाँ प्रार्थना की"
+    }
+  ],
+  "sections": [
+    {
+      "id": "history-1810",
+      "heading_en": "St Mary's Church Varanasi history: a merchant's prayers and the 1810 stone",
+      "heading_hi": "सेंट मैरी चर्च वाराणसी का इतिहास: एक व्यापारी की प्रार्थनाएँ और 1810 की नींव",
+      "body_en": [
+        "The church began in a private house. According to the Diocese of Lucknow, which looks after it today, a merchant of the town named George Wheatley read prayers and preached in his own home on Sundays in the early 1800s, and a few residents joined him. The British commander of the station was, in the diocese's words, far from sympathetic, so the residents raised voluntary subscriptions to build a church of their own.",
+        "The foundation stone was laid on 29 April 1810 by Daniel Corrie, a young chaplain of the East India Company. The church was completed in 1812, but it was not consecrated until 1824, by Reginald Heber, Bishop of Calcutta. Some travel accounts name Wheatley as the founder; the diocese's own history gives him the prayer meetings and Corrie the foundation stone."
+      ],
+      "body_hi": [
+        "चर्च की शुरुआत एक निजी घर से हुई। आज इसकी देखरेख करने वाले लखनऊ डायोसीज़ के अनुसार 1800 के दशक की शुरुआत में शहर के एक व्यापारी जॉर्ज व्हीटली रविवार को अपने घर में प्रार्थना पढ़ते और प्रवचन देते थे, और कुछ निवासी उनके साथ जुड़ जाते थे। डायोसीज़ के शब्दों में छावनी के ब्रिटिश कमांडर इसके प्रति बिल्कुल सहानुभूति नहीं रखते थे, इसलिए निवासियों ने अपना चर्च बनाने के लिए स्वैच्छिक चंदा इकट्ठा किया।",
+        "नींव का पत्थर 29 अप्रैल 1810 को ईस्ट इंडिया कंपनी के युवा पादरी डैनियल कोरी ने रखा। चर्च 1812 में पूरा हुआ, लेकिन उसका अभिषेक 1824 में जाकर हुआ, जो कलकत्ता के बिशप रेजिनाल्ड हीबर ने किया। कुछ यात्रा-विवरण व्हीटली को संस्थापक बताते हैं; डायोसीज़ का अपना इतिहास प्रार्थना-सभाओं का श्रेय व्हीटली को और नींव रखने का श्रेय कोरी को देता है।"
+      ],
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "daniel-corrie",
+      "heading_en": "Who was Daniel Corrie, the chaplain who laid the stone",
+      "heading_hi": "डैनियल कोरी कौन थे, जिन्होंने नींव रखी",
+      "body_en": [
+        "Daniel Corrie was one of five Cambridge men whom the preacher Charles Simeon persuaded to go to India as chaplains of the East India Company. The Dictionary of National Biography records that he reached Calcutta in September 1806 and spent the next eight or nine years as chaplain at Chunar, Cawnpore and Agra. The diocese adds that he arrived at Chunar in 1807 and first visited Varanasi on 6 July that year, when he met Wheatley.",
+        "Corrie's later career took him far from the Cantonment. He became senior chaplain at Calcutta, and in 1835 the first Bishop of Madras; he died at Madras in February 1837. One 2024 newspaper report spells his name 'Corey', but it is the same man."
+      ],
+      "body_hi": [
+        "डैनियल कोरी कैम्ब्रिज के उन पाँच लोगों में थे जिन्हें उपदेशक चार्ल्स सिमियन ने ईस्ट इंडिया कंपनी के पादरी बनकर भारत जाने के लिए राज़ी किया। डिक्शनरी ऑफ़ नेशनल बायोग्राफ़ी के अनुसार वे सितंबर 1806 में कलकत्ता पहुँचे और अगले आठ-नौ वर्ष चुनार, कानपुर और आगरा में पादरी रहे। डायोसीज़ के अनुसार वे 1807 में चुनार पहुँचे और उसी वर्ष 6 जुलाई को पहली बार वाराणसी आए, जहाँ उनकी भेंट व्हीटली से हुई।",
+        "बाद में कोरी का काम उन्हें छावनी से बहुत दूर ले गया। वे कलकत्ता में वरिष्ठ पादरी बने और 1835 में मद्रास के पहले बिशप; फ़रवरी 1837 में मद्रास में उनका निधन हुआ। 2024 की एक अख़बारी रिपोर्ट में उनका नाम 'कोरे' लिखा है, पर व्यक्ति वही हैं।"
+      ],
+      "sources": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "garrison-church",
+      "heading_en": "The Garrison Church: soldiers, Sunday services and 1947",
+      "heading_hi": "गैरिसन चर्च: सैनिक, रविवार की प्रार्थना और 1947",
+      "body_en": [
+        "Varanasi had a large British cantonment, and St Mary's became its church. The soldiers of the British regiments posted in the city worshipped here under the Church of England, with Matins on Sunday morning and Evensong in the evening led by a regimental chaplain; English-speaking Anglo-Indian families and British officials came too. That is why it is still called the Garrison Church, and the English Church for its English-language services. Its old benches were made to hold the soldiers' guns.",
+        "The building grew with the garrison. The tower, steeple, bells, clock and portico were added later, and after 1857 the church was enlarged by taking in the rooms at its west end and moving the altar to the east, which, the diocese notes, gives the interior its slightly unusual shape. When India became independent in 1947 the church was handed over to the Diocese of Lucknow, and it now belongs to the Church of North India."
+      ],
+      "body_hi": [
+        "वाराणसी में एक बड़ी ब्रिटिश छावनी थी, और सेंट मैरी उसका चर्च बना। शहर में तैनात ब्रिटिश रेजिमेंटों के सैनिक चर्च ऑफ़ इंग्लैंड की रीति से यहाँ आराधना करते थे; रविवार सुबह मैटिन्स और शाम को इवनसॉन्ग रेजिमेंट के पादरी कराते थे, और अंग्रेज़ी बोलने वाले एंग्लो-इंडियन परिवार और ब्रिटिश अधिकारी भी आते थे। इसीलिए इसे आज भी गैरिसन चर्च कहा जाता है, और अंग्रेज़ी में होने वाली प्रार्थनाओं के कारण इंग्लिश चर्च। इसकी पुरानी बेंचें सैनिकों की बंदूकें रखने लायक बनाई गई थीं।",
+        "छावनी के साथ इमारत भी बढ़ती गई। मीनार, शिखर, घंटियाँ, घड़ी और पोर्टिको बाद में जोड़े गए, और 1857 के बाद पश्चिमी छोर के कमरों को मिलाकर और वेदी को पूर्व की ओर ले जाकर चर्च बड़ा किया गया, जिससे डायोसीज़ के अनुसार भीतर का आकार कुछ अलग-सा लगता है। 1947 में भारत की आज़ादी पर चर्च लखनऊ डायोसीज़ को सौंप दिया गया, और अब यह चर्च ऑफ़ नॉर्थ इंडिया का है।"
+      ],
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "architecture",
+      "heading_en": "The building: Doric portico, triumphal arch and stained glass",
+      "heading_hi": "इमारत: डोरिक पोर्टिको, विजय-तोरण और रंगीन काँच",
+      "body_en": [
+        "St Mary's was built in a plainly European style that the diocese describes as Greco-Roman. A portico of Doric columns, with a frieze, cornice and pediment, stands in front of the entrance, and above it rises a belfry modelled on Romanesque church towers, which holds the clock and the bell. The walls are lined with vaulted niches and doorways, framed by pilasters, that let light and air into the hall.",
+        "Inside, it is a hall church without separate aisles. A great triumphal arch with Gothic tracery spans almost the whole width, with the choir, apse and altar beyond; stained-glass windows with Biblical scenes light the altar, and there is a baptistery with a marble floor. Visitors also remark on the carved floor and a 'peacock carpet'. Stone tablets inside remember British residents who died in the city, and memorials in the grounds honour soldiers who died in action."
+      ],
+      "body_hi": [
+        "सेंट मैरी पूरी तरह यूरोपीय शैली में बना है, जिसे डायोसीज़ ग्रीको-रोमन शैली बताता है। प्रवेश द्वार के आगे डोरिक स्तंभों वाला पोर्टिको है, जिस पर फ़्रीज़, कॉर्निस और त्रिकोणीय पेडिमेंट हैं, और उसके ऊपर रोमनेस्क चर्चों की मीनारों जैसा घंटाघर उठता है, जिसमें घड़ी और घंटी है। दीवारों में मेहराबदार आले और दरवाज़े हैं, जिन्हें भित्ति-स्तंभ घेरते हैं, और ये हॉल में रोशनी और हवा आने देते हैं।",
+        "भीतर यह अलग गलियारों के बिना एक हॉल जैसा चर्च है। गॉथिक जालीदार नक़्क़ाशी वाला विशाल विजय-तोरण लगभग पूरी चौड़ाई में फैला है, जिसके पार गायक-मंडली का स्थान, अर्धवृत्ताकार भाग और वेदी हैं; बाइबिल के दृश्यों वाली रंगीन काँच की खिड़कियाँ वेदी को रोशन करती हैं, और संगमरमर के फ़र्श वाला बपतिस्मा-कक्ष है। आगंतुक नक़्क़ाशीदार फ़र्श और 'मोर कालीन' का भी ज़िक्र करते हैं। भीतर पत्थर की पट्टिकाएँ शहर में दिवंगत हुए ब्रिटिश निवासियों की याद दिलाती हैं, और परिसर के स्मारक युद्ध में मारे गए सैनिकों को समर्पित हैं।"
+      ],
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "queen-1961",
+      "heading_en": "Queen Elizabeth II at St Mary's Church, 1961",
+      "heading_hi": "1961 में सेंट मैरी चर्च में महारानी एलिज़ाबेथ द्वितीय",
+      "body_en": [
+        "In early 1961 Queen Elizabeth II and Prince Philip made their first tour of independent India, and Benares was on the route. In Varanasi the Queen rode an elephant in a royal procession as a guest of the Maharaja of Benares, as a PTI report recalled in 2022. The diocese records that on Sunday, 26 February 1961, the royal couple worshipped at St Mary's and admired the church in its quiet green compound.",
+        "Some local accounts give the year as 1960. The diocese and a 2024 newspaper report both give 1961, which matches the dates of the royal tour, so this post uses 1961."
+      ],
+      "body_hi": [
+        "1961 की शुरुआत में महारानी एलिज़ाबेथ द्वितीय और प्रिंस फ़िलिप ने स्वतंत्र भारत की अपनी पहली यात्रा की, और बनारस भी उसमें शामिल था। 2022 की पीटीआई की एक रिपोर्ट के अनुसार वाराणसी में महारानी काशी नरेश की मेहमान रहीं और एक शाही जुलूस में हाथी पर सवार हुईं। डायोसीज़ के अनुसार रविवार, 26 फ़रवरी 1961 को शाही दंपति ने सेंट मैरी में प्रार्थना की और हरे-भरे शांत परिसर में खड़े चर्च की सराहना की।",
+        "कुछ स्थानीय विवरण वर्ष 1960 बताते हैं। डायोसीज़ और 2024 की एक अख़बारी रिपोर्ट, दोनों 1961 बताते हैं, जो शाही यात्रा की तिथियों से मेल खाता है, इसलिए यह लेख 1961 मानता है।"
+      ],
+      "sources": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "church-or-cathedral",
+      "heading_en": "St Mary's Church or St Mary's Cathedral? Two churches in the Cantonment",
+      "heading_hi": "सेंट मैरी चर्च या सेंट मैरी कैथेड्रल? छावनी के दो चर्च",
+      "body_en": [
+        "Searches for 'St Mary's Varanasi' often mix up two different churches a short way apart in the Cantonment. St Mary's Church, the subject of this post, is the Protestant church of 1810, now part of the Church of North India. St Mary's Cathedral is the Catholic cathedral of the Diocese of Varanasi, completed in 1992: an Indian-inspired building about 100 metres high including its 30-metre steel cross, with a sixteen-sided lower part shaped like a mandala.",
+        "The two also keep Christmas differently. The cathedral holds a Christmas fair, with stalls and an exhibition from Christmas Day, while the old church keeps a smaller celebration of lights and carols. The Protestant tradition has other old churches in the city too: the diocese dates Lal Girja, behind the roadways bus stand, to 25 July 1856."
+      ],
+      "body_hi": [
+        "'सेंट मैरी वाराणसी' खोजने वाले अक्सर छावनी में थोड़ी दूरी पर स्थित दो अलग चर्चों को एक समझ लेते हैं। सेंट मैरी चर्च, जिसके बारे में यह लेख है, 1810 का प्रोटेस्टेंट चर्च है, जो अब चर्च ऑफ़ नॉर्थ इंडिया का हिस्सा है। सेंट मैरी कैथेड्रल वाराणसी कैथोलिक डायोसीज़ का कैथेड्रल है, जो 1992 में पूरा हुआ: भारतीय शैली से प्रेरित यह इमारत अपने 30 मीटर के इस्पात के क्रॉस समेत लगभग 100 मीटर ऊँची है, और इसका निचला सोलह-भुजा वाला भाग मंडल के आकार का है।",
+        "दोनों का क्रिसमस भी अलग ढंग से मनता है। कैथेड्रल में क्रिसमस मेला लगता है, जिसमें क्रिसमस के दिन से दुकानें और प्रदर्शनी होती हैं, जबकि पुराने चर्च में रोशनी और कैरोल के साथ छोटा उत्सव होता है। प्रोटेस्टेंट परंपरा के शहर में और भी पुराने चर्च हैं: डायोसीज़ रोडवेज़ बस अड्डे के पीछे स्थित लाल गिरजा की स्थापना 25 जुलाई 1856 बताता है।"
+      ],
+      "sources": [
+        4,
+        5,
+        6,
+        0
+      ]
+    },
+    {
+      "id": "visiting-today",
+      "heading_en": "Visiting St Mary's Church today, and Christmas in the Cantonment",
+      "heading_hi": "आज सेंट मैरी चर्च कैसे देखें, और छावनी का क्रिसमस",
+      "body_en": [
+        "The compound covers 11.25 acres and has more than 100 mango trees, whose fruit is sold each year to help pay for the church's upkeep. Only a small congregation, which the diocese puts at five to fifteen people, keeps the Sunday service going with its own contributions, and the diocese's page says much of the old roof has fallen in and that the building needs restoration. No fixed visiting hours are published: visitors of every faith can ask the caretaker outside service time.",
+        "December is the liveliest month. Each Christmas the church is hung with fairy lights and carols are sung, and many visitors and Anglo-Indian families come; across the city, Amar Ujala counted midnight carols in 44 churches on Christmas Eve 2022. Service times for Christmas are announced locally, so check them at the church before you go."
+      ],
+      "body_hi": [
+        "परिसर 11.25 एकड़ में फैला है और इसमें 100 से अधिक आम के पेड़ हैं, जिनके फल हर साल बेचकर चर्च के रखरखाव में मदद मिलती है। डायोसीज़ के अनुसार केवल पाँच से पंद्रह लोगों की छोटी-सी मंडली अपने योगदान से रविवार की प्रार्थना जारी रखे हुए है, और डायोसीज़ के पृष्ठ के अनुसार पुरानी छत का बड़ा हिस्सा गिर चुका है और इमारत को मरम्मत की ज़रूरत है। दर्शन का कोई निश्चित समय प्रकाशित नहीं है: सभी धर्मों के आगंतुक प्रार्थना-समय के बाहर केयरटेकर से पूछ सकते हैं।",
+        "दिसंबर सबसे जीवंत महीना है। हर क्रिसमस पर चर्च को रंग-बिरंगी रोशनी से सजाया जाता है और कैरोल गाए जाते हैं, और बहुत से आगंतुक और एंग्लो-इंडियन परिवार आते हैं; अमर उजाला के अनुसार 2022 की क्रिसमस की रात शहर के 44 चर्चों में आधी रात को कैरोल गूँजे। क्रिसमस की प्रार्थना का समय स्थानीय स्तर पर घोषित होता है, इसलिए जाने से पहले चर्च पर पता कर लें।"
+      ],
+      "list_en": [
+        "The church is near the IG Police office, a few minutes from Varanasi Cantt railway station",
+        "Go outside the Sunday service and ask the caretaker before going in",
+        "Dress modestly and keep your voice low; ask before photographing people at worship",
+        "At Christmas, combine it with the fair at St Mary's Cathedral nearby"
+      ],
+      "list_hi": [
+        "चर्च आईजी पुलिस कार्यालय के पास है, वाराणसी कैंट रेलवे स्टेशन से कुछ मिनट",
+        "रविवार की प्रार्थना के समय के बाहर जाएँ और भीतर जाने से पहले केयरटेकर से पूछें",
+        "शालीन कपड़े पहनें और धीमे बोलें; प्रार्थना करते लोगों की फ़ोटो से पहले पूछ लें",
+        "क्रिसमस पर पास के सेंट मैरी कैथेड्रल का मेला भी साथ में देखें"
+      ],
+      "sources": [
+        0,
+        1,
+        5
+      ],
+      "promo": true
+    }
+  ],
+  "faq": [
+    {
+      "q_en": "Which is the oldest church in Varanasi?",
+      "a_en": "St Mary's Church in the Cantonment. Its foundation stone was laid on 29 April 1810 and it was completed in 1812; the Diocese of Lucknow calls it probably the oldest Protestant church in north India outside Calcutta.",
+      "q_hi": "वाराणसी का सबसे पुराना चर्च कौन-सा है?",
+      "a_hi": "छावनी का सेंट मैरी चर्च। इसकी नींव 29 अप्रैल 1810 को रखी गई और यह 1812 में पूरा हुआ; लखनऊ डायोसीज़ इसे संभवतः कलकत्ता के बाहर उत्तर भारत का सबसे पुराना प्रोटेस्टेंट चर्च मानता है।"
+    },
+    {
+      "q_en": "Who built St Mary's Church in Varanasi?",
+      "a_en": "Local residents paid for it by voluntary subscription, after the merchant George Wheatley had held Sunday prayers in his home. The East India Company chaplain Daniel Corrie laid the foundation stone in 1810. Some travel accounts name Wheatley as the founder.",
+      "q_hi": "वाराणसी का सेंट मैरी चर्च किसने बनवाया?",
+      "a_hi": "स्थानीय निवासियों ने स्वैच्छिक चंदे से इसे बनवाया, जब व्यापारी जॉर्ज व्हीटली अपने घर में रविवार की प्रार्थना कराने लगे थे। ईस्ट इंडिया कंपनी के पादरी डैनियल कोरी ने 1810 में नींव रखी। कुछ यात्रा-विवरण व्हीटली को संस्थापक बताते हैं।"
+    },
+    {
+      "q_en": "Where is St Mary's Church in Varanasi?",
+      "a_en": "In the Cantonment, where The Mall meets Stranger Road, near the IG Police office and a few minutes from Varanasi Cantt railway station.",
+      "q_hi": "वाराणसी में सेंट मैरी चर्च कहाँ है?",
+      "a_hi": "छावनी में, जहाँ द मॉल और स्ट्रेंजर रोड मिलती हैं, आईजी पुलिस कार्यालय के पास और वाराणसी कैंट रेलवे स्टेशन से कुछ मिनट की दूरी पर।"
+    },
+    {
+      "q_en": "Is St Mary's Church the same as St Mary's Cathedral in Varanasi?",
+      "a_en": "No. St Mary's Church is the Protestant church of 1810, now in the Church of North India. St Mary's Cathedral is the Catholic cathedral of the Diocese of Varanasi, completed in 1992, also in the Cantonment.",
+      "q_hi": "क्या सेंट मैरी चर्च और वाराणसी का सेंट मैरी कैथेड्रल एक ही हैं?",
+      "a_hi": "नहीं। सेंट मैरी चर्च 1810 का प्रोटेस्टेंट चर्च है, जो अब चर्च ऑफ़ नॉर्थ इंडिया में है। सेंट मैरी कैथेड्रल वाराणसी कैथोलिक डायोसीज़ का कैथेड्रल है, जो 1992 में पूरा हुआ और वह भी छावनी में है।"
+    },
+    {
+      "q_en": "Why is it called the Garrison Church or English Church?",
+      "a_en": "It was built for the British cantonment, and the soldiers of the regiments posted in Varanasi worshipped here; the services were in English. Its old benches were made to hold the soldiers' guns.",
+      "q_hi": "इसे गैरिसन चर्च या इंग्लिश चर्च क्यों कहते हैं?",
+      "a_hi": "यह ब्रिटिश छावनी के लिए बना था, और वाराणसी में तैनात रेजिमेंटों के सैनिक यहाँ आराधना करते थे; प्रार्थना अंग्रेज़ी में होती थी। इसकी पुरानी बेंचें सैनिकों की बंदूकें रखने लायक बनाई गई थीं।"
+    },
+    {
+      "q_en": "Did Queen Elizabeth II visit St Mary's Church in Varanasi?",
+      "a_en": "Yes. According to the Diocese of Lucknow, Queen Elizabeth II and Prince Philip worshipped at St Mary's on 26 February 1961, during their tour of India. Some local accounts give 1960.",
+      "q_hi": "क्या महारानी एलिज़ाबेथ द्वितीय वाराणसी के सेंट मैरी चर्च आई थीं?",
+      "a_hi": "हाँ। लखनऊ डायोसीज़ के अनुसार महारानी एलिज़ाबेथ द्वितीय और प्रिंस फ़िलिप ने अपनी भारत यात्रा के दौरान 26 फ़रवरी 1961 को सेंट मैरी में प्रार्थना की। कुछ स्थानीय विवरण वर्ष 1960 बताते हैं।"
+    },
+    {
+      "q_en": "What are the timings of St Mary's Church Varanasi?",
+      "a_en": "The church holds a Sunday morning service; no fixed visiting hours or service times are published. Visitors of every faith can ask the caretaker outside service time, and Christmas service times are announced locally.",
+      "q_hi": "वाराणसी के सेंट मैरी चर्च का समय क्या है?",
+      "a_hi": "चर्च में रविवार सुबह प्रार्थना होती है; दर्शन या प्रार्थना का कोई निश्चित समय प्रकाशित नहीं है। सभी धर्मों के आगंतुक प्रार्थना-समय के बाहर केयरटेकर से पूछ सकते हैं, और क्रिसमस की प्रार्थना का समय स्थानीय स्तर पर घोषित होता है।"
+    },
+    {
+      "q_en": "How is Christmas celebrated at the churches in Varanasi?",
+      "a_en": "Churches across the city hold midnight services and carols on Christmas Eve (Amar Ujala counted 44 in 2022). St Mary's Church is lit with fairy lights, and St Mary's Cathedral holds a fair and exhibition from Christmas Day.",
+      "q_hi": "वाराणसी के चर्चों में क्रिसमस कैसे मनाया जाता है?",
+      "a_hi": "क्रिसमस की पूर्व संध्या पर शहर भर के चर्चों में आधी रात की प्रार्थना और कैरोल होते हैं (अमर उजाला ने 2022 में 44 चर्च गिने)। सेंट मैरी चर्च रंग-बिरंगी रोशनी से सजता है, और सेंट मैरी कैथेड्रल में क्रिसमस के दिन से मेला और प्रदर्शनी लगती है।"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diocese of Lucknow, Church of North India — Varanasi Deaneries: 'St. Mary's Church, Cantonment (1810)'",
+      "url": "https://dioceseoflucknowcni.org/Varanasi_Deaneries.aspx",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Free Press Journal — Christmas 2024: Varanasi's oldest church is St. Mary's Church, where Queen Elizabeth prayed (22 Dec 2024)",
+      "url": "https://www.freepressjournal.in/lifestyle/christmas-2024-did-you-know-varanasis-oldest-church-is-st-marys-church-where-queen-elizabeth-prayed",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Dictionary of National Biography (1885–1900), Wikisource — Corrie, Daniel",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Corrie,_Daniel",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "ETV Bharat (PTI) — 1961: When Queen Elizabeth II came calling to India (6 Feb 2022)",
+      "url": "https://etvbharat.com/english/international/europe/1961-when-queen-elizabeth-ii-came-calling-to-india/na20220206180616182",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Wikipedia — St. Mary's Cathedral, Varanasi (Catholic, completed 1992)",
+      "url": "https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral,_Varanasi",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Amar Ujala — Christmas in pictures: midnight carols in 44 churches; fair at St Mary's Mahagirjaghar (25 Dec 2022)",
+      "url": "https://www.amarujala.com/uttar-pradesh/varanasi/christmas-celebration-in-pictures-mary-s-son-was-born-at-midnight-songs-of-the-lord-s-birth-resounded",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Amar Ujala — Fair and three-day exhibition at St Mary's Cathedral after Christmas prayers (26 Dec 2021)",
+      "url": "https://www.amarujala.com/uttar-pradesh/varanasi/fair-like-view-in-churches-after-special-prayers-rounds-of-congratulations-varanasi-news-vns6299865104",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "related": {
+    "places": [
+      "st-marys-church",
+      "bharat-mata",
+      "sarnath"
+    ],
+    "festivals": [
+      "christmas"
+    ],
+    "guides": [
+      "new-year-in-varanasi-2027",
+      "varanasi-in-winter"
+    ]
+  },
+  "notes": "Blog post 5 of 'Kashi A to Z' (weekly run 12 Dec 2026), timed for Christmas. Queries (Google autocomplete, en/hi, gl=in): st mary's church varanasi; st mary church cantonment varanasi; st mary's cathedral varanasi (timings, mass timings) — answered by the church-or-cathedral section and FAQ; church in varanasi (cantonment, famous, catholic, biggest, oldest); oldest church in varanasi; varanasi church christmas / name / timings / cantt; varanasi me church kaha hai; christmas in varanasi (celebration, mela, events); वाराणसी चर्च. 'st mary's church varanasi history' and 'वाराणसी का सबसे पुराना चर्च' returned no suggestions. Main source: the Diocese of Lucknow (CNI) page on the church, read in full this run. Disagreements stated: founder (Wheatley in travel accounts vs Corrie laying the stone, diocese); Queen's visit 1960 (CJP article, travel sites) vs 26 Feb 1961 (diocese; FPJ 1961; PTI on the 1961 tour). Not used: the diocese page's 'Heber consecrated Bishop of Calcutta in 1813' (Heber became bishop in 1823; only the 1824 consecration of the church is used); Holidify/Thrillophilia/CJP claims (Prinsep's tower, 12 acres, INTACH repair, 'Bishop Patrick D'Souza' at St Mary's) — not from a reliable source; Greaves 1909 and Parker's Hand-book of Benares (could not be read: bot block / no scan found); the royal-tour booklet (Learning on Screen) and PMO photo page (connection refused / 403). Cathedral and Christmas fair facts reuse the Amar Ujala sources verified for the Christmas festival page on 2026-11-06."
+}
