@@ -361,6 +361,9 @@ queries: greeting content is not what this site is for.
   once yourself (`curl -sIL --max-time 20 -o /dev/null -w "%{http_code}" <url>`, one URL per
   command) before acting, since "no response" can be temporary. A dead link (4xx other than 403/429, or no response twice) is replaced with a working
   source for the same fact, or removed if the fact has another source; report it either way.
+- A `TAKEN-OVER` line means a source domain now shows gambling or adult content (its
+  registration lapsed and someone else bought it). Replace every link to that domain in this run
+  with an official source for the same fact, in all files listed; never leave it for later.
 - For places, festivals and projects without a photo (no key in `content/photos.json`), search
   Wikimedia Commons (English, Hindi and alternate spellings; categories; geosearch) for a
   freely licensed photo (CC0, CC BY, CC BY-SA or public domain; not NC/ND) that really shows
