@@ -199,3 +199,8 @@ Every regional string whose English source had changed since it was translated (
 - `content/guides/i18n/<locale>.json` (all 11) → `varanasi-ropeway`: new last section (passenger rules: 7 kg luggage, paan-gutkha ban, tickets and NCMC discount, wheelchairs, hours, safety, drones) and a new last FAQ (luggage).
 - `content/guides/i18n/<locale>.json` (all 11) → `kashi-tamil-sangamam-2026`: the valedictory sentence in the venue section (section 5, paragraph 2) and the closing-ceremony FAQ answer (FAQ 10) now give Namo Ghat, 3 pm, Rajnath Singh as chief guest and Pralhad Joshi.
 - Machine-translated, unreviewed.
+
+## Kashi Tamil Sangamam: what happened · 2026-12-12
+- `content/guides/i18n/<locale>.json` (all 11) → `kashi-tamil-sangamam-2026`: new last section ("What happened at Kashi Tamil Sangamam 2026": the closing ceremony at Namo Ghat on 12 Dec, Rajnath Singh's and Pralhad Joshi's remarks, about 1,400 delegates in seven groups, a sixth edition promised without dates); `lead`, `description`, the valedictory sentence in the venue section (section 5, paragraph 2) and the answers of FAQ 1 and FAQ 10 put into the past tense.
+- Choices worth a native look: names new to these files are phonetic transliterations (Kamakoti, Chamu Krishna Shastri, Gangaikonda Cholapuram, Kumaraguruparar, News7 Tamil, Dinamalar, Amar Ujala); te, mr and gu write Kumaraguruparar with the Tamil short vowel, the others follow the Hindi long vowel; "research chairs" is a loanword in bn, or, ml and pa and a native term elsewhere; ml and kn headings put the year first, as their Ganga Mahotsav headings do; sa keeps Western digits as in the rest of this guide, and its dual "काशी-तमिलनाड्वोः" needs a fluent reader.
+- Machine-translated, unreviewed.
