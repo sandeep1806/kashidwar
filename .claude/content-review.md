@@ -46,6 +46,11 @@ guide sections); nothing voyeuristic about cremation grounds.
 8. **No Islamic listings:** the owner removed them in November 2026 (mosques, dargahs, Eid,
    Muharram, an "Islamic" faith). Never add or propose such entries; neutral factual mentions
    inside other entries (Gyanvapi beside Kashi Vishwanath, Lal Khan's Tomb at Raj Ghat) stay.
+9. **Ad-safe wording (Google AdSense publisher policies):** the pages carry Google ads. Never
+   give advice on using an intoxicant: no where to buy it, how much to take, "start small" or
+   what it feels like. Bhang, alcohol and tobacco may be named as a fact of a festival or a
+   dish, with how to avoid them ("ask for plain thandai"), and nothing more. No graphic
+   description or photo of cremation, injury or death.
 
 ## Focus: what each run checks
 

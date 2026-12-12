@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import DiyaGlyph from "@/components/ui/DiyaGlyph";
+import NoAds from "@/components/ui/NoAds";
 
 /**
  * Locale-level error boundary. It renders inside the locale layout, so fonts,
@@ -15,6 +16,7 @@ export default function LocaleError({ error, reset }: { error: Error & { digest?
   }, [error]);
   return (
     <main id="content" className="grain relative flex min-h-dvh flex-col items-center justify-center bg-kashi-night text-center">
+      <NoAds />
       <div className="container-kashi relative z-10">
         <DiyaGlyph className="mx-auto h-16 w-16 opacity-80" />
         <h1 className="mt-6 text-h2">

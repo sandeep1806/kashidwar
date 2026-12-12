@@ -244,7 +244,7 @@
       "Mishrambu, Chowk",
       "Ghat-side stalls"
     ],
-    "summary": "Cold milk ground with almonds, fennel, rose, pepper and cardamom, poured over ice. On Shivratri and Holi some shops add bhang, which is legal from licensed counters in the city; ask, and start small.",
+    "summary": "Cold milk ground with almonds, fennel, rose, pepper and cardamom, poured over ice. On Shivratri and Holi some shops also serve a version with bhang; if you do not want it, ask for plain thandai.",
     "image": "/media/food/thandai.jpg",
     "sources": [],
     "price": "₹40–100",
@@ -257,11 +257,6 @@
         "accessed": "2026-10-11"
       },
       {
-        "title": "Bhang in Varanasi (updated Oct 2025) – Light Travel Action",
-        "url": "https://lighttravelaction.com/?p=6868",
-        "accessed": "2026-10-11"
-      },
-      {
         "title": "Best Street Food in Varanasi – Swaad Yatra (updated 8 May 2026)",
         "url": "https://www.swaadyatra.in/city/varanasi",
         "accessed": "2026-10-11"
@@ -269,7 +264,7 @@
     ],
     "i18n": {
       "hi": {
-        "summary": "बादाम, सौंफ़, गुलाब, काली मिर्च और इलायची के साथ पिसा ठंडा दूध, बर्फ़ पर। शिवरात्रि और होली पर कुछ दुकानें भाँग मिलाती हैं, जो शहर में लाइसेंसी दुकानों से वैध है; पूछें, और थोड़े से शुरू करें।",
+        "summary": "बादाम, सौंफ़, गुलाब, काली मिर्च और इलायची के साथ पिसा ठंडा दूध, बर्फ़ पर। शिवरात्रि और होली पर कुछ दुकानें भाँग वाली ठंडाई भी देती हैं; न चाहिए तो सादी ठंडाई माँगें।",
         "season": "साल भर; महाशिवरात्रि और होली का पेय",
         "price": "₹40–100"
       }
