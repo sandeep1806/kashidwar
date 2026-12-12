@@ -1,7 +1,7 @@
 {
   "slug": "kashi-tamil-sangamam-2026",
   "published": "2026-11-02",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "photo": "projects/kashi-tamil-sangamam",
   "event": {
     "name_en": "Kashi Tamil Sangamam 2026 (KTS 5.0)",
@@ -172,18 +172,20 @@
       "heading_hi": "वाराणसी में काशी तमिल संगमम 2026 का स्थल और समय",
       "body_en": [
         "Vice-President C. P. Radhakrishnan inaugurated Kashi Tamil Sangamam 5.0 at Namo Ghat on 28 November 2026, with Chief Minister Yogi Adityanath and Union Minister Pralhad Joshi present, and released the Thirukkural in 50 languages, 10 of them foreign. The delegates had prayed at the Kashi Vishwanath Temple that morning, and an exhibition of more than 50 stalls of toys, utensils, textiles and food was set up at Namo Ghat.",
-        "The valedictory programme is on 12 December 2026. ETV Bharat reported that Defence Minister Rajnath Singh is to attend; the venue and time had not been announced by 2 December. The first edition in 2022 was held at BHU, the second, in 2023, at Namo Ghat, and the third was inaugurated at Namo Ghat in February 2025."
+        "The valedictory programme is on 12 December 2026 at Namo Ghat, from 3 pm, with Defence Minister Rajnath Singh as chief guest and Union Education Minister Pralhad Joshi also present. The first edition in 2022 was held at BHU, the second, in 2023, at Namo Ghat, and the third was inaugurated at Namo Ghat in February 2025."
       ],
       "body_hi": [
         "उपराष्ट्रपति सी. पी. राधाकृष्णन ने 28 नवंबर 2026 को नमो घाट पर काशी तमिल संगमम 5.0 का उद्घाटन किया; मुख्यमंत्री योगी आदित्यनाथ और केंद्रीय मंत्री प्रह्लाद जोशी मौजूद थे। उन्होंने 50 भाषाओं में तिरुक्कुरल का विमोचन किया, जिनमें 10 विदेशी भाषाएँ हैं। उस सुबह प्रतिनिधियों ने काशी विश्वनाथ मंदिर में दर्शन किए, और नमो घाट पर खिलौनों, बर्तनों, वस्त्रों और खान-पान के 50 से ज़्यादा स्टॉलों की प्रदर्शनी लगी।",
-        "समापन कार्यक्रम 12 दिसंबर 2026 को है। ईटीवी भारत के अनुसार रक्षा मंत्री राजनाथ सिंह इसमें शामिल होंगे; 2 दिसंबर तक इसका स्थल और समय घोषित नहीं हुआ था। 2022 का पहला संस्करण बीएचयू में और 2023 का दूसरा संस्करण नमो घाट पर हुआ था, और तीसरे संस्करण का उद्घाटन फ़रवरी 2025 में नमो घाट पर हुआ।"
+        "समापन कार्यक्रम 12 दिसंबर 2026 को नमो घाट पर दोपहर 3 बजे से है। रक्षा मंत्री राजनाथ सिंह मुख्य अतिथि हैं और केंद्रीय शिक्षा मंत्री प्रह्लाद जोशी भी शामिल होंगे। 2022 का पहला संस्करण बीएचयू में और 2023 का दूसरा संस्करण नमो घाट पर हुआ था, और तीसरे संस्करण का उद्घाटन फ़रवरी 2025 में नमो घाट पर हुआ।"
       ],
       "sources": [
         9,
         10,
         1,
         6,
-        7
+        7,
+        13,
+        14
       ]
     },
     {
@@ -274,9 +276,9 @@
     },
     {
       "q_en": "When is the Kashi Tamil Sangamam 2026 closing ceremony?",
-      "a_en": "The valedictory programme is on 12 December 2026. ETV Bharat reported that Defence Minister Rajnath Singh is to attend; the venue and time had not been announced by 2 December.",
+      "a_en": "The valedictory programme is on 12 December 2026 at Namo Ghat, from 3 pm, with Defence Minister Rajnath Singh as chief guest and Union Education Minister Pralhad Joshi also present.",
       "q_hi": "काशी तमिल संगमम 2026 का समापन समारोह कब है?",
-      "a_hi": "समापन कार्यक्रम 12 दिसंबर 2026 को है। ईटीवी भारत के अनुसार रक्षा मंत्री राजनाथ सिंह इसमें शामिल होंगे; 2 दिसंबर तक इसका स्थल और समय घोषित नहीं हुआ था।"
+      "a_hi": "समापन कार्यक्रम 12 दिसंबर 2026 को नमो घाट पर दोपहर 3 बजे से है। रक्षा मंत्री राजनाथ सिंह मुख्य अतिथि हैं और केंद्रीय शिक्षा मंत्री प्रह्लाद जोशी भी शामिल होंगे।"
     },
     {
       "q_en": "What is the KTS 5.0 college programme and stipend?",
@@ -368,6 +370,16 @@
       "title": "UGC — letter to universities on Kashi Tamil Sangamam 5.0: 1,000 internships of ₹10,000 for nominated students (PDF)",
       "url": "https://www.ugc.gov.in/pdfnews/9707555_Kashi-Tamil-Sangamam-KTS.pdf",
       "accessed": "2026-12-07"
+    },
+    {
+      "title": "Chirauri News — Kashi Tamil Sangamam 5.0 concludes tomorrow at Namo Ghat from 3 pm; Rajnath Singh chief guest (11 Dec 2026)",
+      "url": "https://www.chirauri.com/kashi-tamil-sangamam-5-0-to-conclude-grandly-tomorrow-defence-minister-shri-rajnath-singh-will-be-the-chief-guest/",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Amar Ujala — Kashi Tamil Sangamam: Rajnath Singh to close the fifth edition at Namo Ghat; Education Minister to attend (12 Dec 2026)",
+      "url": "https://www.amarujala.com/uttar-pradesh/varanasi/kashi-tamil-sangamam-pm-modi-began-event-dressed-white-lungi-shirt-rajnath-preside-closing-ceremony-2026-12-11",
+      "accessed": "2026-12-12"
     }
   ],
   "related": {
@@ -384,5 +396,5 @@
       "kashi-tamil-sangamam-festival"
     ]
   },
-  "notes": "Written 2 Nov 2026 from the PIB release of 22 Oct 2026 and BHU's KTS 5.0 site. Keywords from Google autocomplete on 2 Nov (hl=en and hl=hi): 'kashi tamil sangamam 5.0', '… 2026 registration (online, last date)', '… 2026 dates', '… 2026 venue (timings)', '… theme', 'काशी तमिल संगमम 2026', '… क्या है', '… स्थल'. Venues and times of the inauguration and valedictory not announced as of 2 Nov (BHU schedule says 'will be announced') — update when published, along with any Kashi Tamil Sangamam special trains. Unofficial 'registration' pages (job/exam sites) exist; only kashitamil.iitm.ac.in cited. 'free' not set: public access to the programmes is not announced. UPDATE 2026-11-22: registration closed (13 Nov); BHU schedule page (source 1, read 22 Nov) now gives the revised CICT timeline (institution registration by 18 Nov, assessment 23 Nov, nomination 24 Nov, inaugural 28 Nov and valedictory 12 Dec with virtual joining for colleges, research 15 Dec–14 Jan, ₹10,000 stipend via DBT) and the train plan (7 onward: CAPE 25 Nov & 3 Dec 11:45; MAS 28 Nov, 2 Dec, 8 Dec 04:15; CBE 29 Nov & 5 Dec 18:00; all arrive BSBS 23:15; 7 return from BSBS 23:00: to CAPE 1 & 9 Dec arr 11:30 on 4 & 12 Dec; to MAS 3, 7, 13 Dec arr 23:30 on 5, 9, 15 Dec; to CBE 5 & 11 Dec arr 08:30 on 8 & 14 Dec). No train numbers published. Venue for 2026 still not announced (search 22 Nov; a Drishti/aggregator claim of Namo Ghat was not confirmed by a primary source). Keywords from autocomplete: 'kashi tamil sangamam 2026 dates / venue / timings', 'kasi tamil sangamam express / train / train timings / route', Tamil 'காசி தமிழ் சங்கமம் ரயில்', 'நிறைவு விழா'. The trains section carries the house-ad slot (promo). UPDATE 2026-11-24 (keyword.io / autocomplete gap check): Added quiz FAQ (kts.cict.in examination/practice pages; institution registration extended to 27 Nov) and contact FAQ (IIT Madras portal footer; CICT contact page; staff mobiles omitted). UPDATE 2026-12-07 (4d keyword sweep, autocomplete en+hi: 'kashi tamil sangamam 5.0 / 2026 registration online / venue timings / internship / dates / exam', 'काशी तमिल संगमम 5.0 / 2026 / एक्सप्रेस / क्या है'): appended an 'internship' FAQ (AIR News 7 Nov; UGC letter PDF), the only frequent wording not yet answered. Progress since 2 Dec re-checked: delegations arriving by special train as planned (ETV Bharat, Royal Bulletin, Infralog); no change of dates, venue or valedictory details found, so facts unchanged. what-happened section due after 12 Dec."
+  "notes": "Written 2 Nov 2026 from the PIB release of 22 Oct 2026 and BHU's KTS 5.0 site. Keywords from Google autocomplete on 2 Nov (hl=en and hl=hi): 'kashi tamil sangamam 5.0', '… 2026 registration (online, last date)', '… 2026 dates', '… 2026 venue (timings)', '… theme', 'काशी तमिल संगमम 2026', '… क्या है', '… स्थल'. Venues and times of the inauguration and valedictory not announced as of 2 Nov (BHU schedule says 'will be announced') — update when published, along with any Kashi Tamil Sangamam special trains. Unofficial 'registration' pages (job/exam sites) exist; only kashitamil.iitm.ac.in cited. 'free' not set: public access to the programmes is not announced. UPDATE 2026-11-22: registration closed (13 Nov); BHU schedule page (source 1, read 22 Nov) now gives the revised CICT timeline (institution registration by 18 Nov, assessment 23 Nov, nomination 24 Nov, inaugural 28 Nov and valedictory 12 Dec with virtual joining for colleges, research 15 Dec–14 Jan, ₹10,000 stipend via DBT) and the train plan (7 onward: CAPE 25 Nov & 3 Dec 11:45; MAS 28 Nov, 2 Dec, 8 Dec 04:15; CBE 29 Nov & 5 Dec 18:00; all arrive BSBS 23:15; 7 return from BSBS 23:00: to CAPE 1 & 9 Dec arr 11:30 on 4 & 12 Dec; to MAS 3, 7, 13 Dec arr 23:30 on 5, 9, 15 Dec; to CBE 5 & 11 Dec arr 08:30 on 8 & 14 Dec). No train numbers published. Venue for 2026 still not announced (search 22 Nov; a Drishti/aggregator claim of Namo Ghat was not confirmed by a primary source). Keywords from autocomplete: 'kashi tamil sangamam 2026 dates / venue / timings', 'kasi tamil sangamam express / train / train timings / route', Tamil 'காசி தமிழ் சங்கமம் ரயில்', 'நிறைவு விழா'. The trains section carries the house-ad slot (promo). UPDATE 2026-11-24 (keyword.io / autocomplete gap check): Added quiz FAQ (kts.cict.in examination/practice pages; institution registration extended to 27 Nov) and contact FAQ (IIT Madras portal footer; CICT contact page; staff mobiles omitted). UPDATE 2026-12-07 (4d keyword sweep, autocomplete en+hi: 'kashi tamil sangamam 5.0 / 2026 registration online / venue timings / internship / dates / exam', 'काशी तमिल संगमम 5.0 / 2026 / एक्सप्रेस / क्या है'): appended an 'internship' FAQ (AIR News 7 Nov; UGC letter PDF), the only frequent wording not yet answered. Progress since 2 Dec re-checked: delegations arriving by special train as planned (ETV Bharat, Royal Bulletin, Infralog); no change of dates, venue or valedictory details found, so facts unchanged. what-happened section due after 12 Dec. UPDATE 2026-12-12 (morning, before the ceremony): valedictory venue and time now reported (Namo Ghat, 3 pm; Rajnath Singh chief guest, Pralhad Joshi present: Chirauri News 11 Dec, Amar Ujala 12 Dec); venue-timings section and closing-ceremony FAQ updated in 13 locales. what-happened section still due from 13 Dec."
 }

@@ -194,3 +194,8 @@ Every regional string whose English source had changed since it was translated (
 - Attributions ("tradition holds", "records show", "one scholar quoted by India Today", "some accounts give") are kept as attributions in every locale. The 1669 and Gyanvapi passages stay neutral.
 - Choices worth a native look: mr uses customary Marathi name forms (होळकर, रणजितसिंग, शिंदे) and "शिवाजी महाराज"; pa writes "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ" with respectful plural forms, and "ਬਨਾਰਸ ਦਾ ਸੁਨਹਿਰੀ ਮੰਦਰ" for "Golden Temple of Banaras"; ta writes Sugam Darshan as "சுகம் தரிசனம்"; sa coins "गोलशिखरम्" for dome and uses "मस्जिदः" as a loanword; foreign names (Truschke, Sherring, Maasir-i-Alamgiri) are phonetic transliterations in every script.
 - Machine-translated, unreviewed. The Sanskrit in particular has not been read by a fluent reader.
+
+## Ropeway rules and Sangamam closing ceremony · 2026-12-12
+- `content/guides/i18n/<locale>.json` (all 11) → `varanasi-ropeway`: new last section (passenger rules: 7 kg luggage, paan-gutkha ban, tickets and NCMC discount, wheelchairs, hours, safety, drones) and a new last FAQ (luggage).
+- `content/guides/i18n/<locale>.json` (all 11) → `kashi-tamil-sangamam-2026`: the valedictory sentence in the venue section (section 5, paragraph 2) and the closing-ceremony FAQ answer (FAQ 10) now give Namo Ghat, 3 pm, Rajnath Singh as chief guest and Pralhad Joshi.
+- Machine-translated, unreviewed.
