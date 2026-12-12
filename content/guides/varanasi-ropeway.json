@@ -1,7 +1,7 @@
 {
   "slug": "varanasi-ropeway",
   "published": "2026-09-27",
-  "updated": "2026-12-02",
+  "updated": "2026-12-12",
   "photo": "projects/varanasi-ropeway",
   "title_en": "Kashi Ropeway Varanasi: Open Yet? Opening Date, Route Map, Fare",
   "title_hi": "काशी रोपवे वाराणसी: शुरू हुआ या नहीं, कब चालू होगा, रूट मैप, किराया",
@@ -238,6 +238,39 @@
       "sources": [
         1
       ]
+    },
+    {
+      "id": "rules",
+      "heading_en": "Kashi ropeway rules: luggage, paan-gutkha and wheelchairs",
+      "heading_hi": "काशी रोपवे के नियम: सामान, पान-गुटखा और व्हीलचेयर",
+      "body_en": [
+        "The operator has not published passenger rules yet. These are what project officials told Amar Ujala on 31 October 2026; treat them as reported until they are notified."
+      ],
+      "list_en": [
+        "Luggage: up to 7 kg per person; more needs a second ticket. Bags are scanned at entry, and lockers are planned at Cantt station.",
+        "Paan and gutkha: not allowed. Anyone chewing them is refused entry, and spitting or littering from a gondola is fined (amount not given).",
+        "Tickets: counters and ticket machines at the station gate; 20% off with a National Common Mobility Card (NCMC).",
+        "Wheelchairs: stations have lifts and escalators, and a wheelchair can roll into the gondola, where the seats fold.",
+        "Hours: 16 hours a day; the timetable is not announced.",
+        "Safety: in wind above 60 km/h the gondolas stop at the nearest station; there is generator backup, and doors cannot be opened from inside.",
+        "Drones: not to be flown along the ropeway corridor."
+      ],
+      "body_hi": [
+        "संचालक ने यात्रियों के नियम अभी प्रकाशित नहीं किए हैं। नीचे वही बातें हैं जो परियोजना के अधिकारियों ने 31 अक्टूबर 2026 को अमर उजाला को बताईं; अधिसूचना आने तक इन्हें ख़बरों के अनुसार ही मानें।"
+      ],
+      "list_hi": [
+        "सामान: प्रति व्यक्ति 7 किलो तक; इससे ज़्यादा हो तो एक और टिकट लेना होगा। प्रवेश पर बैग स्कैन होगा, और कैंट स्टेशन पर लॉकर की व्यवस्था प्रस्तावित है।",
+        "पान-गुटखा: मनाही है। पान या गुटखा खाकर आने वाले को प्रवेश नहीं मिलेगा, और गोंडोला से थूकने या गंदगी फैलाने पर जुर्माना लगेगा (राशि नहीं बताई गई)।",
+        "टिकट: स्टेशन के मुख्य गेट पर काउंटर और टिकट मशीनें; नेशनल कॉमन मोबिलिटी कार्ड (एनसीएमसी) पर 20% छूट।",
+        "व्हीलचेयर: स्टेशनों पर लिफ़्ट और एस्केलेटर हैं, और व्हीलचेयर सीधे गोंडोला के अंदर जा सकती है, जहाँ सीटें मुड़ जाती हैं।",
+        "समय: रोज़ 16 घंटे; समय-सारिणी घोषित नहीं हुई है।",
+        "सुरक्षा: 60 किमी प्रति घंटे से तेज़ हवा में गोंडोला नज़दीकी स्टेशन पर रुक जाएँगे; जनरेटर बैकअप है, और दरवाज़े अंदर से नहीं खुलते।",
+        "ड्रोन: रोपवे कॉरिडोर में उड़ाना मना है।"
+      ],
+      "unconfirmed": true,
+      "sources": [
+        10
+      ]
     }
   ],
   "faq": [
@@ -288,6 +321,12 @@
       "a_en": "No opening date had been announced by 24 November 2026; the latest reports expect passenger service soon after the finishing work at the stations. Reported fares are ₹10 for the shortest hop and ₹50 from Cantt to Godowlia, but the operator has not published a fare table. This page changes the day it opens.",
       "q_hi": "वाराणसी रोपवे कब चालू होगा, और टिकट कितने का होगा?",
       "a_hi": "24 नवंबर 2026 तक शुरू होने की कोई तारीख़ घोषित नहीं हुई थी; ताज़ा ख़बरों के अनुसार स्टेशनों की फ़िनिशिंग के बाद जल्द यात्री सेवा शुरू होने की उम्मीद है। ख़बरों में किराया सबसे छोटे सफ़र का ₹10 और कैंट से गोदौलिया का ₹50 बताया गया है, पर संचालक ने किराया सूची जारी नहीं की है। जिस दिन यह शुरू होगा, यह पेज उसी दिन बदल दिया जाएगा।"
+    },
+    {
+      "q_en": "How much luggage can I take on the Varanasi ropeway?",
+      "a_en": "Up to 7 kg per person, officials told Amar Ujala (31 October 2026); more needs a second ticket, and lockers are planned at Cantt station. The operator has not published the rule yet.",
+      "q_hi": "वाराणसी रोपवे में कितना सामान ले जा सकते हैं?",
+      "a_hi": "प्रति व्यक्ति 7 किलो तक, जैसा अधिकारियों ने अमर उजाला (31 अक्टूबर 2026) को बताया; इससे ज़्यादा पर एक और टिकट लेना होगा, और कैंट स्टेशन पर लॉकर प्रस्तावित हैं। संचालक ने यह नियम अभी प्रकाशित नहीं किया है।"
     }
   ],
   "sources": [
@@ -340,6 +379,11 @@
       "title": "New Kerala — Second phase of trial runs under way for Kashi urban ropeway (28 Oct 2026)",
       "url": "https://www.newkerala.com/news/a/uttar-pradesh-second-phase-trial-runs-underway-kashi-urban-528.htm",
       "accessed": "2026-11-14"
+    },
+    {
+      "title": "Amar Ujala — Ropeway passengers: no entry after paan-gutkha, fine for spitting, 7 kg luggage, drone ban (31 Oct 2026)",
+      "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-ropeway-3-85-km-journey-to-be-completed-in-16-minutes-designated-as-no-kite-zone-with-ban-on-drones-2026-10-31",
+      "accessed": "2026-12-12"
     }
   ],
   "related": {
@@ -354,5 +398,5 @@
     ],
     "itineraries": []
   },
-  "notes": "Status: not open as of 14 Nov 2026; opening target has split between late November (Dev Deepawali, 24 Nov — Wikipedia, Swarajya, ETV Bharat) and December 2026 (Aaj Tak, 3 Nov 2026: ~96% complete, trials begun, passenger service 'likely from December 2026', exact date pending official announcement). No official notification of either date found; treat both as unconfirmed and do not pick one over the other. Late-Aug 2026 Amar Ujala/Patrika mentioned a late-September opening that did not happen — the date has now slipped at least three times (Sep → Nov → Nov/Dec). Fares (₹30/40/50) are press estimates only, flagged unconfirmed. Gondola count conflicts: 148 in all Aug-Nov 2026 Hindi reports vs 150-153 in older reports/Wikipedia; guide uses 148. Cost conflicts: ₹645 cr (2023 construction estimate) vs ₹807-815.58 cr (contract incl. 15-yr O&M). The kashi.gov.in project page (https://kashi.gov.in/project-details/ropeway-as-a-project, still cited in content/projects.json; deliberately not cited here) is outdated: it says 4.2 km, ~220 cabins and Cantt to 'Church Square' — do not rely on its numbers. Girja Ghar is described as a technical station without passenger exchange (Wikipedia, Patrika); Times Now lists it among five stations without that caveat. content/projects.json entry for varanasi-ropeway updated this run (lastVerified 2026-11-14) to reflect the Nov/Dec split instead of stating 24 Nov as the target. 4 Nov 2026 (SEO): GSC 5 Oct–2 Nov 'varanasi ropeway route' 1,059 impr at pos 7.6, CTR 1.1%; route/station/'is it open' queries, so title and description now answer them. 'route map' queries too, but the page has no map, so the title does not promise one. Webdunia 3 Nov 2026 still says not open, opening estimated around Dev Deepawali, fares ₹10–50 (gives 3.85 km; kept 3.75 km from the other sources). 14 Nov 2026: re-checked per the 'top search moment' rule; no official opening date yet, so no ropeway-open playbook run this time — next run should check again, especially right after Dev Deepawali (24 Nov) and through December. 21 Nov 2026: re-checked again (English + Hindi web search); still no official opening date or inauguration announcement, three days before Dev Deepawali, and no report newer than the 28 Oct/3 Nov/8 Nov trial-phase coverage already cited above — a Dev Deepawali-day opening now looks unlikely given the lack of any lead-up announcement, but not ruled out since nothing official says so either way. Updated the 'as of' dates in description/lead/status/FAQ from 14→21 Nov; no other facts changed. Next run: check again right after 24 Nov, and watch for a December trial-completion or inauguration notice. UPDATE 2026-11-24 (keyword.io / autocomplete gap check): Added Hindi-phrased FAQ 'kab chalu hoga / ticket price' (no date as of 24 Nov; reported fares). UPDATE 2026-12-02 (GSC CTR pass): title/description rewritten for low-CTR queries at positions 5–9."
+  "notes": "Status: not open as of 14 Nov 2026; opening target has split between late November (Dev Deepawali, 24 Nov — Wikipedia, Swarajya, ETV Bharat) and December 2026 (Aaj Tak, 3 Nov 2026: ~96% complete, trials begun, passenger service 'likely from December 2026', exact date pending official announcement). No official notification of either date found; treat both as unconfirmed and do not pick one over the other. Late-Aug 2026 Amar Ujala/Patrika mentioned a late-September opening that did not happen — the date has now slipped at least three times (Sep → Nov → Nov/Dec). Fares (₹30/40/50) are press estimates only, flagged unconfirmed. Gondola count conflicts: 148 in all Aug-Nov 2026 Hindi reports vs 150-153 in older reports/Wikipedia; guide uses 148. Cost conflicts: ₹645 cr (2023 construction estimate) vs ₹807-815.58 cr (contract incl. 15-yr O&M). The kashi.gov.in project page (https://kashi.gov.in/project-details/ropeway-as-a-project, still cited in content/projects.json; deliberately not cited here) is outdated: it says 4.2 km, ~220 cabins and Cantt to 'Church Square' — do not rely on its numbers. Girja Ghar is described as a technical station without passenger exchange (Wikipedia, Patrika); Times Now lists it among five stations without that caveat. content/projects.json entry for varanasi-ropeway updated this run (lastVerified 2026-11-14) to reflect the Nov/Dec split instead of stating 24 Nov as the target. 4 Nov 2026 (SEO): GSC 5 Oct–2 Nov 'varanasi ropeway route' 1,059 impr at pos 7.6, CTR 1.1%; route/station/'is it open' queries, so title and description now answer them. 'route map' queries too, but the page has no map, so the title does not promise one. Webdunia 3 Nov 2026 still says not open, opening estimated around Dev Deepawali, fares ₹10–50 (gives 3.85 km; kept 3.75 km from the other sources). 14 Nov 2026: re-checked per the 'top search moment' rule; no official opening date yet, so no ropeway-open playbook run this time — next run should check again, especially right after Dev Deepawali (24 Nov) and through December. 21 Nov 2026: re-checked again (English + Hindi web search); still no official opening date or inauguration announcement, three days before Dev Deepawali, and no report newer than the 28 Oct/3 Nov/8 Nov trial-phase coverage already cited above — a Dev Deepawali-day opening now looks unlikely given the lack of any lead-up announcement, but not ruled out since nothing official says so either way. Updated the 'as of' dates in description/lead/status/FAQ from 14→21 Nov; no other facts changed. Next run: check again right after 24 Nov, and watch for a December trial-completion or inauguration notice. UPDATE 2026-11-24 (keyword.io / autocomplete gap check): Added Hindi-phrased FAQ 'kab chalu hoga / ticket price' (no date as of 24 Nov; reported fares). UPDATE 2026-12-02 (GSC CTR pass): title/description rewritten for low-CTR queries at positions 5–9. UPDATE 2026-12-12: appended section `rules` and a luggage FAQ from Amar Ujala 31 Oct 2026 (project director Pooja Mishra and officials: 7 kg luggage, paan-gutkha ban and fine, NCMC 20% off, wheelchair access, 16 hours a day, 60 km/h wind limit, drone ban). Press report, not an operator notification, so the section is unconfirmed; the headline's 'no-kite zone' is not supported by the article body and was left out. Status text not re-dated: no newer opening news found on 12 Dec."
 }
