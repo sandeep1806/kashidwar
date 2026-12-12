@@ -91,6 +91,8 @@ function emptyArches(html) {
 const bad = (file, msg) => problems.push(`${relative(dir, file)}: ${msg}`);
 const titles = new Map(), descs = new Map();
 const longTitles = [], shortDescs = [];
+let promoSlots = 0;
+const noPromoMarker = [];
 let archTotal = 0;
 const isoDate = /^\d{4}-\d{2}-\d{2}(T[\d:.+-Z]+)?$/;
 const absUrl = (u) => typeof u === "string" && /^https:\/\//.test(u);
@@ -184,6 +186,10 @@ for (const file of files) {
   const robots = html.match(/<meta name="robots" content="(.*?)"/)?.[1];
   if (!canonical) bad(file, "no canonical");
   else if (!new URL(canonical).pathname.startsWith(`/${loc0}`)) bad(file, `canonical ${canonical} is not this page`);
+  // House ad: a page with neither a card slot nor the off marker gets the bar fixed to the
+  // bottom of the screen, where a Google anchor ad would sit (components/ui/Promo.tsx).
+  if (html.includes("data-promo-slot")) promoSlots++;
+  else if (!html.includes("data-promo-off")) noPromoMarker.push(relative(dir, file));
   // Open Graph: every page its own (lib/pages.ts → social). A page without its own openGraph
   // inherits the layout's, i.e. the home page's title and URL.
   const ogUrl = html.match(/<meta property="og:url" content="(.*?)"/)?.[1];
@@ -273,6 +279,7 @@ for (const [name, re] of [["sitemap.xml.body", /<loc>([^<]+)<\/loc>/g], ["sitema
 for (const [t, fs] of titles) if (fs.length > 1) problems.push(`duplicate title "${t}" on ${fs.length} pages: ${fs.slice(0, 3).map((f) => relative(dir, f)).join(", ")}`);
 for (const [d, fs] of descs) if (fs.length > 1) problems.push(`duplicate description on ${fs.length} pages: ${fs.slice(0, 3).map((f) => relative(dir, f)).join(", ")} — "${d.slice(0, 60)}…"`);
 
+if (promoSlots && noPromoMarker.length) problems.push(`${noPromoMarker.length} pages have no house-ad slot and no off marker, so they show the fixed bottom bar: ${noPromoMarker.slice(0, 4).join(", ")}`);
 console.log(`length report: ${longTitles.length} English titles over 65 characters, ${shortDescs.length} descriptions under 110 (all locales)`);
 if (process.env.SEO_LENGTHS) for (const l of [...longTitles, ...shortDescs]) console.log("  " + l);
 console.log(`${archTotal} image frames checked`);

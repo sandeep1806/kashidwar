@@ -9,7 +9,7 @@ import { NO_AD_PATHS } from "@/lib/ads";
  * event and the next idle period, so the ad script never competes with the
  * page's own paint. The layout renders this only for supported locales
  * (lib/ads.ts → adsForLocale), and it skips low-value pages (map, credits,
- * privacy). Locales are separate root layouts, so switching language is a full
+ * privacy) and any screen marked with <NoAds> (404 and error pages). Locales are separate root layouts, so switching language is a full
  * page load and a script injected on one locale never carries over to another.
  */
 export default function AdSense({ client, locale }: { client: string; locale: string }) {
@@ -23,6 +23,9 @@ export default function AdSense({ client, locale }: { client: string; locale: st
     let idleId: number | undefined;
     let timer: number | undefined;
     const inject = () => {
+      // Error and not-found screens carry <NoAds>; checked now, not at mount, so an error
+      // boundary that appeared while the page was loading still counts.
+      if (document.querySelector("[data-no-ads]")) return;
       const s = document.createElement("script");
       s.async = true;
       s.crossOrigin = "anonymous";
